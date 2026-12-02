@@ -1,6 +1,7 @@
 {
   "format": 1,
   "strand": "chemie/stoffe-und-teilchen",
+  "recapSkip": true,
   "pages": [
     {
       "path": "stoffe/reinstoffe-gemische/",
