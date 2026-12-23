@@ -197,6 +197,12 @@ Lehren aus dem Lerncheck der Musterseite (Kapitel-Agenten: vorher lesen):
 - Vorinstalliertes Playwright-Chromium (1243) passt nicht zur Projektversion (1259): `executablePath` nötig.
 - de.wikipedia.org antwortet hier teils mit HTTP 429.
 
+### Stand beim PR (lernapps/anorganische-chemie#118)
+
+Offen: Haltepunkt Musterseite (keine Antwort festgehalten; er wird nicht ohne Antwort abgehakt, darum bleiben auch die
+Aufgaben danach offen, obwohl Leitfaden, `lernapps check` und Ansicht laufend mitgepflegt wurden), Veröffentlichen und
+Listing.
+
 ## Explore
 
 <!--
@@ -294,33 +300,33 @@ mit „Das siehst du“ und danach „So erklärst du es“. Marke Stoff/Teilche
 <!-- archetype: code-start -->
 - [x] C-01 kopieren (vorgaben, konzepte/komponenten/C-01) und um die Modelle `atom` und `ion` erweitern (allein, vor Kapitel 3).
 - [x] Musterseite: Lerncheck durch einen frischen Agenten als Lernender (Skill lernapps-learner-check).
-- [ ] Vor dem PR: neuer Agent als Kind der Zielstufe (de und en).
-- [ ] Vor dem PR: neuer Agent prüft Chemie, Sicherheit und Bildrechte.
-- [ ] PR `work` → `main` mit Funden und Ungeprüftem; kein Merge, kein Veröffentlichen, kein Katalog.
+- [x] Vor dem PR: neuer Agent als Kind der Zielstufe (de und en).
+- [x] Vor dem PR: neuer Agent prüft Chemie, Sicherheit und Bildrechte.
+- [x] PR `work` → `main` mit Funden und Ungeprüftem; kein Merge, kein Veröffentlichen, kein Katalog.
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [x] C-03 `PeriodensystemAnzeige` mit Daten und Tests (allein).
-- [ ] Atom-Lupe (allein, vor Kapitel 3).
-- [ ] Slice 1: periodensystem-lesen (Musterseite, zuerst).
-- [ ] Slice 2: metalle-und-nichtmetalle.
-- [ ] Slice 3: daltonsches-atommodell.
-- [ ] Slice 4: symbole-der-elemente.
-- [ ] Slice 5: formeln-von-verbindungen.
-- [ ] Slice 6: atombau-bausteine.
-- [ ] Slice 7: atome-ionen-und-molekuele-unterscheiden.
-- [ ] Slice 8: ordnungszahl-und-massenzahl.
-- [ ] Slice 9: schalenmodell.
-- [ ] Slice 10: atommodell-mit-energiestufen.
-- [ ] Slice 11: hauptgruppen.
-- [ ] Slice 12: periodensystem-und-atombau.
-- [ ] Slice 13: eigenschaften-im-periodensystem.
-- [ ] Slice 14: reaktionen-mit-atommodell-vorhersagen.
+- [x] Atom-Lupe (allein, vor Kapitel 3).
+- [x] Slice 1: periodensystem-lesen (Musterseite, zuerst).
+- [x] Slice 2: metalle-und-nichtmetalle.
+- [x] Slice 3: daltonsches-atommodell.
+- [x] Slice 4: symbole-der-elemente.
+- [x] Slice 5: formeln-von-verbindungen.
+- [x] Slice 6: atombau-bausteine.
+- [x] Slice 7: atome-ionen-und-molekuele-unterscheiden.
+- [x] Slice 8: ordnungszahl-und-massenzahl.
+- [x] Slice 9: schalenmodell.
+- [x] Slice 10: atommodell-mit-energiestufen.
+- [x] Slice 11: hauptgruppen.
+- [x] Slice 12: periodensystem-und-atombau.
+- [x] Slice 13: eigenschaften-im-periodensystem.
+- [x] Slice 14: reaktionen-mit-atommodell-vorhersagen.
 
 Je Kapitel ein Subagent in eigenem Worktree (nach der Musterseite parallel); `app.yaml`, `chapter.yaml`, `src/data/`,
 Leitfaden und Plan ändert nur der Koordinator. Danach: Titel und Einleitung ohne Klassenstufe, `LICENSE`.
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
