@@ -3,6 +3,7 @@ import {
   ablesungen,
   begrenzt,
   masse,
+  lampenText,
   schrittText,
   SKALA_OBEN,
   SKALA_UNTEN,
@@ -34,6 +35,7 @@ const texte: Texte = {
   offen: "Offen",
   ballonSchlaff: "Ballon schlaff",
   ballonPrall: "Ballon prall",
+  stopfen: "Stopfen",
 };
 const schritt = (stand: Schritt["stand"], inhalt: Schritt["inhalt"] = {}): Schritt => ({ satz: "", inhalt, stand });
 
@@ -114,6 +116,27 @@ test("a screen reader reads the balance and whether the vessel is open or closed
   expect(lies({}, "reagenzglas")).toEqual([]);
 });
 
+test("a screen reader reads the stopper instead of the open flask", () => {
+  const lies = (stand: Schritt["stand"], gefaess: "erlenmeyerkolben" | "reagenzglas" | "becherglas") =>
+    ablesungen(["waage"], schritt(stand), texte, gefaess);
+  expect(lies({ waage: 120, stopfen: true }, "erlenmeyerkolben")).toEqual(["Die Waage zeigt 120,0 g", "Stopfen"]);
+  expect(lies({ stopfen: true }, "reagenzglas")).toEqual(["Stopfen"]);
+  expect(lies({ stopfen: false }, "erlenmeyerkolben")).toEqual(["Offen"]);
+  expect(lies({ stopfen: true }, "becherglas")).toEqual([]);
+  expect(lies({ stopfen: true, ballon: "schlaff" }, "erlenmeyerkolben")).toEqual(["Ballon schlaff"]);
+});
+
 test("every safety sign has paths", () => {
   for (const z of Object.values(zeichen)) expect(z.pfade.length).toBeGreaterThan(0);
+});
+
+test("a weak glow has its own word, and counts as on without one", () => {
+  expect(lampenText("schwach", { ...texte, lampeSchwach: "Lampe leuchtet schwach" })).toBe("Lampe leuchtet schwach");
+  expect(lampenText("schwach", texte)).toBe("Lampe an");
+  expect(lampenText(true, texte)).toBe("Lampe an");
+  expect(lampenText(undefined, texte)).toBe("Lampe aus");
+});
+
+test("a screen reader reads the label of the sample first", () => {
+  expect(ablesungen(["leitfaehigkeit"], schritt({}, { name: "Kochsalz" }), texte)).toEqual(["Kochsalz", "Lampe aus"]);
 });
