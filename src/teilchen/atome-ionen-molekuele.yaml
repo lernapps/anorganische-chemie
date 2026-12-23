@@ -1,0 +1,286 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Atome, Ionen und Moleküle
+  en: Atoms, ions and molecules
+description:
+  de: "Welche Teilchen stecken in einem Stoff? Du unterscheidest einzelne Atome, geladene Ionen und Moleküle."
+  en: "Which particles make up a substance? You tell apart single atoms, charged ions and molecules."
+competencies: [atome-ionen-und-molekuele-unterscheiden]
+blocks:
+  - type: section
+    id: warum
+    title: { de: Warum, en: Why }
+    blocks:
+      - type: text
+        text:
+          de: |
+            [Salzwasser leitet den Strom, reines Wasser nicht.](/teilchen/atombau/#entdecken) Im Salzwasser müssen also geladene Teilchen sein, die sich bewegen. Nicht jeder Stoff besteht aus einzelnen Atomen: Es gibt noch zwei andere Arten von Teilchen.
+          en: |
+            [Salt water conducts electricity, pure water does not.](/teilchen/atombau/#entdecken) So there must be charged particles in salt water that move. Not every substance consists of single atoms: there are two other kinds of particles.
+  - type: section
+    id: entdecken
+    title: { de: Teilchen in vier Stoffen, en: Particles in four substances }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Ebene: Teilchen.** **Das siehst du:** die Teilchen von Helium, Wasser, festem Kochsalz und Salzwasser. Jede Kugel ist ein Atom oder ein Ion und trägt sein Symbol. Berühren sich Kugeln zu einem festen Grüppchen, ist es ein Molekül. Ein + oder − zeigt eine Ladung.
+
+            **Das bedienst du:** Wähle einen Stoff. Mit „Pause“ hältst du das Bild an. Die Bilder haben nicht den richtigen Maßstab.
+          en: |
+            **Level: particles.** **What you see:** the particles of helium, water, solid table salt and salt water. Every ball is an atom or an ion and carries its symbol. Balls that touch and form a fixed little group are a molecule. A + or − shows a charge.
+
+            **What you can do:** choose a substance. “Pause” stops the picture. The pictures are not to scale.
+      - type: vue-component
+        component: TeilchenAnzeige
+        props:
+          modell: ion
+          texte:
+            ebene: { de: Teilchen, en: Particles }
+            wahl: { de: Stoff, en: Substance }
+            pause: { de: Pause, en: Pause }
+            weiter: { de: Bewegen, en: Move }
+          arten:
+            - id: he
+              name: { de: Helium-Atom, en: helium atom }
+              kugeln: [{ symbol: { de: He, en: He }, x: 0, y: 0 }]
+            - id: h2o
+              name: { de: Wasser-Molekül, en: water molecule }
+              kugeln:
+                - { symbol: { de: H, en: H }, x: -18, y: 13 }
+                - { symbol: { de: H, en: H }, x: 18, y: 13 }
+                - { symbol: { de: O, en: O }, x: 0, y: 0 }
+            - id: na
+              name: { de: Natrium-Ion, en: sodium ion }
+              ladung: 1
+              kugeln: [{ symbol: { de: Na, en: Na }, x: 0, y: 0 }]
+            - id: cl
+              name: { de: Chlorid-Ion, en: chloride ion }
+              ladung: -1
+              kugeln: [{ symbol: { de: Cl, en: Cl }, x: 0, y: 0 }]
+          szenen:
+            - id: helium
+              name: { de: Helium, en: Helium }
+              anordnung: gas
+              satz: { de: "Helium ist ein Gas aus einzelnen Atomen.", en: "Helium is a gas of single atoms." }
+              teilchen: [{ art: he, anzahl: 8 }]
+            - id: wasser
+              name: { de: Wasser, en: Water }
+              anordnung: fluessig
+              satz:
+                {
+                  de: "Wasser besteht aus Molekülen: je zwei H-Atome und ein O-Atom hängen fest zusammen.",
+                  en: "Water consists of molecules: two H atoms and one O atom are firmly joined.",
+                }
+              teilchen: [{ art: h2o, anzahl: 12 }]
+            - id: salz
+              name: { de: Kochsalz, en: Table salt }
+              anordnung: gitter
+              satz:
+                {
+                  de: "Festes Kochsalz besteht aus Ionen. Sie sitzen abwechselnd auf festen Plätzen.",
+                  en: "Solid table salt consists of ions. They take turns and sit in fixed places.",
+                }
+              teilchen: [{ art: na, anzahl: 12 }, { art: cl, anzahl: 12 }]
+            - id: salzwasser
+              name: { de: Salzwasser, en: Salt water }
+              anordnung: geloest
+              satz:
+                {
+                  de: "Im Salzwasser bewegen sich die Ionen frei zwischen den Wasser-Molekülen.",
+                  en: "In salt water the ions move freely between the water molecules.",
+                }
+              teilchen: [{ art: na, anzahl: 3 }, { art: cl, anzahl: 3 }, { art: h2o, anzahl: 14 }]
+        nojs:
+          de: "Bild in vier Szenen: Helium besteht aus einzelnen Atomen (He). Wasser besteht aus Molekülen (H2O). Festes Kochsalz besteht aus Natrium-Ionen (Na+) und Chlorid-Ionen (Cl-) auf festen Plätzen. Im Salzwasser bewegen sich diese Ionen frei zwischen Wasser-Molekülen."
+          en: "Picture in four scenes: helium consists of single atoms (He). Water consists of molecules (H2O). Solid table salt consists of sodium ions (Na+) and chloride ions (Cl-) in fixed places. In salt water these ions move freely between water molecules."
+      - type: text
+        text:
+          de: |
+            **So erklärst du den Versuch:** In festem Kochsalz gibt es Ionen, aber sie können nicht wandern: Die Lampe bleibt aus. Reines Wasser besteht fast nur aus Molekülen ohne Ladung. Erst gelöst bewegen sich die Ionen und leiten den Strom.
+          en: |
+            **How to explain the experiment:** solid table salt contains ions, but they cannot travel: the lamp stays off. Pure water consists almost only of molecules without charge. Only when dissolved do the ions move and conduct the current.
+  - type: section
+    id: regel
+    title: { de: Regel, en: Rule }
+    blocks:
+      - type: definition
+        term: { de: Ion, en: Ion }
+        explanation:
+          de: "Ein Ion ist ein elektrisch geladenes Teilchen: ein Atom oder eine Gruppe von Atomen, in der die Zahl der Protonen und die Zahl der Elektronen verschieden sind."
+          en: "An ion is an electrically charged particle: an atom or a group of atoms in which the number of protons and the number of electrons differ."
+      - type: table
+        caption: { de: Drei Arten von Teilchen, en: Three kinds of particles }
+        header:
+          - { de: Teilchen, en: Particle }
+          - { de: Atome, en: Atoms }
+          - { de: Ladung, en: Charge }
+        rowHeaders: true
+        rows:
+          - - { de: "Atom: He", en: "atom: He" }
+            - { de: "1", en: "1" }
+            - { de: keine, en: none }
+          - - { de: "Ion: Na⁺", en: "ion: Na⁺" }
+            - { de: 1 oder mehr, en: 1 or more }
+            - { de: + oder −, en: + or − }
+          - - { de: "Molekül: H₂O", en: "molecule: H₂O" }
+            - { de: 2 oder mehr, en: 2 or more }
+            - { de: keine, en: none }
+      - type: text
+        text:
+          de: |
+            Ein **Molekül** ist ein ungeladenes Teilchen aus zwei oder mehr Atomen, die fest zusammenhalten.
+
+            Ein Atom wird zum Ion, wenn es **Elektronen abgibt oder aufnimmt**. Die Protonen im Kern bleiben. Gibt es ein Elektron ab, hat es ein Proton mehr als Elektronen: Es ist einfach positiv (+). Nimmt es eins auf, ist es einfach negativ (−). Die Ladung ist Protonen minus Elektronen.
+          en: |
+            A **molecule** is an uncharged particle of two or more atoms that hold firmly together.
+
+            An atom becomes an ion when it **gives away or takes in electrons**. The protons in the nucleus stay. If it gives away one electron, it has one proton more than electrons: it is singly positive (+). If it takes one in, it is singly negative (−). The charge is protons minus electrons.
+      - type: text
+        text:
+          de: |
+            **Ebene: Formel.** Eine Formel kann zweierlei bedeuten. H₂O ist eine **Molekülformel**: In jedem Molekül stecken 2 H-Atome und 1 O-Atom. NaCl ist die Formel eines Salzes aus Ionen: Auf ein Natrium-Ion kommt ein Chlorid-Ion. Ein NaCl-Molekül gibt es im Kochsalz nicht.
+          en: |
+            **Level: formula.** A formula can mean two things. H₂O is a **molecular formula**: every molecule holds 2 H atoms and 1 O atom. NaCl is the formula of a salt made of ions: there is one chloride ion for each sodium ion. There is no NaCl molecule in table salt.
+  - type: section
+    id: beispiel
+    title: { de: Beispiel, en: Example }
+    blocks:
+      - type: example
+        title: { de: Vom Natrium-Atom zum Natrium-Ion, en: From a sodium atom to a sodium ion }
+        blocks:
+          - type: table
+            caption: { de: "Die Protonen bleiben, ein Elektron geht", en: "The protons stay, one electron leaves" }
+            header:
+              - { de: Zahl, en: Number }
+              - { de: Na-Atom, en: Na atom }
+              - { de: Na⁺-Ion, en: Na⁺ ion }
+            rowHeaders: true
+            rows:
+              - - { de: Protonen, en: Protons }
+                - { de: "11", en: "11" }
+                - { de: "11", en: "11" }
+              - - { de: Elektronen, en: Electrons }
+                - { de: "11", en: "11" }
+                - { de: "10", en: "10" }
+              - - { de: Ladung, en: Charge }
+                - { de: keine, en: none }
+                - { de: "+1", en: "+1" }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: matching
+        id: teilchenarten-zuordnen
+        text:
+          de: Welches Teilchen ist was?
+          en: Which particle is which?
+        pairs:
+          - left: { de: "Ar (Argon, einzeln)", en: "Ar (argon, on its own)" }
+            right: { de: ungeladenes Atom, en: uncharged atom }
+          - left: { de: K⁺, en: K⁺ }
+            right: { de: positiv geladenes Ion, en: positively charged ion }
+          - left: { de: F⁻, en: F⁻ }
+            right: { de: negativ geladenes Ion, en: negatively charged ion }
+          - left: { de: CO₂, en: CO₂ }
+            right: { de: Molekül, en: molecule }
+        explanation:
+          de: Achte zuerst auf eine Ladung. Ohne Ladung zählst du die Atome.
+          en: First look for a charge. Without a charge, count the atoms.
+        links: &l
+          - title: { de: Ion (Wikipedia), en: Ion (Wikipedia) }
+            url: { de: "https://de.wikipedia.org/wiki/Ion", en: "https://en.wikipedia.org/wiki/Ion" }
+          - title: { de: Molekül (Wikipedia), en: Molecule (Wikipedia) }
+            url: { de: "https://de.wikipedia.org/wiki/Molek%C3%BCl", en: "https://en.wikipedia.org/wiki/Molecule" }
+      - type: generated
+        id: ladung-bestimmen
+        practice:
+          de: "Bestimme die Ladung, mit immer neuen Ionen:"
+          en: "Find the charge, with new ions every time:"
+        given:
+          p: { int: [3, 20] }
+          n: { oneOf: [2, 10, 18] }
+        where:
+          [
+            "(p == 3 and n == 2) or (p == 11 and n == 10) or (p == 19 and n == 18) or (p == 12 and n == 10) or (p == 20 and n == 18) or (p == 13 and n == 10) or (p == 9 and n == 10) or (p == 17 and n == 18) or (p == 8 and n == 10) or (p == 16 and n == 18) or (p == 7 and n == 10)",
+          ]
+        task:
+          text:
+            de: "Ein Ion hat {{p}} Protonen und {{n}} Elektronen. Welche Ladung hat es? Schreibe zum Beispiel +1 oder -1."
+            en: "An ion has {{p}} protons and {{n}} electrons. What is its charge? Write for example +1 or -1."
+        answer:
+          value: p - n
+          compare: number
+        mistakes:
+          - value: n - p
+            message:
+              de: "Das Vorzeichen ist vertauscht. Mehr Protonen als Elektronen heißt positiv, mehr Elektronen heißt negativ."
+              en: "The sign is the wrong way round. More protons than electrons means positive, more electrons means negative."
+          - value: p
+            message:
+              de: Das ist die Zahl der Protonen. Jedes Elektron gleicht ein Proton aus. Was bleibt übrig?
+              en: That is the number of protons. Every electron cancels one proton. What is left over?
+          - value: n
+            message:
+              de: Das ist die Zahl der Elektronen. Jedes Elektron gleicht ein Proton aus. Was bleibt übrig?
+              en: That is the number of electrons. Every electron cancels one proton. What is left over?
+        hint:
+          de: Die Ladung ist die Zahl der Protonen minus die Zahl der Elektronen.
+          en: The charge is the number of protons minus the number of electrons.
+        steps:
+          - de: "{{p}} Protonen − {{n}} Elektronen = {{answer}}"
+            en: "{{p}} protons − {{n}} electrons = {{answer}}"
+      - type: single-choice
+        id: kochsalz-teilchen
+        text:
+          de: Aus welchen Teilchen besteht festes Kochsalz (NaCl)?
+          en: Which particles make up solid table salt (NaCl)?
+        options:
+          - text: { de: Aus NaCl-Molekülen, en: NaCl molecules }
+            correct: false
+            info:
+              de: Die Formel gibt hier nur das Verhältnis an. Sieh dir das Bild vom Kochsalz an.
+              en: Here the formula only gives the ratio. Look at the picture of table salt.
+          - text: { de: "Aus Ionen, abwechselnd positiv und negativ", en: "Ions, positive and negative in turn" }
+            correct: true
+            info:
+              de: Auf ein positives Ion kommt ein negatives. Darum ist das Salz im Ganzen ungeladen.
+              en: There is one negative ion for each positive one. So the salt as a whole has no charge.
+          - text: { de: "Aus ungeladenen Atomen", en: Uncharged atoms }
+            correct: false
+            info:
+              de: Dann gäbe es auch gelöst keine geladenen Teilchen, und die Lampe bliebe aus.
+              en: Then there would be no charged particles in solution either, and the lamp would stay off.
+        explanation:
+          de: Salze bestehen aus Ionen. Nimm die Formel als Verhältnis.
+          en: Salts consist of ions. Read the formula as a ratio.
+        links: *l
+      - type: single-choice
+        id: trockenes-salz
+        text:
+          de: Kochsalz enthält Ionen. Warum leuchtet die Lampe bei trockenem Salz trotzdem nicht?
+          en: Table salt contains ions. Why does the lamp still stay off with dry salt?
+        options:
+          - text: { de: Die Ionen entstehen erst im Wasser., en: The ions are only made in water. }
+            correct: false
+            info:
+              de: Die Ionen sind schon im festen Salz. Vergleiche die Szenen Kochsalz und Salzwasser.
+              en: The ions are already in the solid salt. Compare the scenes of table salt and salt water.
+          - text:
+              {
+                de: Die Ionen haben feste Plätze und können nicht wandern.,
+                en: The ions have fixed places and cannot travel.,
+              }
+            correct: true
+            info:
+              de: Strom braucht geladene Teilchen, die sich bewegen können.
+              en: Current needs charged particles that can move.
+          - text: { de: "Trockene Ionen haben keine Ladung.", en: Dry ions have no charge. }
+            correct: false
+            info:
+              de: Ein Ion ist immer geladen. Überlege, was die Teilchen zum Leiten außer der Ladung brauchen.
+              en: An ion is always charged. Think about what particles need besides charge to conduct.
+        explanation:
+          de: Geladen und beweglich, beides muss gelten.
+          en: Charged and able to move, both are needed.
+        links: *l

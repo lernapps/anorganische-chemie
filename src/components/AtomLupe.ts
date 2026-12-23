@@ -95,8 +95,8 @@ export function niveaus(ordnungszahl: number): Ort[] {
   );
 }
 
-/** A count with its noun: "1 Proton", "2 Protonen", "0 Neutronen". */
-export function zahl(anzahl: number, eins: string, viele: string): string {
+/** A count with its noun: "1 Proton", "2 Protonen", "0 Neutronen". A page gives only the words of its views. */
+export function zahl(anzahl: number, eins = "", viele = ""): string {
   return `${anzahl} ${anzahl === 1 ? eins : viele}`;
 }
 
@@ -107,13 +107,13 @@ export interface Woerter {
   neutronViele: string;
   elektronEins: string;
   elektronViele: string;
-  schaleEins: string;
-  schaleViele: string;
-  stufeEins: string;
-  stufeViele: string;
-  satzKern: string;
-  satzSchalen: string;
-  satzEnergie: string;
+  schaleEins?: string;
+  schaleViele?: string;
+  stufeEins?: string;
+  stufeViele?: string;
+  satzKern?: string;
+  satzSchalen?: string;
+  satzEnergie?: string;
 }
 
 /**
@@ -139,5 +139,5 @@ export function satz(stufe: Stufe, atom: Atomdaten, woerter: Woerter): string {
     aussen: elektronen(je.at(-1) ?? 0),
   };
   const vorlage = { kern: woerter.satzKern, schalen: woerter.satzSchalen, energie: woerter.satzEnergie }[stufe];
-  return vorlage.replace(/\{(\w+)\}/g, (ganz, name: string) => werte[name] ?? ganz);
+  return (vorlage ?? "").replace(/\{(\w+)\}/g, (ganz, name: string) => werte[name] ?? ganz);
 }

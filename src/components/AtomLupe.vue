@@ -56,13 +56,13 @@ const props = defineProps<{
     neutronViele: string;
     elektronEins: string;
     elektronViele: string;
-    schaleEins: string;
-    schaleViele: string;
-    stufeEins: string;
-    stufeViele: string;
-    satzKern: string;
-    satzSchalen: string;
-    satzEnergie: string;
+    schaleEins?: string;
+    schaleViele?: string;
+    stufeEins?: string;
+    stufeViele?: string;
+    satzKern?: string;
+    satzSchalen?: string;
+    satzEnergie?: string;
   };
 }>();
 
