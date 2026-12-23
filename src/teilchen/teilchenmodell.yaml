@@ -16,9 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            Warum fließt Wasser, aber ein Stein nicht? Warum füllt Luft einen ganzen Raum? Wir können die kleinsten Teile der Stoffe nicht sehen. Mit einem Modell stellen wir sie uns vor und erklären damit, was wir beobachten.
+            Im Labor fließt Wasser aus dem Hahn, aber ein Stein bleibt liegen.
+
+            Luft füllt sogar den ganzen Raum. Warum ist das so? Die kleinsten Teile dieser Stoffe kannst du nicht sehen. Deshalb hilft dir ein Modell, also eine Vorstellung von ihnen.
           en: |
-            Why does water flow, but a stone does not? Why does air fill a whole room? We cannot see the smallest parts of substances. With a model we imagine them and use it to explain what we observe.
+            In the laboratory water flows from the tap, but a stone stays where it is.
+
+            Air even fills the whole room. Why is that? You cannot see the smallest parts of these substances. So a model helps you, that is, a way of picturing them.
   - type: section
     id: regel
     title:

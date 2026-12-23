@@ -14,9 +14,13 @@ blocks:
       - type: text
         text:
           de: |
-            [Salzwasser leitet den Strom, reines Wasser nicht.](/teilchen/atombau/#entdecken) Im Salzwasser müssen also geladene Teilchen sein, die sich bewegen. Nicht jeder Stoff besteht aus einzelnen Atomen: Es gibt noch zwei andere Arten von Teilchen.
+            Im Labor [leitet Salzwasser den Strom, reines Wasser nicht](/teilchen/atombau/#entdecken). Also bewegen sich im Salzwasser geladene Teilchen.
+
+            Nicht jeder Stoff besteht aus einzelnen Atomen, also sehr kleinen Teilchen. Es gibt noch zwei andere Arten von Teilchen.
           en: |
-            [Salt water conducts electricity, pure water does not.](/teilchen/atombau/#entdecken) So there must be charged particles in salt water that move. Not every substance consists of single atoms: there are two other kinds of particles.
+            In the laboratory [salt water conducts electricity, pure water does not](/teilchen/atombau/#entdecken). So charged particles are moving in salt water.
+
+            Not every substance consists of single atoms, that is, very small particles. There are two other kinds of particles.
   - type: section
     id: entdecken
     title: { de: Teilchen in vier Stoffen, en: Particles in four substances }

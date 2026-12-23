@@ -14,9 +14,13 @@ blocks:
       - type: text
         text:
           de: |
-            Lea grillt mit ihrer Familie. Am Ende ist von der Holzkohle nur noch ein kleines Häufchen Asche übrig. „Die Kohle ist weg“, sagt Lea. Stimmt das? Ein Versuch im Labor prüft es: In einem verschlossenen Kolben kann nichts heimlich verschwinden.
+            Beim Grillen verschwindet die Holzkohle fast ganz. „Die Kohle ist weg“, sagt Lea.
+
+            Ob das stimmt, zeigt dir eine Lehrkraft im Labor. Sie nimmt einen verschlossenen Glaskolben. Daraus kann nichts heimlich verschwinden.
           en: |
-            Lea is at a barbecue with her family. In the end only a small heap of ash is left of the charcoal. “The charcoal is gone,” says Lea. Is that true? An experiment in the lab tests it: in a closed flask nothing can secretly disappear.
+            At a barbecue the charcoal almost completely disappears. “The charcoal is gone,” says Lea.
+
+            A teacher in the laboratory shows you whether that is true. The teacher uses a closed glass flask. Nothing can secretly disappear from it.
   - type: section
     id: versuch
     title: { de: Versuch, en: Experiment }

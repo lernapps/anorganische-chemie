@@ -3,8 +3,8 @@ title:
   de: Atombau
   en: Atomic structure
 description:
-  de: Salzwasser leitet Strom. Um das zu erklären, schaust du in ein Atom hinein, auf Protonen, Neutronen und Elektronen.
-  en: Salt water conducts electricity. To explain that, you look inside an atom, at protons, neutrons and electrons.
+  de: Leitet Salzwasser Strom? Um das zu erklären, schaust du in ein Atom hinein, auf Protonen, Neutronen und Elektronen.
+  en: Does salt water conduct electricity? To explain that, you look inside an atom, at protons, neutrons and electrons.
 competencies: [atombau-bausteine]
 blocks:
   - type: section
@@ -14,9 +14,13 @@ blocks:
       - type: text
         text:
           de: |
-            Alle Stoffe bestehen aus **Atomen**, sehr kleinen Teilchen. John Dalton stellte sie sich um 1800 als volle Kugeln vor: nichts darin, keine elektrische Ladung. Damit erklärst du vieles. Aber passt das auch zu diesem Versuch?
+            Im Labor prüfst du, welche Stoffe Strom leiten. Alle Stoffe bestehen aus **Atomen**.
+
+            Das sind sehr kleine Teilchen. John Dalton stellte sie sich um 1800 als volle Kugeln vor. Darin war nichts, auch keine elektrische Ladung. Damit erklärst du vieles. Aber passt das auch zu diesem Versuch?
           en: |
-            All substances consist of **atoms**, very small particles. Around 1800 John Dalton imagined them as solid balls: nothing inside, no electric charge. That explains a lot. But does it fit this experiment?
+            In the laboratory you test which substances conduct electricity. All substances consist of **atoms**.
+
+            These are very small particles. Around 1800 John Dalton imagined them as solid balls. There was nothing inside, not even electric charge. That explains a lot. But does it fit this experiment?
   - type: section
     id: entdecken
     title: { de: Versuch und Blick ins Atom, en: Experiment and a look into the atom }

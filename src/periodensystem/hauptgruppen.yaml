@@ -17,9 +17,13 @@ blocks:
       - type: text
         text:
           de: |
-            Elemente in derselben Spalte verhalten sich ähnlich. Der Grund liegt in ihren Atomen: Sie haben gleich viele **Außenelektronen**. Elektronen sind winzige, negativ geladene Teilchen in der Hülle jedes Atoms. Sie sind auf Schalen verteilt, wie Lagen um die Mitte. Außenelektronen sind die Elektronen auf der äußersten Schale. Natrium hat die Schalen 2, 8, 1, also genau ein Außenelektron.
+            Im Labor hängt eine Karte aller Elemente, das Periodensystem. Elemente in derselben Spalte verhalten sich ähnlich: Warum?
+
+            Der Grund liegt in ihren Atomen. Das sind sehr kleine Teilchen. Darin stecken noch kleinere, negativ geladene Teilchen: die **Elektronen**. Sie sitzen um die Mitte des Atoms, in Lagen. Diese Lagen heißen Schalen. Die Elektronen auf der äußersten Schale heißen **Außenelektronen**. Elemente einer Spalte haben gleich viele davon. Natrium hat die Schalen 2, 8, 1, also ein Außenelektron.
           en: |
-            Elements in the same column behave alike. The reason lies in their atoms: they have the same number of **outer electrons**. Electrons are tiny, negatively charged particles around the middle of every atom. They are arranged in shells, like layers. Outer electrons are the electrons on the outermost shell. Sodium has the shells 2, 8, 1, so exactly one outer electron.
+            A map of all elements hangs in the laboratory, the periodic table. Elements in the same column behave alike: why?
+
+            The reason lies in their atoms. These are very small particles. Inside them are even smaller, negatively charged particles: the **electrons**. They sit around the middle of the atom, in layers. These layers are called shells. The electrons on the outermost shell are called **outer electrons**. Elements of one column have the same number of them. Sodium has the shells 2, 8, 1, so one outer electron.
   - type: section
     id: entdecken
     title:

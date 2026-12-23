@@ -19,8 +19,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Ein Gerät namens Massenspektrometer sortiert Atome nach ihrer Masse. Bei Chlor zeigt es eine Überraschung: Es gibt **zwei Sorten**. Etwa 76 von 100 Atomen haben die Massenzahl 35, etwa 24 die Massenzahl 37. Trotzdem ist alles Chlor. Wie passt das zusammen?",
-                  "en": "A device called a mass spectrometer sorts atoms by their mass. With chlorine it shows a surprise: there are **two sorts**. About 76 out of 100 atoms have the mass number 35, about 24 the mass number 37. Still, all of it is chlorine. How does that fit?",
+                  "de": "Im Labor steht ein Gerät, das Atome nach ihrer Masse sortiert. Atome sind sehr kleine Teilchen.\n\nDas Gerät heißt Massenspektrometer. Bei Chlor zeigt es eine Überraschung: Es gibt **zwei Sorten**. Etwa 76 von 100 Atomen haben die Massenzahl 35. Etwa 24 haben die Massenzahl 37. Trotzdem ist alles Chlor. Wie passt das zusammen?",
+                  "en": "In the laboratory there is a device that sorts atoms by mass. Atoms are very small particles.\n\nThe device is called a mass spectrometer. With chlorine it shows a surprise: there are **two sorts**. About 76 out of 100 atoms have the mass number 35. About 24 have the mass number 37. Still, all of it is chlorine. How does that fit?",
                 },
             },
             { "type": "text", "text": { "de": "**Ebene: Teilchen.**", "en": "**Level: particle.**" } },

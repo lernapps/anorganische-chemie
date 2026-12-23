@@ -57,3 +57,6 @@
 - 17 (allgemeine Rückmeldung bei Auswahl/Zuordnung): je Option eigene Fehlereinträge, nicht billig; Tipp steht bereit.
 - 20: Hinweise des Checks bleiben (Seiten für #418, Textlast `periodensystem-lesen`, `atombau`).
 - 21: `teilchenarten-zuordnen` umgebaut; `metall-eigenschaft` und `rubidium-vorhersage` bleiben in der Selbsteinschätzung.
+
+## Nachprüfung der Lernprüfung (`.vibe/lernpruefung-nachpruefung.md`)
+- Funde 1–6 bestätigt behoben; die sieben „kann später“-Punkte dort sind offen.

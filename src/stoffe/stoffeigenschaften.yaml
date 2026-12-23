@@ -22,9 +22,13 @@ blocks:
       - type: text
         text:
           de: |
-            Warum sind Stromkabel aus Kupfer und Töpfe aus Metall, aber Getränke aus Flüssigkeiten? Jeder Stoff hat Eigenschaften, an denen man ihn erkennt und die zeigen, wofür er sich eignet. Beim Untersuchen gelten die Regeln zur [Sicherheit beim Experimentieren](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/).
+            Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest dort. Auf dem Tisch liegen Kupfer und Eisen. Solche Materialien nennt man Stoffe. Woran erkennst du sie, und wofür taugen sie?
+
+            Beim Untersuchen gelten die Regeln zur [Sicherheit beim Experimentieren](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/).
           en: |
-            Why are power cables made of copper and pots made of metal, but drinks made of liquids? Every substance has properties that help you recognise it and that show what it is good for. When you examine substances, follow the rules for [safety in experiments](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/) (German).
+            Chemistry often happens in a laboratory. Imagine you work there. Copper and iron lie on the bench. Materials like these are called substances. How do you recognise them, and what are they good for?
+
+            When you examine substances, follow the rules for [safety in experiments](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/) (German).
   - type: section
     id: regel
     title:

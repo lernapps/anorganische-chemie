@@ -16,12 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Lithium, Natrium und Kalium stehen im Periodensystem untereinander. Auf der Karte sieht man nur Zahlen
-            und Zeichen. Warum sollten sich diese drei Metalle ähnlich verhalten? Die Karte allein erklärt das nicht.
-            Schau zuerst zu, was die Stoffe tun.
-          en: Lithium, sodium and potassium stand one below the other in the periodic table. The map shows only numbers
-            and symbols. Why should these three metals behave alike? The map alone does not explain it. First watch
-            what the substances do.
+          de: "Im Labor hängt das Periodensystem, eine Karte aller Elemente. Lithium, Natrium und Kalium stehen darauf untereinander.\n\nDie Karte zeigt nur Zahlen und Zeichen. Warum sollten sich diese drei Metalle ähnlich verhalten? Schau zuerst zu, was die Stoffe tun."
+          en: "The periodic table, a map of all elements, hangs in the laboratory. On it, lithium, sodium and potassium stand one below the other.\n\nThe map shows only numbers and symbols. Why should these three metals behave alike? First watch what the substances do."
   - type: section
     id: versuch
     title:

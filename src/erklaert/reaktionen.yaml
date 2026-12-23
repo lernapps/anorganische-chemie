@@ -16,11 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            Die Edelgase Neon und Argon reagieren fast nie. Natrium und Chlor reagieren dagegen heftig. Was unterscheidet
-            sie? Schau zuerst, was passiert.
-          en: The noble gases neon and argon almost never react. Sodium and chlorine, however, react violently. What
-            is the difference? First look at what happens.
+          de: "Im Labor gibt es Gase, die fast nie reagieren: Neon und Argon. Man nennt sie Edelgase.\n\nNatrium und Chlor reagieren dagegen heftig. Was unterscheidet sie? Schau zuerst, was passiert."
+          en: "In the laboratory there are gases that almost never react: neon and argon. They are called noble gases.\n\nSodium and chlorine, however, react violently. What is the difference? First look at what happens."
   - type: section
     id: versuch
     title:

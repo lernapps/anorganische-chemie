@@ -14,9 +14,13 @@ blocks:
       - type: text
         text:
           de: |
-            In einer Kiste liegen ein Kupferblech, ein Eisenstück und gelber Schwefel. Alle drei sind **Elemente**, also Grundstoffe. Für ein neues Kabel kommt aber nicht jeder davon in Frage. Welcher Stoff leitet Strom? Schau dir den Versuch an und rate vor jedem Schritt: Leuchtet die Lampe?
+            Im Labor suchst du Material für ein neues Kabel. Vor dir liegen Kupfer, Eisen und gelber Schwefel.
+
+            Alle drei sind **Elemente**, also Grundstoffe. Aber welcher leitet Strom? Schau dir den Versuch an. Rate vor jedem Schritt: Leuchtet die Lampe?
           en: |
-            A box holds a sheet of copper, a piece of iron and some yellow sulfur. All three are **elements**, that is, basic substances. But not each of them will do for a new cable. Which substance conducts electricity? Watch the experiment and guess before each step: will the lamp light up?
+            In the laboratory you are looking for material for a new cable. Copper, iron and yellow sulfur lie in front of you.
+
+            All three are **elements**, that is, basic substances. But which one conducts electricity? Watch the experiment. Guess before each step: will the lamp light up?
   - type: section
     id: versuch
     title: { de: Versuch, en: Experiment }

@@ -16,9 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            Fast alles um dich herum ist ein Stoff: Wasser, Luft, Metall, Milch. Wer Stoffe ordnen will, fragt zuerst: Ist das eine einzige Stoffart oder sind mehrere gemischt?
+            Im Labor willst du heute Stoffe ordnen: Wasser, Luft, Eisen, Milch.
+
+            Zuerst fragst du: Ist das nur ein Stoff? Oder sind mehrere gemischt?
           en: |
-            Almost everything around you is a substance: water, air, metal, milk. To sort substances, first ask: is this a single kind of substance, or are several mixed together?
+            In the laboratory you want to sort substances today: water, air, iron, milk.
+
+            First you ask: is this just one substance? Or are several mixed together?
   - type: section
     id: regel
     title:

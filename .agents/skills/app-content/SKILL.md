@@ -121,6 +121,23 @@ task must work without its page: an exercise that says "Schau auf die Karte" or 
   off limits). Dangerous experiments are shown only, without amounts or instructions.
 - Chemistry notation only with `\ce{…}` and `\pu{…}`; temperatures in °C, density in g/cm³.
 
+## Page openings (Einstiege, epic lernapps/apps#428, Nachtrag 4)
+
+- Every learning page opens the `warum` text so that somebody who lands there by chance knows where they are and what they
+  do: world → role → thing → question, each sentence building on the one before; new words are introduced before use.
+- One world and role throughout: the learner works in a laboratory. „Stell dir vor“ appears once in the app, on the first
+  learning page; follow pages just name the place („Im Labor …“). Dangerous experiments are shown by a teacher.
+- Sentences of an opening: one thought each, at most about 15 words. Explain a new word in its own sentence, not as an
+  insert between commas. At most two new words; the rest comes where it is needed (move cut explanations there).
+- First learning page of the app: three to five short sentences. Chapter start and follow page: one or two sentences for
+  world and role that also work alone, then the page's content. When `stoffe` leaves for #418, `daltons-atommodell`
+  becomes the first learning page: give it three to five sentences.
+- `recap` pages get no world and no role (`recap-no-setting`).
+- The opening (and the page `description`) never gives away what the learner is asked to guess. Hazard notes stay with
+  the experiment. The learning goal comes after the world.
+- Check: read only the first paragraph; can a newcomer say where they are, what they do and why? Cut any sentence that
+  is not missed.
+
 ## Exercise patterns
 
 - Zuordnen/Benennen: `matching` (right entries must be different) or `single-choice`; every wrong option has `info`.

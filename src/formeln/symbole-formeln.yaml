@@ -16,9 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            Auf einer Flasche steht **CO**, auf einem Werkzeug **Co**. Das eine ist ein giftiges Gas, das andere ein Metall. Ein einziger Buchstabe entscheidet. Chemiker schreiben Stoffe mit einer Kurzschrift aus **Symbolen** und **Formeln**, die überall auf der Welt gleich gelesen wird.
+            Im Labor steht auf einer Flasche **CO**. Auf einem Werkzeug steht **Co**.
+
+            Das eine ist ein giftiges Gas, das andere ein Metall. Diese Kurzschrift liest man überall auf der Welt gleich. Sie besteht aus **Symbolen** und **Formeln**.
           en: |
-            A bottle is labelled **CO**, a tool is labelled **Co**. One is a poisonous gas, the other a metal. A single letter decides. Chemists write substances in a shorthand of **symbols** and **formulas** that is read the same way all over the world.
+            In the laboratory a bottle is labelled **CO**. A tool is labelled **Co**.
+
+            One is a poisonous gas, the other a metal. This shorthand is read the same way all over the world. It consists of **symbols** and **formulas**.
   - type: section
     id: entdecken
     title: { de: Die Zeichen, en: The symbols }

@@ -16,13 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            Lithium, Natrium und Kalium haben alle ein Außenelektron. Trotzdem reagiert Kalium viel heftiger als Lithium.
-            Also muss sich noch etwas ändern. Wer diese Änderungen kennt, kann auch Elemente einschätzen, die nie gezeigt
-            wurden.
-          en: Lithium, sodium and potassium all have one outer electron. Still, potassium reacts much more violently
-            than lithium. So something else must change. If you know these changes, you can judge elements that were
-            never shown to you.
+          de: "Im Labor zeigt eine Lehrkraft, wie drei Metalle mit Wasser reagieren. Kalium reagiert viel heftiger als Lithium.\n\nTrotzdem haben Lithium, Natrium und Kalium alle ein Außenelektron. Das ist ein Elektron ganz außen im Atom. Also muss sich noch etwas ändern. Wer diese Änderungen kennt, kann auch unbekannte Elemente einschätzen."
+          en: "In the laboratory a teacher shows how three metals react with water. Potassium reacts much more violently than lithium.\n\nStill, lithium, sodium and potassium all have one outer electron. This is an electron at the very outside of the atom. So something else must change. If you know these changes, you can also judge unfamiliar elements."
   - type: section
     id: entdecken
     title:
