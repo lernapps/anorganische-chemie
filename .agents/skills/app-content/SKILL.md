@@ -87,7 +87,7 @@ Page and exercise ids (page file, exercise id):
 - Ordnen: `ordering` for a fixed order; with data `generated` and `compare: order`
   (`siedetemperatur-ordnen`: three drawn records `a`, `b`, `c` with `where` for distinct ones; a list cannot be a
   placeholder).
-- Ablesen: `generated` with `given: { e: { pick: 1, from: { data: elemente } } }` and `compare: number` or
+- Ablesen: `generated` with `given: { e: { pick: 1, from: { data: elementprofile } } }` and `compare: number` or
   `{ choice: [...] }` (`zustand-bestimmen`). A mistake may not equal the answer for any record, so some have none; the hint
   then says where to look.
 - Finden: component `ElementFinder` (exercise) on the map of the 44 elements: task types `name`, `number`, `position` (period
@@ -109,13 +109,18 @@ Page and exercise ids (page file, exercise id):
 - Aufbauen: component `AtomBuilder` (exercise, elements 1–10): set protons, neutrons, electrons for a given element;
   checks the property, not one model solution.
 - Entdecken: component `PeriodicTable` (not an exercise), section `entdecken` of the three pages of `periodensystem`: colour map
-  of the 44 elements; tap an element for a profile (shell picture, common compounds, uses, one "Wusstest du?" fact), tap a group
+  of the 44 elements (pages `periodensystem-lesen` and `hauptgruppen`); tap an element for a profile (shell picture, common compounds, uses, one "Wusstest du?" fact), tap a group
   or kind in the legend to highlight it, tap a period number to highlight a row (prop `labels.periodText`), arrow keys move
-  between elements. Props: `mode` (`group` or `kind`) and `toggle` (switch between "Nach Hauptgruppe" and "Nach Art", only on
-  `metalle-nichtmetalle`), `kinds`. All texts are props of the block (de, en); its `nojs` text lists every element with the same
-  facts (grouped by kind on the kind page).
+  between elements. Props: `mode` (`group` or `kind`), `toggle` and `kinds` (no page uses them at present). All texts are props of the block (de, en); its `nojs` text lists every element with the same
+  facts.
+- Karte (C-03, shared by the chemistry explainers, spec lernapps/apps branch `konzepte/chemie`): component
+  `PeriodensystemAnzeige` (not an exercise; files `src/components/PeriodensystemAnzeige.{vue,ts,test.ts}`, data
+  `src/data/elemente.yaml`, a copy of `konzepte/daten`, never edited by hand). Props: `elemente: { data: elemente }`,
+  `sichten` (`art`, `masse`, `en`: only those the page needs), `nebengruppen` (`aus`, `zuschaltbar` (default), `an`),
+  `auswahl` (symbol), `texte` (all texts by language; `komma` is "," / "."; `periode` and `hauptgruppe` hold `{n}`). The
+  block needs a `nojs` text. On `metalle-nichtmetalle` it stands in place of `PeriodicTable`; the other two pages follow when rebuilt (plan 05).
 - Visualisieren: component `ParticleModel` (not an exercise) with a temperature slider and a `nojs` text.
-- Data files `src/data/`: `stoffe.yaml` (9 pure substances: state, melting and boiling point), `elemente.yaml` (all 44
+- Data files `src/data/`: `stoffe.yaml` (9 pure substances: state, melting and boiling point), `elementprofile.yaml` (all 44
   elements of the eight main groups without the superheavy ones: `number`, `shells`, `group`, `mainGroup`, `outer`
   electrons, `period`, `kind`, `kindId`, and for the profiles of `PeriodicTable` the lists `compounds` and `uses`, the
   `fact` and, where fewer exist, a `note`), `atome.yaml` (elements 1–20 with mass number and neutrons, because the most common isotope is not clear for
@@ -132,7 +137,7 @@ Page and exercise ids (page file, exercise id):
 - Teilchenmodell: component `ParticleModel` with a temperature slider and a `nojs` text, and a `table` of the three states.
   No bundled images so far; own images would go to `src/images/` with `source: eigene Arbeit` and a licence.
 - Atommodell: drawn live by the component `AtomBuilder` (nucleus, shells K–N). Periodensystem: the component `PeriodicTable`
-  (main groups as columns, periods as rows, symbol and atomic number per cell), built from `elemente.yaml`; no static table.
+  (main groups as columns, periods as rows, symbol and atomic number per cell), built from `elementprofile.yaml`; no static table.
 - Every figure: `alt` says what it shows, caption what to look at; works at 360 px.
 - Origin of drawings: own work, code of this repository (MIT); no third-party images.
 
@@ -151,7 +156,7 @@ Page and exercise ids (page file, exercise id):
 
 ## Element profiles (PeriodicTable)
 
-- Per element in `src/data/elemente.yaml` (the blocks name it: `props.elements: { data: elemente }`, once for all pages;
+- Per element in `src/data/elementprofile.yaml` (the blocks name it: `props.elements: { data: elementprofile }`, once for all pages;
   never copy it into a block): 2–3 common compounds (formula with plain digits, shown with subscripts; a short
   text), 2–3 uses, one "Wusstest du?" fact, and a `note` where fewer exist (noble gases, rare or radioactive elements).
 - Written in own words from the German Wikipedia article of the element (sections Verwendung, Verbindungen, Vorkommen,

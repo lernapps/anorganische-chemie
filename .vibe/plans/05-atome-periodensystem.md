@@ -94,11 +94,12 @@ keine Klassenstufe in Texten, Titel oder Katalog; Schreibweisen nach epic/regeln
 
 | Teil | Stand |
 |---|---|
-| C-03 | in Arbeit |
+| C-03 | fertig (Tests, `lernapps check`, Browser DE/EN, 360 px, dunkel); auf `metalle-nichtmetalle` eingebunden (Sicht `art`), `masse`/`en` nur vorübergehend im Browser geprüft |
 | Kapitel 1–5 | offen; Versuche warten auf C-02, Teilchenbilder auf C-01 |
 
 C-03 (Kopiervorlage): `src/components/PeriodensystemAnzeige.{vue,ts,test.ts}`, Daten `src/data/elemente.yaml`.
 Props: `elemente`, `sichten`, `nebengruppen?`, `auswahl?`, `texte` (Felder: siehe `defineProps`); Block braucht `nojs`.
+`metalle-nichtmetalle` zeigt C-03 statt `PeriodicTable`; dessen Steckbriefe bleiben auf den zwei anderen Seiten.
 
 ### Funde an Vorlage, Werkzeug, Karte
 
@@ -203,7 +204,7 @@ mit „Das siehst du“ und danach „So erklärst du es“. Marke Stoff/Teilche
 - [ ] Load skill `lernapps-<archetype>` and the content guide.
 <!-- archetype: code-start -->
 <!-- tasks: slices: one per competency, as written in Plan -->
-- [ ] C-03 `PeriodensystemAnzeige` mit Daten und Tests (allein).
+- [x] C-03 `PeriodensystemAnzeige` mit Daten und Tests (allein).
 - [ ] Atom-Lupe (allein, vor Kapitel 3).
 - [ ] Slice 1: periodensystem-lesen (Musterseite, zuerst).
 - [ ] Slice 2: metalle-und-nichtmetalle.

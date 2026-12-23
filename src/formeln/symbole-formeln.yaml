@@ -128,7 +128,7 @@ blocks:
             pick: 4
             distinct: true
             from:
-              data: elemente
+              data: elementprofile
         task:
           text:
             de: Ordne jedem Element sein Symbol zu.

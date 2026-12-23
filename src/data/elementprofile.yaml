@@ -9,7 +9,7 @@
 # compounds, uses, fact, note: Verbindungen, Verwendungen, "Wusstest du?" und ein Hinweis (nur wo es weniger gibt) für die
 # Profile der Karte (Komponente PeriodicTable); in eigenen Worten nach den Artikeln der Elemente auf de.wikipedia.org,
 # jede Aussage am geöffneten Artikel geprüft (siehe den Inhaltsleitfaden). Die Komponenten nehmen die Datei als Liste
-# (props.elements: { data: elemente }) und lesen daraus die Felder, die sie deklarieren.
+# (props.elements: { data: elementprofile }) und lesen daraus die Felder, die sie deklarieren.
 - symbol:
     de: H
     en: H

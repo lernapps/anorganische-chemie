@@ -146,7 +146,7 @@ blocks:
               text:
                 de: Sie reagieren nur unter extremen Bedingungen, sind einatomig und bei Raumtemperatur Gase. Helium ist das häufigste Edelgas, auf der Erde ist es Argon.
                 en: They react only under extreme conditions, consist of single atoms and are gases at room temperature. Helium is the most common noble gas, on Earth it is argon.
-          elements: { data: elemente }
+          elements: { data: elementprofile }
         nojs:
           de: |
             **I · Alkalimetalle (und Wasserstoff):** Silbrig glänzende, reaktive Metalle mit einem Außenelektron, das sie leicht abgeben. Wasserstoff steht auch in dieser Gruppe, ist aber kein Alkalimetall.
@@ -347,7 +347,7 @@ blocks:
             solutionAll:
               de: "Richtig sind: {names}."
               en: "The right answers are: {names}."
-          elements: { data: elemente }
+          elements: { data: elementprofile }
           groups: &groups
             - group: 1
               roman:
@@ -471,7 +471,7 @@ blocks:
             solutionSome:
               de: "Richtig sind zum Beispiel: {names}."
               en: "Right answers are, for example: {names}."
-          elements: { data: elemente }
+          elements: { data: elementprofile }
           groups: *groups
           types:
             - outer
@@ -517,7 +517,7 @@ blocks:
             solutionOne:
               de: "Richtig ist: {names}."
               en: "The right answer is: {names}."
-          elements: { data: elemente }
+          elements: { data: elementprofile }
           groups: *groups
           types:
             - position
