@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Atome, Symbole und Formeln
-  en: Atoms, symbols and formulas
+  de: Daltons Atome, Symbole und Formeln
+  en: "Dalton's atoms, symbols and formulas"
 summary:
   de: Du erklärst mit Daltons Atomen, warum die Masse gleich bleibt, und schreibst Stoffe mit Symbolen und Formeln.
   en: You use Dalton's atoms to explain why mass stays the same, and you write substances with symbols and formulas.
@@ -10,3 +10,14 @@ pages:
   - daltons-atommodell
   - symbole-formeln
   - formeln-von-verbindungen
+selfAssessment:
+  pages:
+    - exercises:
+        - /formeln/daltons-atommodell/#waage-nach-verbrennen
+        - /formeln/daltons-atommodell/#sauerstoff-atome-vorher
+    - exercises:
+        - /formeln/symbole-formeln/#symbol-zuordnen
+        - /formeln/symbole-formeln/#elemente-zaehlen
+    - exercises:
+        - /formeln/formeln-von-verbindungen/#formel-bauen
+        - /formeln/formeln-von-verbindungen/#atome-in-ammoniak

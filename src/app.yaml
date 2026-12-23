@@ -2,25 +2,23 @@
 format: 2
 strand: chemie/stoffe-und-teilchen
 title:
-  de: Anorganische Chemie – Einstieg
-  en: Inorganic chemistry – first steps
+  de: Atome und Periodensystem
+  en: Atoms and the periodic table
 intro:
   de: |
-    Woraus bestehen Stoffe? Du lernst Reinstoffe und Gemische kennen, baust Atome, liest das Periodensystem und schreibst Elemente und Verbindungen mit Symbolen und Formeln. Auf jeder Seite übst du selbst.
-    Für die unteren Klassenstufen (Klasse 7 und 8).
+    Woraus bestehen Stoffe? Aus Atomen. Du schreibst sie mit Symbolen und Formeln, schaust in ihr Inneres und findest heraus, warum das Periodensystem so aufgebaut ist. Auf jeder Seite übst du selbst.
   en: |
-    What are substances made of? You learn about pure substances and mixtures, build atoms, read the periodic table and write elements and compounds with symbols and formulas. You practise on every page.
-    For the lower grades (grades 7 and 8).
+    What are substances made of? Atoms. You write them with symbols and formulas, look inside them and find out why the periodic table is built the way it is. You practise on every page.
 languages:
   - de
   - en
 chapters:
   - stoffe
-  - teilchen
+  - formeln
   - periodensystem
+  - teilchen
   - schalen
   - erklaert
-  - formeln
 sources:
   - title:
       de: Bildungsstandards im Fach Chemie für den Mittleren Schulabschluss (KMK, 2004)
@@ -30,3 +28,11 @@ sources:
       de: Chemie (Serlo, CC BY-SA 4.0)
       en: Chemistry (Serlo, CC BY-SA 4.0, German)
     url: https://de.serlo.org/chemie
+  - title:
+      de: Atommassen und Isotope (CIAAW)
+      en: Atomic weights and isotopes (CIAAW)
+    url: https://www.ciaaw.org/isotopic-abundances.htm
+  - title:
+      de: Ionisierungsenergien (NIST Atomic Spectra Database)
+      en: Ionisation energies (NIST Atomic Spectra Database, English)
+    url: https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html

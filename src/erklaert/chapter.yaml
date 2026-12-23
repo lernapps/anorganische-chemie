@@ -9,3 +9,14 @@ pages:
   - periodensystem-und-atombau
   - trends
   - reaktionen
+selfAssessment:
+  pages:
+    - exercises:
+        - /erklaert/periodensystem-und-atombau/#gruppe-aus-schalen
+        - /erklaert/periodensystem-und-atombau/#rubidium-vorhersage
+    - exercises:
+        - /erklaert/trends/#groesse-ordnen
+        - /erklaert/trends/#caesium-vorhersage
+    - exercises:
+        - /erklaert/reaktionen/#ionenladung
+        - /erklaert/reaktionen/#salz-verhaeltnis

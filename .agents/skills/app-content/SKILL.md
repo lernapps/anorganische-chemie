@@ -5,63 +5,92 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-Explainer "Anorganische Chemie – Einstieg" (de, en) for Klasse 7/8 (assumption of the creator, not fixed by a Lehrplan).
-Plan: `.vibe/plans/01-anorganische-chemie.md`; current work: `.vibe/plans/05-atome-periodensystem.md`.
-Being rebuilt as "Atome und Periodensystem" (lernapps/apps#420, strand `chemie/stoffe-und-teilchen`): no school year in
-any text, levels Stoff/Teilchen/Formel marked, observe before explaining; `stoffe/*` and `teilchen/teilchenmodell` move
-to #418 and stay until that explainer is online. Extensions (Bindungen): issue #1. Die Reaktionsseiten stehen in der App
-chemie-reaktionen (Strang `chemie/chemische-reaktion`, Plan `.vibe/plans/04-reaktionen-abgeben.md`).
+Explainer "Atome und Periodensystem" / "Atoms and the periodic table" (de, en; lernapps/apps#420, strand
+`chemie/stoffe-und-teilchen`; id and address stay `anorganische-chemie`). No school year in any text, title, README or
+catalog entry. Levels Stoff/Teilchen/Formel are marked above every picture, observe before explaining.
+Plan: `.vibe/plans/05-atome-periodensystem.md` (first version: `01-…`); chapter notes: `.vibe/notes/`.
+The chapter `stoffe` and `teilchen/teilchenmodell` move to #418 and stay until that explainer is online. Extensions
+(Bindungen): issue #1 and #422. Die Reaktionsseiten stehen in der App chemie-reaktionen (Strang
+`chemie/chemische-reaktion`, Plan `.vibe/plans/04-reaktionen-abgeben.md`).
 
 ## Curriculum
 
-- Schulform, Land: none (creator wants no Landeslehrplan). Jahrgang: Klasse 7/8 (assumption).
+- Schulform, Land: none (creator wants no Landeslehrplan). The competencies and their ids are those of the learning map
+  (`https://lernapps.net/apps/map/chemie.json`); each page names them in `competencies`. Never change the map.
 - Orientation: KMK, Bildungsstandards im Fach Chemie für den Mittleren Schulabschluss (Jahrgangsstufe 10), Beschluss
   vom 16.12.2004, https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2004/2004_12_16-Bildungsstandards-Chemie.pdf.
   Used: F 1.1–1.3, F 2.1–2.3, F 3.1, E 7. The standards end at Klasse 10; order and depth for Klasse 7/8 are
-  derived by us, not quoted from a Lehrplan.
+  derived from the map and #420, not quoted from a Lehrplan.
 - The creator's own material: none. The app follows the competencies below.
 
 ## Competencies
 
-1. Kapitel `stoffe` (Stoffe und ihre Eigenschaften), KMK F 1.1, F 2.1, F 2.3
-   - Ich kann Reinstoffe und Gemische unterscheiden.
-   - Ich kann Stoffe nach ihren Eigenschaften ordnen.
-   - Ich kann aus den Eigenschaften eines Stoffs auf seine Verwendung schließen.
-2. Kapitel `teilchen` (Teilchenmodell und Atombau), KMK F 1.2, F 1.3, F 2.2
-   - Ich kann mit dem Teilchenmodell erklären, warum ein Stoff fest, flüssig oder gasförmig ist.
-   - Ich kann den Bau eines Atoms mit einem Atommodell zeichnen.
-   - Ich kann Protonen, Neutronen und Elektronen einem Atom zuordnen.
-3. Kapitel `periodensystem` (Periodensystem), KMK E 7, F 2.1
-   - Ich kann aus dem Periodensystem Ordnungszahl und Elementsymbol ablesen.
-   - Ich kann Elemente einer Gruppe oder Periode zuordnen.
-   - Ich kann Metalle und Nichtmetalle unterscheiden.
-4. Kapitel `formeln` (Symbole und Formeln), KMK F 3.1
-   - Ich kann Elemente und einfache Verbindungen mit Symbolen und Formeln schreiben.
+The "Ich kann …" sentences are those of the learning map for these ids. Chapters in the order of `src/app.yaml`; page
+files in `src/<chapter>/`, then competency ids and exercise ids (never rename or reuse an id).
 
-Page and exercise ids (page file, exercise id):
-- `stoffe`: `src/stoffe/reinstoffe-gemische.yaml` (`gemische-finden`, `salzwasser-reinstoff`);
-  `src/stoffe/stoffeigenschaften.yaml` (`zustand-bestimmen`, `siedetemperatur-ordnen`, `kupfer-kabel`).
-- `teilchen`: `src/teilchen/teilchenmodell.yaml` (`zustand-beschreibung`, `wasser-fliesst`, `teilchen-groesser`, component
-  `ParticleModel`); `src/teilchen/atombau.yaml` (component `AtomBuilder` id `atom-bauen`, `neutronen-berechnen`).
-- `periodensystem`: `periodensystem-lesen.yaml` (`element-finden`, `ordnungszahl-finden`, `periode-hauptgruppe-finden`,
-  `periode-bedeutung`, `atommasse-ablesen`, `hauptgruppe-ablesen`); `hauptgruppen.yaml` (`hauptgruppe-finden`, `aussenelektronen-finden`, `platz-finden`,
-  `hauptgruppe-brom`); `metalle-nichtmetalle.yaml` (`art-finden`, `metalle-fest`, `metall-eigenschaft`, `bor-halbmetall`).
-- `formeln`: `symbole-formeln.yaml` (`symbol-zuordnen`, `atome-ammoniak`, `atome-methan`).
+`stoffe` (Stoffe und ihre Eigenschaften, moves to #418; first because `teilchenmodell` builds on it)
+- `stoffeigenschaften` (stoffeigenschaften-beschreiben, aggregatzustaende-beschreiben, schmelz-und-siedetemperatur,
+  stoffe-erkennen-und-verwenden): `zustand-bestimmen`, `siedetemperatur-ordnen`, `kupfer-kabel`.
+- `reinstoffe-gemische` (reinstoffe-und-gemische): `gemische-finden`, `salzwasser-reinstoff`.
+
+`formeln` (Daltons Atome, Symbole und Formeln)
+- `wiederholung`: recap (elemente-und-verbindungen, massenerhaltung), no exercise. When `teilchenmodell` leaves for #418,
+  add `chemie/teilchenmodell` to this recap and change the link on `daltons-atommodell`.
+- `daltons-atommodell` (daltonsches-atommodell): `masse-bleibt`, `sauerstoff-atome-vorher`, `waage-nach-verbrennen`,
+  `neue-atome`.
+- `symbole-formeln` (symbole-der-elemente, formeln-von-verbindungen): `symbol-zuordnen`, `atome-ammoniak`,
+  `atome-methan`, `co-oder-co`, `elemente-zaehlen`.
+- `formeln-von-verbindungen` (formeln-von-verbindungen): `formel-bauen` (component `FormelBaukasten`),
+  `atome-in-ammoniak`, `schreibweisen-deuten`, `schwefeldioxid-schreiben`.
+
+`periodensystem` (Das Periodensystem als Karte)
+- `periodensystem-lesen` (periodensystem-lesen): `element-finden`, `ordnungszahl-finden`, `periode-hauptgruppe-finden`,
+  `periode-bedeutung`, `atommasse-ablesen`, `hauptgruppe-ablesen`.
+- `hauptgruppen` (hauptgruppen; `ahead: schalenmodell`): `hauptgruppe-finden`, `aussenelektronen-finden`,
+  `platz-finden`, `hauptgruppe-brom`, `aussen-aus-gruppe`.
+- `metalle-nichtmetalle` (metalle-und-nichtmetalle): `versuch-beobachtung`, `art-finden`, `metalle-fest`,
+  `metall-eigenschaft`, `bor-halbmetall`, `metall-ordnungszahl`.
+
+`teilchen` (Kern und Hülle: Atome, Ionen und Moleküle)
+- `teilchenmodell` (teilchenmodell, aggregatzustaende-mit-teilchenmodell; moves to #418): `zustand-beschreibung`,
+  `wasser-fliesst`, `teilchen-groesser`.
+- `atombau` (atombau-bausteine): `leitfaehigkeit-beobachtung`, `atom-bauen` (`AtomBuilder`), `neutronen-berechnen`.
+- `atome-ionen-molekuele` (atome-ionen-und-molekuele-unterscheiden): `teilchenarten-zuordnen`, `ladung-bestimmen`,
+  `kochsalz-teilchen`, `trockenes-salz`.
+
+`schalen` (Schalen und Energiestufen)
+- `ordnungszahl-massenzahl` (ordnungszahl-und-massenzahl): `isotop-neutronen`, `isotop-elektronen`, `isotop-erkennen`,
+  `atommasse-durchschnitt`.
+- `schalenmodell` (schalenmodell): `schalen-bauen` (`SchalenBaukasten`), `aussenelektronen-zaehlen`,
+  `aussenelektronen-ordnen`, `gleiche-aussenschale`.
+- `energiestufen` (atommodell-mit-energiestufen): `sprung-lesen`, `sprung-erklaeren`, `am-leichtesten`.
+
+`erklaert` (Das Periodensystem erklärt)
+- `periodensystem-und-atombau` (periodensystem-und-atombau): `gruppe-aus-schalen`, `naechstes-in-gruppe`,
+  `helium-platz`, `rubidium-vorhersage`, `strontium-platz`.
+- `trends` (eigenschaften-im-periodensystem): `groesse-ordnen`, `ionisierung-gruppe`, `halogen-heftig`,
+  `caesium-vorhersage`.
+- `reaktionen` (reaktionen-mit-atommodell-vorhersagen): `ionenladung`, `kalium-brom`, `edelgas-traege`,
+  `salz-verhaeltnis`, `oxid-begruenden`.
 
 ## Content structure
 
-- Chapter folder `src/<chapter>/` with `chapter.yaml` (title, summary, pages), listed in `src/app.yaml`.
-- Chapters and pages: `stoffe` (`reinstoffe-gemische`, `stoffeigenschaften`); `teilchen` (`teilchenmodell`, `atombau`);
-  `periodensystem` (`periodensystem-lesen`, `hauptgruppen`, `metalle-nichtmetalle`); `formeln` (`symbole-formeln`).
-- Every page has the sections in this order and with these ids: `warum`, `regel`, `beispiel` (a box `example`),
-  `uebung`. Titles: Warum, Regel, Beispiel, Übung (English: Why, Rule, Example, Practice). Every page has at least one
-  exercise in `uebung`.
-- Exception: the three pages of the chapter `periodensystem` have a second section `entdecken` (after `warum`) with the
-  component `PeriodicTable` or `PeriodensystemAnzeige` (its `nojs` text is the text version) and end with the exercise component `ElementFinder`; the
-  rule text is kept to a few sentences and the definitions. Every page also needs one standard exercise (quiz type or
-  `generated`): an exercise component alone does not count as the page's exercise (build message "the page has no exercise").
-- A page explains one competency group in about 150–250 words in plain German plus figure and exercises.
+- Chapter folder `src/<chapter>/` with `chapter.yaml` (title, summary, pages, `selfAssessment`), listed in `src/app.yaml`.
+- A content page has `warum`, `regel`, `beispiel` (a box `example`), `uebung`, with these ids and the titles Warum, Regel,
+  Beispiel, Übung (Why, Rule, Example, Practice). Where the page has one, `versuch` (experiment with `VersuchAnzeige`) or
+  `entdecken` (a component) stands after `warum`. Every page needs one standard exercise (quiz type or `generated`): an
+  exercise component alone does not count.
+- A page explains one competency group in about 150–250 words plus figure and exercises; at most 4 text blocks in a row.
+  It starts with easy, not trivial exercises and ends with harder ones; no exercise can be solved without the page
+  (`generated`: naive solvers in `components/*Aufgaben.ts`, tested over 67 seeds).
 - Ids short and stable; never reuse a removed id (`explainer-stable-ids`).
+
+## Self-assessment
+
+`selfAssessment` in each `chapter.yaml` (not `stoffe`: it moves to #418, and `teilchen/teilchenmodell` is left out for the
+same reason), one step per page, two exercises each. Each task must work without its page: an exercise that says "Schau auf
+die Karte" or needs the map above it (`naechstes-in-gruppe`, `atommasse-ablesen`, `hauptgruppe-ablesen`) is not asked;
+`ElementFinder` brings its own map.
 
 ## Languages
 
@@ -75,11 +104,17 @@ Page and exercise ids (page file, exercise id):
 
 - Learners are addressed with "du". Short sentences, active voice, technical terms explained at first use and as a
   `definition` block (glossary).
-- Terms: Reinstoff, Gemisch, Teilchenmodell, Atom, Proton, Neutron, Elektron, Elementsymbol, Ordnungszahl, Periode,
-  Gruppe, Metall, Nichtmetall, Verbindung, Formel.
+- Glossary (`definition`, each term once in the app): Reinstoff, Gemisch, Schmelz- and Siedetemperatur, Teilchenmodell,
+  Atom, Index, Vorzahl, Verbindung, Molekül, Formel, Elementsymbol, Periode, Gruppe, Hauptgruppe, Atommasse, Metall,
+  Nichtmetall, Halbmetall, Atomkern, Atomhülle, Proton, Neutron, Elektron, Ordnungszahl, Massenzahl (both on `atombau`,
+  only explained again in `schalen`), Ion, Isotop, Schale, Außenelektron, Ionisierungsenergie, Energiestufe,
+  Edelgasregel.
 - Metall/Nichtmetall/Halbmetall: `kindId` is `metall`, `nichtmetall` or `grenzfall`; the exercise only draws clear cases, borderline
   elements (B, Si, Ge, As, Se, Sb, Te, Bi, Po, At) are shown as "Grenzfall (Halbmetall)".
-- Avoid "Molekül" before page `symbole-formeln`; avoid "Ion", "Bindung", "Elektronegativität" (later chapters, issue #1).
+- Avoid "Molekül" before page `symbole-formeln`, "Ion" before `atome-ionen-molekuele`; avoid "Bindung" and
+  "Elektronegativität" (#422). Spelling: Iod, Calcium, Bismut, Schmelz-/Siedetemperatur, Ausgangsstoffe/Produkte.
+- Dangers come from safety data sheets, ECHA or the KMK RiSU, never from an interface that needs a token (`gestis-api` is
+  off limits). Dangerous experiments are shown only, without amounts or instructions.
 - Chemistry notation only with `\ce{…}` and `\pu{…}`; temperatures in °C, density in g/cm³.
 
 ## Exercise patterns
@@ -121,8 +156,19 @@ Page and exercise ids (page file, exercise id):
   `src/data/elemente.yaml`, a copy of `konzepte/daten`, never edited by hand). Props: `elemente: { data: elemente }`,
   `sichten` (`art`, `masse`, `en`: only those the page needs), `nebengruppen` (`aus`, `zuschaltbar` (default), `an`),
   `auswahl` (symbol), `texte` (all texts by language; `komma` is "," / "."; `periode` and `hauptgruppe` hold `{n}`). The
-  block needs a `nojs` text. On `metalle-nichtmetalle` and `periodensystem-lesen` it stands in place of `PeriodicTable`; `hauptgruppen` follows when rebuilt (plan 05).
+  block needs a `nojs` text. On `metalle-nichtmetalle` and `periodensystem-lesen` it stands in place of `PeriodicTable`; `hauptgruppen` keeps `PeriodicTable` (profiles with shells and group names). Own extensions: row numbers, `{g}` in
+  `texte.hauptgruppe`, `pfeile`.
+- Versuch: component `VersuchAnzeige` (C-02, copied from lernapps/apps branch `vorgaben`, `konzepte/komponenten/C-02`,
+  four files `VersuchAnzeige.{vue,ts,test.ts}` and `VersuchZeichen.ts`). One own change to keep after each new copy:
+  `feststoff: gelb` (sulfur) in `VersuchAnzeige.ts` and `.vue`.
+- Teilchenbild: `TeilchenAnzeige` (C-01; models `kugel`, `atom`, `ion`; `komponenten/teilchen-anzeige/README.md`).
+- Atom-Lupe: component `AtomLupe` (not an exercise; nucleus, shells, energy levels; elements 1–20 and isotopes).
+- Own exercise components: `FormelBaukasten` (atoms to formulas; the formula shows after "Prüfen"), `SchalenBaukasten`
+  (electrons into shells).
+- Trends: `PeriodensystemAnzeige` prop `pfeile: [{ name, rechts, unten }]` and `texte.pfeilFrage` (own extension of C-03).
 - Visualisieren: component `ParticleModel` (not an exercise) with a temperature slider and a `nojs` text.
+- More data: `elemente.yaml` (shared C-03 data), `schalen.yaml`, `isotope.yaml` (CIAAW), `ionisierung.yaml` (NIST ASD),
+  `ionen.yaml`, `metallionen.yaml`, `trendreihe.yaml`; each names its source in its comment.
 - Data files `src/data/`: `stoffe.yaml` (9 pure substances: state, melting and boiling point), `elementprofile.yaml` (all 44
   elements of the eight main groups without the superheavy ones: `number`, `shells`, `group`, `mainGroup`, `outer`
   electrons, `period`, `kind`, `kindId`, and for the profiles of `PeriodicTable` the lists `compounds` and `uses`, the
@@ -179,8 +225,8 @@ credit, `generated` tasks with `mistakes` that never name the result, naive solv
 
 1. Write the competencies ("Ich kann …") for the chapter into "Competencies" above.
 2. Create `src/<chapter>/chapter.yaml` and list the folder in `chapters` of `src/app.yaml`.
-3. One page file per competency group with the sections `warum`, `regel`, `beispiel`, `uebung`; list the pages in
-   `chapter.yaml` in reading order.
+3. One page file per competency group with the sections of "Content structure"; list the pages in `chapter.yaml` in
+   reading order. 2 of its exercises into `selfAssessment` (skill `lernapps-explainer-self-assessment`).
 4. New facts into `src/data/*.yaml` once, with the source checked; exercises from the patterns above.
 5. Add `topics` (page path, section id) to the catalog entry; add the page/exercise ids to "Competencies".
 6. `npx lernapps check`, then commit.

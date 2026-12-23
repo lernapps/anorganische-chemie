@@ -22,9 +22,9 @@ blocks:
       - type: text
         text:
           de: |
-            Warum sind Stromkabel aus Kupfer und Töpfe aus Metall, aber Getränke aus Flüssigkeiten? Jeder Stoff hat Eigenschaften, an denen man ihn erkennt und die zeigen, wofür er sich eignet.
+            Warum sind Stromkabel aus Kupfer und Töpfe aus Metall, aber Getränke aus Flüssigkeiten? Jeder Stoff hat Eigenschaften, an denen man ihn erkennt und die zeigen, wofür er sich eignet. Beim Untersuchen gelten die Regeln zur [Sicherheit beim Experimentieren](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/).
           en: |
-            Why are power cables made of copper and pots made of metal, but drinks made of liquids? Every substance has properties that help you recognise it and that show what it is good for.
+            Why are power cables made of copper and pots made of metal, but drinks made of liquids? Every substance has properties that help you recognise it and that show what it is good for. When you examine substances, follow the rules for [safety in experiments](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/) (German).
   - type: section
     id: regel
     title:
