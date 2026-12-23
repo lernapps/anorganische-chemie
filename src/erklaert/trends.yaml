@@ -42,7 +42,7 @@ blocks:
 
             **What you see:** the map with two arrows. One arrow points to the right, one downwards. Above it says what changes in that direction.
 
-            **What you can do:** choose a property. First think yourself what happens, then read.
+            **What you can do:** choose a property. First think yourself what happens, then tap “Show the answer”.
       - type: vue-component
         component: PeriodensystemAnzeige
         props:
