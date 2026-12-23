@@ -73,6 +73,9 @@ export interface Task {
 /** The kinds a task may ask for; borderline cases are never an answer because the sources disagree about them. */
 const ASKED_KINDS = ["metall", "nichtmetall"] as const;
 
+/** The main groups a task may ask for: those whose family name does not already name their first element. */
+const ASKED_GROUPS: readonly number[] = [1, 2, 16, 17, 18];
+
 const fill = (template: string, values: Readonly<Record<string, string | number>>): string =>
   template.replace(/\{(\w+)\}/g, (match, key: string) => String(values[key] ?? match));
 
@@ -134,9 +137,10 @@ export function generate(seed: number, props: Pick<Props, "elements" | "types">)
   const pick = (length: number) => (index = (round * 7 + START[type]) % length);
 
   if (type === "group") {
-    const groups = [...new Set(sorted.map((element) => element.group))].sort((a, b) => a - b);
+    const groups = ASKED_GROUPS.filter((asked) => sorted.some((element) => element.group === asked));
     const group = need(groups[pick(groups.length)], "group");
-    const target = symbolsWhere(elements, (element) => element.group === group);
+    // hydrogen stands in main group I but is no alkali metal
+    const target = symbolsWhere(elements, (element) => element.group === group && element.symbol !== "H");
     return { type, multi: true, target, group, wrongSymbol: wrongFor(elements, target, index + 3) };
   }
   if (type === "outer") {
@@ -252,7 +256,7 @@ export function params(task: Task, props: TextProps, _lang?: string): Record<str
       return { period: need(task.period, "period"), group: roman(groups, need(task.group, "group")) };
     case "group": {
       const group = need(task.group, "group");
-      return { group: roman(groups, group), groupName: groupName(groups, group) };
+      return { groupName: groupName(groups, group) };
     }
     case "kind":
       return { kind: kindName(labels, task.kindId), period: need(task.period, "period") };
@@ -268,14 +272,13 @@ export function taskText(task: Task, props: TextProps): string {
 export function reason(task: Task, answer: readonly string[], props: TextProps, _lang?: string): string | undefined {
   if (check(task, answer)) return undefined;
   const { labels, elements, groups } = props;
-  const names = (symbols: readonly string[]) =>
-    symbols.map((symbol) => find(elements, symbol)?.name ?? symbol).join(", ");
+  // only how many are wrong or missing: the names would be the result
   const several = (extra: readonly string[], missing: readonly string[]) =>
     labels.reasonGroup === undefined
       ? undefined
       : fill(labels.reasonGroup, {
-          extra: extra.length === 0 ? "–" : names(extra),
-          missing: missing.length === 0 ? "–" : names(missing),
+          extra: extra.length,
+          missing: missing.length,
         });
   if (task.type === "group") {
     return several(
@@ -350,8 +353,8 @@ export function show(answer: readonly string[], _task: Task, props: Pick<Props, 
 
 export const about = {
   task: {
-    de: "Die Lernenden sehen eine Karte der Elemente der acht Hauptgruppen und tippen das Element oder die Elemente an, die zur Aufgabe passen: nach Name, Ordnungszahl, Periode und Hauptgruppe, alle Elemente einer Hauptgruppe, Außenelektronen oder Art (Metall, Nichtmetall) in einer Periode. Jede Übung fragt nach einer dieser Arten.",
-    en: "Learners see a map of the elements of the eight main groups and tap the element or elements that fit the task: by name, atomic number, period and main group, all elements of one main group, outer electrons, or kind (metal, non-metal) in one period. Each exercise asks for one of these kinds of task.",
+    de: "Die Lernenden sehen eine Karte der Elemente der acht Hauptgruppen und tippen das Element oder die Elemente an, die zur Aufgabe passen: nach Name, Ordnungszahl, Periode und Hauptgruppe, alle Elemente einer Familie, die nach ihrem Namen genannt ist, Außenelektronen oder Art (Metall, Nichtmetall) in einer Periode. Jede Übung fragt nach einer dieser Arten.",
+    en: "Learners see a map of the elements of the eight main groups and tap the element or elements that fit the task: by name, atomic number, period and main group, all elements of one family named by its name, outer electrons, or kind (metal, non-metal) in one period. Each exercise asks for one of these kinds of task.",
   },
   answer: {
     de: "Die Lernenden tippen auf der Karte ein Element an, bei der Aufgabe zu einer Hauptgruppe alle Elemente dieser Gruppe (ein zweites Tippen nimmt die Markierung zurück), und drücken dann „Prüfen“ unter der Karte.",

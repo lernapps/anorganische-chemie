@@ -342,6 +342,15 @@ blocks:
           en: "**Reading off:** Use the [big map under “The map”](/periodensystem/periodensystem-lesen/#entdecken). Only it names atomic mass and group."
       - type: generated
         id: atommasse-ablesen
+        steps:
+          - {
+              de: "Tippe auf {{e.name}} und lies den Satz unter der Karte: Atommasse {{e.masse}} u.",
+              en: "Tap {{e.name}} and read the sentence below the map: atomic mass {{e.masse}} u.",
+            }
+          - {
+              de: "Auf eine Stelle nach dem Komma gerundet: {{answer}}.",
+              en: "Rounded to one decimal place: {{answer}}.",
+            }
         given:
           e: { pick: 1, from: { data: elemente } }
         where:
@@ -375,6 +384,15 @@ blocks:
           en: Tap the element in the big map under “The map”. The sentence below it names the atomic mass. Round it to one decimal place.
       - type: generated
         id: hauptgruppe-ablesen
+        steps:
+          - {
+              de: "Die Spalte von {{e.name}} hat die Gruppennummer {{e.gruppe}}.",
+              en: "The column of {{e.name}} has group number {{e.gruppe}}.",
+            }
+          - {
+              de: "Die römische Zahl darüber ist die Gruppennummer minus 10: {{answer}}.",
+              en: "The roman numeral above it is the group number minus 10: {{answer}}.",
+            }
         given:
           e: { pick: 1, from: { data: elemente } }
         where: ["e.gruppe >= 13", "e.nummer <= 54", "e.periode != e.hauptgruppe"]

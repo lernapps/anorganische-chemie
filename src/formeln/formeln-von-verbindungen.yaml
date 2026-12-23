@@ -147,6 +147,15 @@ blocks:
               answer: { particles: 1, H: 4, C: 0, N: 0, O: 2 }
       - type: generated
         id: atome-in-ammoniak
+        steps:
+          - {
+              de: "Ein NH₃-Teilchen hat 1 N-Atom und 3 H-Atome, also 4 Atome.",
+              en: "One NH₃ particle has 1 N atom and 3 H atoms, so 4 atoms.",
+            }
+          - {
+              de: "{{k}} Teilchen: {{k}} · 4 = {{answer}} Atome.",
+              en: "{{k}} particles: {{k}} · 4 = {{answer}} atoms.",
+            }
         given:
           k: { int: [2, 9] }
         task:
@@ -240,7 +249,7 @@ blocks:
         where: ["k != m"]
         task:
           text:
-            de: "Ein Gemisch enthält {{k}} CO₂ und {{m}} H₂O. Wie viele Sauerstoffatome sind es zusammen?"
+            de: "Ein Gemisch enthält {{k}} CO₂ und {{m}} H₂O. Wie viele Sauerstoff-Atome sind es zusammen?"
             en: "A mixture contains {{k}} CO₂ and {{m}} H₂O. How many oxygen atoms are there altogether?"
         answer: { value: 2 * k + m, compare: number }
         mistakes:
@@ -267,3 +276,43 @@ blocks:
         steps:
           - de: "{{k}} CO₂ haben 2 · {{k}} O-Atome, {{m}} H₂O haben {{m}}. Zusammen: {{answer}}."
             en: "{{k}} CO₂ have 2 · {{k}} O atoms, {{m}} H₂O have {{m}}. Together: {{answer}}."
+      - type: single-choice
+        id: zwei-oder-eines
+        text:
+          de: In 2 NO₂ und in N₂O₄ stecken gleich viele N-Atome und gleich viele O-Atome. Bedeutet beides dasselbe?
+          en: 2 NO₂ and N₂O₄ contain the same number of N atoms and of O atoms. Do both mean the same?
+        hint:
+          de: Die Zahl vorne zählt Teilchen, die kleine Zahl zählt Atome in einem Teilchen.
+          en: The number in front counts particles, the small number counts atoms within one particle.
+        options:
+          - text:
+              {
+                de: "Ja, denn die Atome zählen, und deren Zahl ist gleich.",
+                en: "Yes, because atoms count, and their number is the same.",
+              }
+            correct: false
+            info:
+              de: Die Atomzahl ist gleich, aber es kommt auch darauf an, wie die Atome zu Teilchen verbunden sind.
+              en: The number of atoms is the same, but it also matters how the atoms are joined into particles.
+          - text:
+              {
+                de: "Nein, das eine sind zwei Teilchen, das andere ist eines.",
+                en: "No, one is two particles, the other is one.",
+              }
+            correct: true
+            info:
+              de: Die Vorzahl zählt Teilchen, der Index zählt Atome in einem Teilchen.
+              en: The number in front counts particles, the index counts atoms within one particle.
+          - text:
+              { de: "Nein, denn in N₂O₄ sind doppelt so viele Atome.", en: "No, because N₂O₄ has twice as many atoms." }
+            correct: false
+            info:
+              de: Zähle beide Seiten nach. Bei 2 NO₂ gilt die Vorzahl für N und für O.
+              en: Count both sides again. In 2 NO₂ the number in front applies to N and to O.
+        explanation:
+          de: Gleich viele Atome heißt noch nicht derselbe Stoff. Es zählt, aus welchen Teilchen er besteht.
+          en: The same number of atoms does not yet mean the same substance. It matters which particles it consists of.
+        links:
+          - title: { de: Summenformel (Wikipedia), en: Chemical formula (Wikipedia) }
+            url:
+              { de: "https://de.wikipedia.org/wiki/Summenformel", en: "https://en.wikipedia.org/wiki/Chemical_formula" }

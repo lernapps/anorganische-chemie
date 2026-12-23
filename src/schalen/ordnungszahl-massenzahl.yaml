@@ -203,6 +203,17 @@
             {
               "type": "generated",
               "id": "isotop-neutronen",
+              "steps":
+                [
+                  {
+                    "de": "Die Ordnungszahl von {{i.element}} ist {{i.ordnungszahl}}: So viele Protonen hat das Atom.",
+                    "en": "The atomic number of {{i.element}} is {{i.ordnungszahl}}: that many protons it has.",
+                  },
+                  {
+                    "de": "Neutronen = {{i.massenzahl}} − {{i.ordnungszahl}} = {{answer}}.",
+                    "en": "Neutrons = {{i.massenzahl}} − {{i.ordnungszahl}} = {{answer}}.",
+                  },
+                ],
               "practice":
                 {
                   "de": "Zähle die Neutronen, mit immer neuen Isotopen:",
@@ -255,6 +266,17 @@
             {
               "type": "generated",
               "id": "isotop-elektronen",
+              "steps":
+                [
+                  {
+                    "de": "{{i.element}} hat die Ordnungszahl {{i.ordnungszahl}}, also so viele Protonen.",
+                    "en": "{{i.element}} has atomic number {{i.ordnungszahl}}, so that many protons.",
+                  },
+                  {
+                    "de": "Neutral heißt: gleich viele Elektronen wie Protonen, also {{answer}}.",
+                    "en": "Neutral means: as many electrons as protons, so {{answer}}.",
+                  },
+                ],
               "practice":
                 {
                   "de": "Zähle die Elektronen, mit immer neuen Isotopen:",

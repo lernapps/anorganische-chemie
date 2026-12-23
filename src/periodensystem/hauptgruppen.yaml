@@ -165,7 +165,7 @@ blocks:
             - **Natrium (Na)**, Ordnungszahl 11, Hauptgruppe I, Periode 3, Metall. Elektronen pro Schale: 2, 8, 1. Übliche Verbindungen: NaCl (Kochsalz: würzt Speisen und konserviert Lebensmittel); NaOH (Natriumhydroxid: Lösung heißt Natronlauge, für Seife und Farbstoffe); NaHCO₃ (Natron: steckt im Backpulver). Nutzen: Kühlung von Ventilen in Verbrennungsmotoren; Natriumdampflampen gaben gelbes Licht für Straßen; Kühlmittel in Schnellen Brütern, den Kernreaktoren. Wusstest du? Der Name Buna, des ersten künstlichen Gummis, kommt von Butadien und Natrium.
             - **Kalium (K)**, Ordnungszahl 19, Hauptgruppe I, Periode 4, Metall. Elektronen pro Schale: 2, 8, 8, 1. Übliche Verbindungen: KCl (Kaliumchlorid: Kalidünger und Ausgangsstoff vieler Kaliumsalze); KNO₃ (Kaliumnitrat: Hauptbestandteil von Schwarzpulver); K₂SO₄ (Kaliumsulfat: Dünger für Pflanzen). Nutzen: Kühlflüssigkeit in einigen Kernreaktoren (mit Natrium gemischt); Zusatz in Wolframdraht für Glühlampenwendeln. Das Metall Kalium hat kaum technische Bedeutung, daher stehen hier nur zwei Verwendungen. Wusstest du? Kalium wurde sogar in der Atmosphäre ferner Planeten entdeckt.
             - **Rubidium (Rb)**, Ordnungszahl 37, Hauptgruppe I, Periode 5, Metall. Elektronen pro Schale: 2, 8, 18, 8, 1. Übliche Verbindungen: RbCl (Rubidiumchlorid: Salz, aus dem sich das Metall gewinnen lässt); RbOH (Rubidiumhydroxid: entsteht, wenn Rubidium heftig mit Wasser reagiert); RbAlSi₃O₈ (Rubiklin: sehr seltenes Mineral, 1998 auf der Insel Elba entdeckt). Nutzen: Rubidiumuhren: Atomuhren in Navigationssatelliten wie GPS; In der Forschung, um Atome mit Laserlicht abzukühlen. Wusstest du? Der Name bedeutet „tiefrot“, nach zwei dunkelroten Linien im Licht des Elements.
-            - **Caesium (Cs)**, Ordnungszahl 55, Hauptgruppe I, Periode 6, Metall. Elektronen pro Schale: 2, 8, 18, 18, 8, 1. Übliche Verbindungen: CsCl (Caesiumchlorid: hilft in der Ultrazentrifuge, DNA zu trennen und zu reinigen); CsI (Caesiumiodid: durchsichtiges Material in Szintillationszählern); CsNO₃ (Caesiumnitrat: steckt in Leuchtmunition und Tarnnebeln des Militärs). Nutzen: Taktgeber der Atomuhren, nach denen die Weltzeit läuft; Treibstoff in Ionenantrieben für die Raumfahrt; Bindet Restgase in Vakuumröhren und verbessert so das Vakuum. Wusstest du? Seit 1967 ist die Sekunde über Caesiumatome festgelegt.
+            - **Caesium (Cs)**, Ordnungszahl 55, Hauptgruppe I, Periode 6, Metall. Elektronen pro Schale: 2, 8, 18, 18, 8, 1. Übliche Verbindungen: CsCl (Caesiumchlorid: hilft in der Ultrazentrifuge, DNA zu trennen und zu reinigen); CsI (Caesiumiodid: durchsichtiges Material in Szintillationszählern); CsNO₃ (Caesiumnitrat: steckt in Leuchtmunition und Tarnnebeln des Militärs). Nutzen: Taktgeber der Atomuhren, nach denen die Weltzeit läuft; Treibstoff in Ionenantrieben für die Raumfahrt; Bindet Restgase in Vakuumröhren und verbessert so das Vakuum. Wusstest du? Seit 1967 ist die Sekunde über Caesium-Atome festgelegt.
             - **Francium (Fr)**, Ordnungszahl 87, Hauptgruppe I, Periode 7, Metall. Elektronen pro Schale: 2, 8, 18, 32, 18, 8, 1. Nutzen: Wird in der Grundlagenforschung genutzt, um den Aufbau von Atomen zu untersuchen. Francium ist extrem selten und zerfällt in Minuten, daher stehen hier keine Verbindungen und nur eine Nutzung. Wusstest du? In der ganzen Erdkruste stecken nur etwa 28 Gramm Francium.
 
             **II · Erdalkalimetalle:** Glänzende, reaktive Metalle mit zwei Außenelektronen. Radium ist radioaktiv.
@@ -310,8 +310,17 @@ blocks:
         text:
           de: |
             Bei den Hauptgruppen ist die Nummer gleich der Zahl der Elektronen in der äußersten Schale, den **Außenelektronen**. Helium ist die Ausnahme: Es hat nur 2. Die Gruppen 13 bis 18 sind die Hauptgruppen III bis VIII (Gruppe minus 10).
+
+            Jede Hauptgruppe ist eine Familie mit einem Namen: **Alkalimetalle** (I, ohne Wasserstoff, zum Beispiel Natrium), **Erdalkalimetalle** (II, Magnesium), **Borgruppe** (III), **Kohlenstoff-Silicium-Gruppe** (IV), **Stickstoff-Phosphor-Gruppe** (V), **Chalkogene** (VI, Sauerstoff), **Halogene** (VII, Chlor) und **Edelgase** (VIII, Neon).
           en: |
             For the main groups the number equals the number of electrons in the outermost shell, the **outer electrons**. Helium is the exception: it has only 2. Groups 13 to 18 are the main groups III to VIII (group minus 10).
+
+            Every main group is a family with a name: **alkali metals** (I, without hydrogen, for example sodium), **alkaline earth metals** (II, magnesium), **boron group** (III), **carbon–silicon group** (IV), **nitrogen–phosphorus group** (V), **chalcogens** (VI, oxygen), **halogens** (VII, chlorine) and **noble gases** (VIII, neon).
+      - type: definition
+        term: { de: Alkalimetall, en: Alkali metal }
+        explanation:
+          de: Metall der Hauptgruppe I, zum Beispiel Natrium. Es hat ein Außenelektron und reagiert heftig.
+          en: A metal of main group I, for example sodium. It has one outer electron and reacts violently.
   - type: section
     id: beispiel
     title:
@@ -335,10 +344,41 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: matching
+        id: gruppenname-zuordnen
+        text: { de: "Zu welcher Familie gehört jedes Element?", en: "Which family does each element belong to?" }
+        hint:
+          de: Suche das Element auf der Karte. Seine Spalte sagt, zu welcher Familie es gehört.
+          en: Find the element on the map. Its column tells you which family it belongs to.
+        pairs:
+          - left: { de: Kalium, en: potassium }
+            right: { de: Alkalimetall, en: alkali metal }
+          - left: { de: Calcium, en: calcium }
+            right: { de: Erdalkalimetall, en: alkaline earth metal }
+          - left: { de: Brom, en: bromine }
+            right: { de: Halogen, en: halogen }
+          - left: { de: Argon, en: argon }
+            right: { de: Edelgas, en: noble gas }
+        explanation:
+          de: Die Familie ist die Spalte. Elemente einer Spalte haben gleich viele Außenelektronen.
+          en: The family is the column. Elements in one column have the same number of outer electrons.
+        links:
+          - title: { de: Hauptgruppe (Wikipedia), en: "Main group (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Hauptgruppe
+      - type: definition
+        term: { de: Halogen, en: Halogen }
+        explanation:
+          de: Element der Hauptgruppe VII, zum Beispiel Chlor. Es bildet mit Metallen Salze.
+          en: An element of main group VII, for example chlorine. With metals it forms salts.
+      - type: definition
+        term: { de: Edelgas, en: Noble gas }
+        explanation:
+          de: Element der Hauptgruppe VIII, zum Beispiel Neon. Es reagiert so gut wie nie.
+          en: An element of main group VIII, for example neon. It practically never reacts.
       - type: text
         text:
-          de: "**Eine ganze Hauptgruppe:** Tippe alle Elemente der Gruppe an."
-          en: "**A whole main group:** Tap all elements of the group."
+          de: "**Nach dem Namen:** Tippe alle Elemente an, die zur genannten Familie gehören."
+          en: "**By name:** tap all elements that belong to the family named."
       - type: vue-component
         component: ElementFinder
         id: hauptgruppe-finden
@@ -348,11 +388,11 @@ blocks:
             en: en
           labels:
             promptGroup:
-              de: Tippe auf alle Elemente der Hauptgruppe {group} ({groupName}).
-              en: Tap all elements of main group {group} ({groupName}).
+              de: "Tippe auf alle Elemente dieser Gruppe: {groupName}."
+              en: "Tap every element of this group: {groupName}."
             reasonGroup:
-              de: "Zu viel markiert: {extra}. Es fehlen: {missing}."
-              en: "Marked too many: {extra}. Missing: {missing}."
+              de: "Nicht dazu gehören: {extra}. Noch fehlen: {missing}. Lies in der Regel nach, in welcher Spalte die Gruppe steht."
+              en: "Marked that do not belong: {extra}. Still missing: {missing}. Read in the rule which column the group is in."
             solutionAll:
               de: "Richtig sind: {names}."
               en: "The right answers are: {names}."
@@ -363,8 +403,8 @@ blocks:
                 de: I
                 en: I
               name:
-                de: Alkalimetalle und Wasserstoff
-                en: alkali metals and hydrogen
+                de: Alkalimetalle
+                en: Alkali metals
             - group: 2
               roman:
                 de: II
@@ -419,43 +459,16 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer:
-                - H
-                - Li
-                - Na
-                - K
-                - Rb
-                - Cs
-                - Fr
+              answer: [Li, Na, K, Rb, Cs, Fr]
             - seed: 1
-              answer:
-                - Fr
-                - Cs
-                - Rb
-                - K
-                - Na
-                - Li
-                - H
+              answer: [Fr, Cs, Rb, K, Na, Li]
             - seed: 2
-              answer:
-                - He
-                - Ne
-                - Ar
-                - Kr
-                - Xe
-                - Rn
+              answer: [O, S, Se, Te, Po]
           rejected:
             - seed: 1
-              answer:
-                - Li
-                - Na
+              answer: [H, Li, Na, K, Rb, Cs, Fr]
             - seed: 2
-              answer:
-                - Ne
-                - Ar
-                - Kr
-                - Xe
-                - Rn
+              answer: [S, Se, Te, Po]
       - type: text
         text:
           de: "**Nach den Außenelektronen:** Finde ein Element mit so vielen Außenelektronen."
@@ -502,79 +515,30 @@ blocks:
             - seed: 2
               answer:
                 - O
-      - type: text
-        text:
-          de: "**Nach Periode und Hauptgruppe:** Finde das Element an dieser Stelle der Karte."
-          en: "**By period and main group:** Find the element at this place on the map."
-      - type: vue-component
-        component: ElementFinder
-        id: platz-finden
-        props:
-          language:
-            de: de
-            en: en
-          labels:
-            promptPosition:
-              de: Tippe auf das Element in Periode {period} und Hauptgruppe {group}.
-              en: Tap the element in period {period} and main group {group}.
-            reasonPosition:
-              de: "{name} steht in Periode {period} und Hauptgruppe {group}. Gesucht ist Periode {wantedPeriod}, Hauptgruppe {wantedGroup}."
-              en: "{name} is in period {period} and main group {group}. You are looking for period {wantedPeriod}, main group {wantedGroup}."
-            reasonSwapped:
-              de: "{name} steht in Periode {period} und Hauptgruppe {group}: Du hast die beiden Zahlen vertauscht. Die Periode ist die Zeile, die Hauptgruppe die Spalte."
-              en: "{name} is in period {period} and main group {group}: you have swapped the two numbers. The period is the row, the main group the column."
-            solutionOne:
-              de: "Richtig ist: {names}."
-              en: "The right answer is: {names}."
-          elements: { data: elementprofile }
-          groups: *groups
-          types:
-            - position
-        examples:
-          accepted:
-            - seed: 1
-              answer:
-                - Na
-            - seed: 2
-              answer:
-                - Ar
-          rejected:
-            - seed: 1
-              answer:
-                - Mg
-            - seed: 2
-              answer:
-                - Kr
       - type: single-choice
         id: hauptgruppe-brom
         text:
-          de: Brom steht in Gruppe 17 des Periodensystems. In welcher Hauptgruppe steht es?
-          en: Bromine is in group 17 of the periodic table. In which main group is it?
+          de: Ein Element hat genauso viele Außenelektronen wie Brom. Was folgt daraus für seinen Platz?
+          en: An element has as many outer electrons as bromine. What follows for its place?
         options:
-          - text:
-              de: Hauptgruppe VII
-              en: Main group VII
+          - text: { de: "Es steht in derselben Zeile wie Brom.", en: "It is in the same row as bromine." }
+            correct: false
+            info:
+              de: Die Zeile ist die Periode. In einer Periode ändert sich die Zahl der Außenelektronen von Feld zu Feld.
+              en: The row is the period. Within a period the number of outer electrons changes from cell to cell.
+          - text: { de: "Es steht in derselben Spalte wie Brom.", en: "It is in the same column as bromine." }
             correct: true
             info:
-              de: Gruppe 17 ist die Hauptgruppe VII (17 − 10 = 7). Brom hat 7 Außenelektronen und gehört zu den Halogenen.
-              en: Group 17 is main group VII (17 − 10 = 7). Bromine has 7 outer electrons and is a halogen.
-          - text:
-              de: Hauptgruppe VIII
-              en: Main group VIII
+              de: Die Spalte ist die Hauptgruppe, und sie legt die Außenelektronen fest.
+              en: The column is the main group, and it fixes the outer electrons.
+          - text: { de: "Es steht direkt neben Brom.", en: "It is right next to bromine." }
             correct: false
             info:
-              de: Die Hauptgruppe VIII ist Gruppe 18, die Edelgase. Brom steht links daneben.
-              en: Main group VIII is group 18, the noble gases. Bromine is next to it on the left.
-          - text:
-              de: Hauptgruppe VI
-              en: Main group VI
-            correct: false
-            info:
-              de: Die Hauptgruppe VI ist Gruppe 16, die Chalkogene mit Sauerstoff und Schwefel.
-              en: Main group VI is group 16, the chalcogens with oxygen and sulfur.
+              de: Ein Feld weiter links oder rechts hat ein Außenelektron weniger oder mehr.
+              en: One cell to the left or right has one outer electron less or more.
         explanation:
-          de: Bei den Gruppen 13 bis 18 ziehst du 10 ab, um die Hauptgruppe zu bekommen.
-          en: For groups 13 to 18 you subtract 10 to get the main group.
+          de: Gleich viele Außenelektronen heißt dieselbe Hauptgruppe, also dieselbe Spalte. Helium ist die Ausnahme.
+          en: The same number of outer electrons means the same main group, so the same column. Helium is the exception.
         links:
           - title:
               de: Hauptgruppe (Wikipedia)
@@ -586,6 +550,12 @@ blocks:
           en: "**By number:** you get from the group number to the outer electrons."
       - type: generated
         id: aussen-aus-gruppe
+        steps:
+          - {
+              de: "Bei den Gruppen 13 bis 18 ziehst du 10 ab. Nur Helium hat dann nicht 8, sondern 2.",
+              en: "For groups 13 to 18 you subtract 10. Only helium then has 2 instead of 8.",
+            }
+          - { de: "{{e.name}} hat {{answer}} Außenelektronen.", en: "Outer electrons of {{e.name}}: {{answer}}." }
         practice:
           de: "Rechne von der Gruppe zu den Außenelektronen, mit immer neuen Elementen:"
           en: "Get from the group to the outer electrons, with new elements every time:"

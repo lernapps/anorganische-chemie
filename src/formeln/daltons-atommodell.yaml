@@ -239,8 +239,34 @@ blocks:
                 de: "https://de.wikipedia.org/wiki/Massenerhaltungssatz",
                 en: "https://en.wikipedia.org/wiki/Conservation_of_mass",
               }
+      - type: true-false
+        id: neue-atome
+        hint:
+          {
+            de: "Lies, was nach Daltons Modell bei einer Reaktion mit den Atomen passiert.",
+            en: "Read what happens to atoms in a reaction according to Dalton's model.",
+          }
+        text:
+          de: "Nach Dalton entstehen bei der Reaktion von Kohle mit Sauerstoff neue Atome, die es vorher nicht gab."
+          en: "According to Dalton new atoms that did not exist before are formed when charcoal reacts with oxygen."
+        answer: false
+        explanation:
+          de: Neu ist der Stoff, nicht die Atome. Die Atome werden nur anders gruppiert.
+          en: The substance is new, not the atoms. The atoms are only grouped differently.
+        links:
+          - title: { de: John Dalton (Wikipedia), en: John Dalton (Wikipedia) }
+            url: { de: "https://de.wikipedia.org/wiki/John_Dalton", en: "https://en.wikipedia.org/wiki/John_Dalton" }
       - type: generated
         id: sauerstoff-atome-vorher
+        steps:
+          - {
+              de: "Ein Teilchen Kohlenstoffdioxid (CO₂) enthält 2 O-Atome.",
+              en: "One particle of carbon dioxide (CO₂) contains 2 O atoms.",
+            }
+          - {
+              de: "{{n}} Teilchen enthalten 2 · {{n}} = {{answer}} O-Atome. So viele waren vorher im Kolben.",
+              en: "{{n}} particles contain 2 · {{n}} = {{answer}} O atoms. That many were in the flask before.",
+            }
         given:
           n: { int: [3, 12] }
         task:
@@ -267,6 +293,15 @@ blocks:
           en: Atoms do not get lost. All the oxygen atoms from before are now in the particles of carbon dioxide.
       - type: generated
         id: waage-nach-verbrennen
+        steps:
+          - {
+              de: "Der Ballon verschließt den Kolben: Nichts kommt hinein, nichts entweicht.",
+              en: "The balloon closes the flask: nothing gets in or out.",
+            }
+          - {
+              de: "Die Atome werden nur neu gruppiert. Die Waage zeigt weiter {{m}} g.",
+              en: "The atoms are only regrouped. The balance still shows {{m}} g.",
+            }
         given:
           m: { int: [110, 190] }
           k: { int: [1, 4] }
@@ -292,20 +327,3 @@ blocks:
         hint:
           de: Kann etwas aus dem Kolben entweichen oder hineinkommen?
           en: Can anything get out of the flask or into it?
-      - type: true-false
-        id: neue-atome
-        hint:
-          {
-            de: "Lies, was nach Daltons Modell bei einer Reaktion mit den Atomen passiert.",
-            en: "Read what happens to atoms in a reaction according to Dalton's model.",
-          }
-        text:
-          de: "Nach Dalton entstehen bei der Reaktion von Kohle mit Sauerstoff neue Atome, die es vorher nicht gab."
-          en: "According to Dalton new atoms that did not exist before are formed when charcoal reacts with oxygen."
-        answer: false
-        explanation:
-          de: Neu ist der Stoff, nicht die Atome. Die Atome werden nur anders gruppiert.
-          en: The substance is new, not the atoms. The atoms are only grouped differently.
-        links:
-          - title: { de: John Dalton (Wikipedia), en: John Dalton (Wikipedia) }
-            url: { de: "https://de.wikipedia.org/wiki/John_Dalton", en: "https://en.wikipedia.org/wiki/John_Dalton" }

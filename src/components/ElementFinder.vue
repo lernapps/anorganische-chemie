@@ -94,7 +94,9 @@ function keydown(event: KeyboardEvent, element: Element) {
     <p class="ef-task">{{ text }}</p>
     <div class="ef-grid" role="group" :aria-label="text">
       <span class="ef-corner" aria-hidden="true"></span>
-      <span v-for="group in GROUPS" :key="group" class="ef-head" aria-hidden="true">{{ romanOf(group) }}</span>
+      <span v-for="group in GROUPS" :key="group" class="ef-head" aria-hidden="true">{{
+        types[0] === "group" ? "" : romanOf(group)
+      }}</span>
       <template v-for="(line, row) in grid" :key="row">
         <span class="ef-period" aria-hidden="true">{{ row + 1 }}</span>
         <template v-for="(cell, column) in line" :key="column">

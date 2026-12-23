@@ -198,6 +198,35 @@ blocks:
     id: uebung
     title: { de: Übung, en: Practice }
     blocks:
+      - type: matching
+        id: baustein-zuordnen
+        text:
+          de: Aus einem Atom wird ein Teilchen entfernt. Welches war es?
+          en: One particle is removed from an atom. Which one was it?
+        hint:
+          de: Überlege bei jedem Baustein, wo er sitzt und welche Ladung er hat. Die Zahl der Protonen legt das Element fest.
+          en: For each building block think where it sits and which charge it has. The number of protons fixes the element.
+        pairs:
+          - left:
+              {
+                de: "Das Element bleibt, aber das Atom ist jetzt positiv geladen.",
+                en: "The element stays, but the atom is now positively charged.",
+              }
+            right: { de: ein Elektron aus der Hülle, en: an electron from the cloud }
+          - left:
+              {
+                de: "Das Element bleibt ungeladen, das Atom ist nur leichter.",
+                en: "The element stays uncharged, the atom is just lighter.",
+              }
+            right: { de: ein Neutron aus dem Kern, en: a neutron from the nucleus }
+          - left: { de: "Jetzt ist es ein anderes Element.", en: "Now it is a different element." }
+            right: { de: ein Proton aus dem Kern, en: a proton from the nucleus }
+        explanation:
+          de: Protonen (positiv) und Neutronen (ungeladen) sitzen im Kern, Elektronen (negativ) in der Hülle.
+          en: Protons (positive) and neutrons (uncharged) sit in the nucleus, electrons (negative) in the cloud.
+        links:
+          - title: { de: Atom (Wikipedia), en: Atom (Wikipedia) }
+            url: { de: "https://de.wikipedia.org/wiki/Atom", en: "https://en.wikipedia.org/wiki/Atom" }
       - type: multiple-choice
         id: leitfaehigkeit-beobachtung
         text:
@@ -230,6 +259,45 @@ blocks:
         links:
           - title: { de: Elektrolyt (Wikipedia), en: Electrolyte (Wikipedia) }
             url: { de: "https://de.wikipedia.org/wiki/Elektrolyt", en: "https://en.wikipedia.org/wiki/Electrolyte" }
+      - type: generated
+        id: neutronen-berechnen
+        practice:
+          de: "Übe selbst, mit immer neuen Elementen:"
+          en: "Practise on your own, with new elements every time:"
+        given:
+          e:
+            pick: 1
+            from:
+              data: atome
+        where: ["e.neutronen != e.ordnungszahl"]
+        task:
+          text:
+            de: Wie viele Neutronen hat ein Atom {{e.name}} mit der Massenzahl {{e.massenzahl}} und der Ordnungszahl {{e.ordnungszahl}}?
+            en: How many neutrons does an atom of the element {{e.name}} have with mass number {{e.massenzahl}} and atomic number {{e.ordnungszahl}}?
+        answer:
+          value: e.massenzahl - e.ordnungszahl
+          compare: number
+        mistakes:
+          - value: e.massenzahl
+            message:
+              de: Das ist die Massenzahl. Sie zählt Protonen und Neutronen zusammen. Ziehe die Protonen ab.
+              en: That is the mass number. It counts protons and neutrons together. Subtract the protons.
+          - value: e.ordnungszahl
+            message:
+              de: Das ist die Zahl der Protonen. Die Neutronen sind der Rest der Massenzahl.
+              en: That is the number of protons. The neutrons are the rest of the mass number.
+          - value: e.massenzahl + e.ordnungszahl
+            message:
+              de: "Du hast die Protonen dazugezählt. Du musst sie abziehen: Neutronen = Massenzahl − Ordnungszahl."
+              en: "You added the protons. You have to subtract them: neutrons = mass number − atomic number."
+        hint:
+          de: Neutronen = Massenzahl minus Ordnungszahl.
+          en: Neutrons = mass number minus atomic number.
+        steps:
+          - de: $N = A - Z$
+            en: $N = A - Z$
+          - de: $N = {{e.massenzahl}} - {{e.ordnungszahl}} = {{answer}}$
+            en: $N = {{e.massenzahl}} - {{e.ordnungszahl}} = {{answer}}$
       - type: text
         text:
           de: "**Baue ein Atom.** Die Ordnungszahl liest du im [Periodensystem](/periodensystem/periodensystem-lesen/#entdecken) ab. Die Ringe im Bild ordnen die Elektronen nur; wie sie das tun, lernst du später bei den Schalen."
@@ -275,42 +343,3 @@ blocks:
                 protons: 6
                 neutrons: 12
                 electrons: 6
-      - type: generated
-        id: neutronen-berechnen
-        practice:
-          de: "Übe selbst, mit immer neuen Elementen:"
-          en: "Practise on your own, with new elements every time:"
-        given:
-          e:
-            pick: 1
-            from:
-              data: atome
-        where: ["e.neutronen != e.ordnungszahl"]
-        task:
-          text:
-            de: Wie viele Neutronen hat ein Atom {{e.name}} mit der Massenzahl {{e.massenzahl}} und der Ordnungszahl {{e.ordnungszahl}}?
-            en: How many neutrons does an atom of the element {{e.name}} have with mass number {{e.massenzahl}} and atomic number {{e.ordnungszahl}}?
-        answer:
-          value: e.massenzahl - e.ordnungszahl
-          compare: number
-        mistakes:
-          - value: e.massenzahl
-            message:
-              de: Das ist die Massenzahl. Sie zählt Protonen und Neutronen zusammen. Ziehe die Protonen ab.
-              en: That is the mass number. It counts protons and neutrons together. Subtract the protons.
-          - value: e.ordnungszahl
-            message:
-              de: Das ist die Zahl der Protonen. Die Neutronen sind der Rest der Massenzahl.
-              en: That is the number of protons. The neutrons are the rest of the mass number.
-          - value: e.massenzahl + e.ordnungszahl
-            message:
-              de: "Du hast die Protonen dazugezählt. Du musst sie abziehen: Neutronen = Massenzahl − Ordnungszahl."
-              en: "You added the protons. You have to subtract them: neutrons = mass number − atomic number."
-        hint:
-          de: Neutronen = Massenzahl minus Ordnungszahl.
-          en: Neutrons = mass number minus atomic number.
-        steps:
-          - de: $N = A - Z$
-            en: $N = A - Z$
-          - de: $N = {{e.massenzahl}} - {{e.ordnungszahl}} = {{answer}}$
-            en: $N = {{e.massenzahl}} - {{e.ordnungszahl}} = {{answer}}$

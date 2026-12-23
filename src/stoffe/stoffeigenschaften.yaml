@@ -188,34 +188,39 @@ blocks:
             en: Sort by boiling point, from low to high.
       - type: single-choice
         id: kupfer-kabel
+        hint:
+          de: Suche in der Tabelle die Schmelztemperaturen von Kupfer und Aluminium und vergleiche sie mit 900 °C.
+          en: Look up the melting points of copper and aluminium in the table and compare them with 900 °C.
         text:
-          de: Warum werden Stromkabel aus Kupfer gemacht?
-          en: Why are power cables made of copper?
+          de: In einem Ofen sind es 900 °C. Ein Draht darin soll fest bleiben. Was passt?
+          en: It is 900 °C inside a furnace. A wire in there has to stay solid. Which fits?
         options:
+          - text: { de: "Aluminium, weil es bei 20 °C fest ist.", en: "Aluminium, because it is solid at 20 °C." }
+            correct: false
+            info:
+              de: Bei 20 °C fest reicht nicht. Entscheidend ist der Zustand bei 900 °C.
+              en: Solid at 20 °C is not enough. What counts is the state at 900 °C.
           - text:
-              de: Kupfer leitet den elektrischen Strom gut.
-              en: Copper conducts electric current well.
+              {
+                de: "Kupfer, weil seine Schmelztemperatur über 900 °C liegt.",
+                en: "Copper, because its melting point is above 900 °C.",
+              }
             correct: true
             info:
-              de: Kupfer ist ein Metall, das den Strom sehr gut leitet. Deshalb steckt es in Leitungen und Kabeln.
-              en: Copper is a metal that conducts current very well. That is why it is used in wires and cables.
+              de: Ein Stoff bleibt fest, solange es kälter ist als seine Schmelztemperatur.
+              en: A substance stays solid as long as it is colder than its melting point.
           - text:
-              de: Kupfer ist bei Zimmertemperatur flüssig.
-              en: Copper is liquid at room temperature.
+              {
+                de: "Aluminium, weil seine Siedetemperatur über 900 °C liegt.",
+                en: "Aluminium, because its boiling point is above 900 °C.",
+              }
             correct: false
             info:
-              de: Kupfer ist bei 20 °C fest. Es schmilzt erst bei etwa 1085 °C.
-              en: Copper is solid at 20 °C. It only melts at about 1085 °C.
-          - text:
-              de: Kupfer hat eine sehr niedrige Siedetemperatur.
-              en: Copper has a very low boiling point.
-            correct: false
-            info:
-              de: Kupfer siedet erst bei etwa 2595 °C. Eine niedrige Siedetemperatur wäre für ein Kabel auch kein Vorteil.
-              en: Copper only boils at about 2595 °C. A low boiling point would be no advantage for a cable anyway.
+              de: Unter der Siedetemperatur kann ein Stoff schon flüssig sein. Vergleiche die Schmelztemperatur.
+              en: Below its boiling point a substance may already be liquid. Compare the melting point.
         explanation:
-          de: Man wählt einen Stoff nach der Eigenschaft, die man braucht. Ein Kabel muss den Strom gut leiten, und das kann Kupfer.
-          en: You choose a substance for the property you need. A cable has to conduct current well, and copper does.
+          de: Man wählt einen Stoff nach der Eigenschaft, die man braucht. Fest bleibt er unterhalb seiner Schmelztemperatur.
+          en: You choose a substance for the property you need. It stays solid below its melting point.
         links:
           - title:
               de: Kupfer (Wikipedia)

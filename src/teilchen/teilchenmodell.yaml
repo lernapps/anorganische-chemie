@@ -125,35 +125,30 @@ blocks:
       - type: matching
         id: zustand-beschreibung
         hint:
-          {
-            de: "Vergleiche Abstand und Bewegung der Teilchen in den drei Zuständen.",
-            en: "Compare the distance and motion of the particles in the three states.",
-          }
+          de: Überlege bei jeder Beobachtung zuerst den Zustand. Dann denke an Abstand und Bewegung der Teilchen.
+          en: For each observation think of the state first. Then think of the distance and motion of the particles.
         text:
-          de: Ordne jedem Zustand die passende Beschreibung im Teilchenmodell zu.
-          en: Match each state with the fitting description in the particle model.
+          de: Welche Erklärung mit Teilchen passt zu welcher Beobachtung?
+          en: Which explanation with particles fits which observation?
         pairs:
+          - left: { de: "Ein Eiswürfel behält seine Form.", en: "An ice cube keeps its shape." }
+            right: { de: Jedes Teilchen zittert an einem festen Platz., en: Every particle trembles at a fixed place. }
           - left:
-              de: fest
-              en: solid
+              { de: "Ein Tropfen Tinte verteilt sich in ruhigem Wasser.", en: "A drop of ink spreads in still water." }
             right:
-              de: Teilchen dicht an dicht, schwingen an ihrem Platz
-              en: particles close together, vibrate in place
-          - left:
-              de: flüssig
-              en: liquid
+              {
+                de: "Die Teilchen berühren sich und tauschen ständig die Plätze.",
+                en: "The particles touch and keep changing places.",
+              }
+          - left: { de: "Luft in einer Spritze lässt sich zusammendrücken.", en: "Air in a syringe can be compressed." }
             right:
-              de: Teilchen dicht beieinander, wechseln ihre Plätze
-              en: particles close together, change places
-          - left:
-              de: gasförmig
-              en: gaseous
-            right:
-              de: Teilchen weit auseinander, frei beweglich
-              en: particles far apart, free to move
+              {
+                de: Zwischen den Teilchen ist viel leerer Raum.,
+                en: There is a lot of empty space between the particles.,
+              }
         explanation:
-          de: Je höher die Temperatur, desto beweglicher die Teilchen. Im festen Zustand haben sie feste Plätze, im flüssigen wechseln sie die Plätze, im gasförmigen fliegen sie frei.
-          en: The higher the temperature, the more mobile the particles. In the solid state they have fixed places, in the liquid state they change places, in the gaseous state they fly freely.
+          de: Abstand und Bewegung der Teilchen erklären, was du am Stoff beobachtest.
+          en: The distance and motion of the particles explain what you observe about the substance.
         links: &a1
           - title:
               de: Aggregatzustand (Wikipedia)

@@ -142,11 +142,11 @@ blocks:
           de: |-
             **Nach rechts** bleibt die Zahl der Schalen gleich. Der Kern hat aber mehr Protonen und zieht die Elektronen stärker an. Darum wird das Atom kleiner und hält seine Elektronen fester. Für die Größe zählen die Edelgase nicht mit.
 
-            **Nach unten** kommt eine Schale dazu. Das Außenelektron ist weiter vom Kern entfernt. Die inneren Elektronen schirmen den Kern ab. Darum wird das Atom größer und gibt das Außenelektron leichter ab.
+            **Nach unten** kommt eine Schale dazu. Das Außenelektron ist weiter vom Kern entfernt. Die inneren Elektronen schirmen den Kern ab: Sie schwächen seine Anziehung auf das äußere Elektron. Darum wird das Atom größer und gibt das Außenelektron leichter ab.
           en: |-
             **To the right** the number of shells stays the same. But the nucleus has more protons and pulls the electrons more strongly. So the atom gets smaller and holds its electrons more firmly. For size, the noble gases are left out.
 
-            **Downwards** a shell is added. The outer electron is further from the nucleus. The inner electrons shield the nucleus. So the atom gets bigger and gives away the outer electron more easily.
+            **Downwards** a shell is added. The outer electron is further from the nucleus. The inner electrons shield the nucleus: they weaken its pull on the outer electron. So the atom gets bigger and gives away the outer electron more easily.
       - type: figure
         image: images/schalen-erste-ionisierung.svg
         source:
@@ -199,6 +199,24 @@ blocks:
     blocks:
       - type: generated
         id: groesse-ordnen
+        steps:
+          - {
+              de: "Alle drei haben {{a.schalen}} Schalen. Ordnungszahlen: {{a.name}} {{a.ordnungszahl}}, {{b.name}} {{b.ordnungszahl}}, {{c.name}} {{c.ordnungszahl}}.",
+              en: "All three have {{a.schalen}} shells. Atomic numbers: {{a.name}} {{a.ordnungszahl}}, {{b.name}} {{b.ordnungszahl}}, {{c.name}} {{c.ordnungszahl}}.",
+            }
+          - {
+              de: "Je mehr Protonen, desto stärker zieht der Kern und desto kleiner ist das Atom.",
+              en: "The more protons, the harder the nucleus pulls and the smaller the atom.",
+            }
+        mistakes:
+          - {
+              value: "map(sortBy([a, b, c], ordnungszahl), name)",
+              message:
+                {
+                  de: "Mehr Elektronen heißt hier nicht größer. In einer Periode zieht der Kern mit mehr Protonen die Hülle enger zusammen. Prüfe auch, ob du mit dem kleinsten begonnen hast.",
+                  en: "More electrons does not mean bigger here. Within a period the nucleus with more protons pulls the shells closer. Also check that you started with the smallest.",
+                },
+            }
         practice:
           de: "Ordne Atome nach ihrer Größe, mit immer neuen Atomen:"
           en: "Order atoms by size, with new atoms every time:"
@@ -278,8 +296,8 @@ blocks:
               en: "Fluorine, because an extra electron arrives near the nucleus there."
             correct: false
             info:
-              de: "Bei den Halogenen ist es umgekehrt wie bei den Alkalimetallen: Oben reagieren sie am heftigsten."
-              en: "Halogens are the other way round from alkali metals: at the top they react most violently."
+              de: "Vergleiche, wie weit das neue Elektron vom Kern entfernt ankommt."
+              en: "Compare how far from the nucleus the extra electron arrives."
           - text:
               de: Iod, weil ein neues Elektron dort weit vom Kern ankommt.
               en: Iodine, because an extra electron arrives far from the nucleus there.

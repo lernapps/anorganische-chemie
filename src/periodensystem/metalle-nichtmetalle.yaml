@@ -419,8 +419,8 @@ blocks:
         id: bor-halbmetall
         hint:
           {
-            de: "Suche Bor auf der Karte und lies die Art im Satz darunter.",
-            en: "Find boron on the map and read its kind in the sentence below.",
+            de: "Suche Silicium auf der Karte und lies die Art im Satz darunter.",
+            en: "Find silicon on the map and read its kind in the sentence below.",
           }
         text:
           de: Silicium glänzt wie ein Metall. Deshalb ist es auf der Karte als Metall gefärbt.
@@ -434,6 +434,15 @@ blocks:
             url: { de: "https://de.wikipedia.org/wiki/Halbmetalle", en: "https://en.wikipedia.org/wiki/Metalloid" }
       - type: generated
         id: metall-ordnungszahl
+        steps:
+          - {
+              de: "Suche die vier Elemente auf der Karte. Nur eines hat die Farbe der Nichtmetalle.",
+              en: "Find the four elements on the map. Only one has the colour of the non-metals.",
+            }
+          - {
+              de: "Tippe darauf: Der Satz unter der Karte nennt die Ordnungszahl {{answer}}.",
+              en: "Tap it: the sentence below the map names the atomic number {{answer}}.",
+            }
         given:
           a: { pick: 1, from: { data: elemente } }
           b: { pick: 1, from: { data: elemente } }

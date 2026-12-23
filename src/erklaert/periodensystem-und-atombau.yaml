@@ -305,6 +305,15 @@ blocks:
     blocks:
       - type: generated
         id: gruppe-aus-schalen
+        steps:
+          - {
+              de: "Auf der äußersten besetzten Schale sind {{e.aussen}} Elektronen.",
+              en: "The outermost filled shell holds {{e.aussen}} electrons.",
+            }
+          - {
+              de: "Ab 3 Außenelektronen zählst du 10 dazu: {{e.aussen}} + 10 = {{answer}}.",
+              en: "From 3 outer electrons on you add 10: {{e.aussen}} + 10 = {{answer}}.",
+            }
         practice:
           de: "Lies die Gruppe aus den Schalen, mit immer neuen Atomen:"
           en: "Read the group from the shells, with new atoms every time:"
@@ -342,6 +351,15 @@ blocks:
           en: First count the electrons on the outermost filled shell. From 3 outer electrons on you add 10.
       - type: generated
         id: naechstes-in-gruppe
+        steps:
+          - {
+              de: "{{e.name}} hat die Ordnungszahl {{e.ordnungszahl}}.",
+              en: "The atomic number of {{e.name}} is {{e.ordnungszahl}}.",
+            }
+          - {
+              de: "Eine Zeile tiefer in derselben Spalte heißt hier 8 Elemente weiter: {{e.ordnungszahl}} + 8 = {{answer}}.",
+              en: "One row down in the same column is 8 elements further: {{e.ordnungszahl}} + 8 = {{answer}}.",
+            }
         practice:
           de: "Sage den Platz eines Elements voraus, mit immer neuen Elementen:"
           en: "Predict the place of an element, with new elements every time:"

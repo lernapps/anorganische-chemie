@@ -190,12 +190,24 @@
             {
               "type": "generated",
               "id": "sprung-lesen",
+              "steps":
+                [
+                  {
+                    "de": "Teile jeden Wert durch den davor: {{e.werte}} (in eV).",
+                    "en": "Divide each value by the one before: {{e.werte}} (in eV).",
+                  },
+                  {
+                    "de": "Der größte Sprung kommt nach {{answer}} Werten. So viele Außenelektronen hat das Atom.",
+                    "en": "The biggest jump comes after {{answer}} values. That is the number of outer electrons.",
+                  },
+                ],
               "practice":
                 {
                   "de": "Lies die Außenelektronen aus den Energien, mit immer neuen Atomen:",
                   "en": "Read the outer electrons from the energies, with new atoms every time:",
                 },
               "given": { "e": { "pick": 1, "from": { "data": "ionisierung" } } },
+              "where": ["e.symbol != 'Na' and e.symbol != 'Mg'"],
               "task":
                 {
                   "text":

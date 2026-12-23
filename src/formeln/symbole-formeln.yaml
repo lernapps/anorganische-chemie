@@ -108,7 +108,7 @@ blocks:
       - type: text
         text:
           de: |
-            Die Formel von Wasser ist $\ce{H2O}$: ein Molekül hat 2 Wasserstoffatome (H) und 1 Sauerstoffatom (O). Steht kein Index, ist es 1 Atom.
+            Die Formel von Wasser ist $\ce{H2O}$: ein Molekül hat 2 Wasserstoff-Atome (H) und 1 Sauerstoff-Atom (O). Steht kein Index, ist es 1 Atom.
           en: |
             The formula of water is $\ce{H2O}$: one molecule has 2 hydrogen atoms (H) and 1 oxygen atom (O). If there is no index, it is 1 atom.
       - type: table
@@ -174,7 +174,7 @@ blocks:
           - type: text
             text:
               de: |
-                Methan hat die Formel $\ce{CH4}$. C steht für Kohlenstoff, H für Wasserstoff. Die 4 sagt: Auf 1 Kohlenstoffatom kommen 4 Wasserstoffatome. Ein Methanmolekül hat zusammen 5 Atome.
+                Methan hat die Formel $\ce{CH4}$. C steht für Kohlenstoff, H für Wasserstoff. Die 4 sagt: Auf 1 Kohlenstoff-Atom kommen 4 Wasserstoff-Atome. Ein Methan-Molekül hat zusammen 5 Atome.
               en: |
                 Methane has the formula $\ce{CH4}$. C stands for carbon, H for hydrogen. The 4 says: for 1 carbon atom there are 4 hydrogen atoms. A methane molecule has 5 atoms in total.
   - type: section
@@ -218,7 +218,7 @@ blocks:
             en: "An index applies only to the symbol right before it.",
           }
         text:
-          de: "Wie viele Wasserstoffatome hat ein Teilchen Ethanol mit der Formel C₂H₆O?"
+          de: "Wie viele Wasserstoff-Atome hat ein Teilchen Ethanol mit der Formel C₂H₆O?"
           en: "How many hydrogen atoms does one particle of ethanol with the formula C₂H₆O have?"
         answer: 6
         tolerance: 0
@@ -229,10 +229,10 @@ blocks:
               en: "That is the number of O atoms. The question asks for the index after the H."
           - answer: 9
             message:
-              de: "Du hast alle Atome gezählt. Gefragt sind nur die Wasserstoffatome."
+              de: "Du hast alle Atome gezählt. Gefragt sind nur die Wasserstoff-Atome."
               en: You counted all atoms. The question asks only for the hydrogen atoms.
         explanation:
-          de: "Der Index 6 steht hinter dem H. Er gilt nur für das H, also sind es 6 Wasserstoffatome."
+          de: "Der Index 6 steht hinter dem H. Er gilt nur für das H, also sind es 6 Wasserstoff-Atome."
           en: "The index 6 is after the H. It applies only to the H, so there are 6 hydrogen atoms."
         links:
           - title:

@@ -173,25 +173,27 @@ blocks:
       - type: matching
         id: teilchenarten-zuordnen
         hint:
-          {
-            de: "Achte zuerst auf eine Ladung, dann zähle die Atome.",
-            en: "Look for a charge first, then count the atoms.",
-          }
+          de: Vergleiche zuerst Protonen und Elektronen. Dann zähle die Atomkerne.
+          en: First compare protons and electrons. Then count the nuclei.
         text:
           de: Welches Teilchen ist was?
           en: Which particle is which?
         pairs:
-          - left: { de: "Ar (Argon, einzeln)", en: "Ar (argon, on its own)" }
+          - left: { de: "1 Kern, 18 Protonen, 18 Elektronen", en: "1 nucleus, 18 protons, 18 electrons" }
             right: { de: ungeladenes Atom, en: uncharged atom }
-          - left: { de: K⁺, en: K⁺ }
+          - left: { de: "1 Kern, 19 Protonen, 18 Elektronen", en: "1 nucleus, 19 protons, 18 electrons" }
             right: { de: positiv geladenes Ion, en: positively charged ion }
-          - left: { de: F⁻, en: F⁻ }
+          - left: { de: "1 Kern, 9 Protonen, 10 Elektronen", en: "1 nucleus, 9 protons, 10 electrons" }
             right: { de: negativ geladenes Ion, en: negatively charged ion }
-          - left: { de: CO₂, en: CO₂ }
+          - left:
+              {
+                de: "3 fest verbundene Kerne, zusammen 22 Protonen und 22 Elektronen",
+                en: "3 nuclei firmly joined, together 22 protons and 22 electrons",
+              }
             right: { de: Molekül, en: molecule }
         explanation:
-          de: Achte zuerst auf eine Ladung. Ohne Ladung zählst du die Atome.
-          en: First look for a charge. Without a charge, count the atoms.
+          de: Ungleich viele Protonen und Elektronen heißt Ion. Mehrere fest verbundene Kerne ohne Ladung bilden ein Molekül.
+          en: Unequal numbers of protons and electrons mean an ion. Several firmly joined nuclei without a charge form a molecule.
         links: &l
           - title: { de: Ion (Wikipedia), en: Ion (Wikipedia) }
             url: { de: "https://de.wikipedia.org/wiki/Ion", en: "https://en.wikipedia.org/wiki/Ion" }
@@ -305,17 +307,21 @@ blocks:
             en: "You dip the rods of the conductivity tester into four things, one after the other. When does the lamp light up?",
           }
         options:
-          - text: { de: "in geschmolzenes Kaliumbromid", en: "into molten potassium bromide" }
+          - text: { de: "in geschmolzenes Kaliumbromid (ein Salz)", en: "into molten potassium bromide (a salt)" }
             correct: true
             info: { de: "Geschmolzen sind die Ionen frei beweglich.", en: "When molten, the ions can move freely." }
-          - text: { de: "in Magnesiumchlorid, in Wasser gelöst", en: "into magnesium chloride dissolved in water" }
+          - text:
+              {
+                de: "in Magnesiumchlorid (ein Salz), in Wasser gelöst",
+                en: "into magnesium chloride (a salt) dissolved in water",
+              }
             correct: true
             info:
               {
                 de: "Gelöst wandern die Ionen durch das Wasser.",
                 en: "When dissolved, the ions travel through the water.",
               }
-          - text: { de: "in festes Kaliumbromid", en: "into solid potassium bromide" }
+          - text: { de: "in festes Kaliumbromid (ein Salz)", en: "into solid potassium bromide (a salt)" }
             correct: false
             info:
               {

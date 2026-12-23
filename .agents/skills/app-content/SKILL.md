@@ -42,20 +42,21 @@ files in `src/<chapter>/`, then competency ids and exercise ids (never rename or
 - `symbole-formeln` (symbole-der-elemente, formeln-von-verbindungen): `symbol-zuordnen`, `atome-ammoniak`,
   `atome-methan`, `co-oder-co`, `elemente-zaehlen`.
 - `formeln-von-verbindungen` (formeln-von-verbindungen): `formel-bauen` (component `FormelBaukasten`),
-  `atome-in-ammoniak`, `schreibweisen-deuten`, `schwefeldioxid-schreiben`, `sauerstoff-im-gemisch`.
+  `atome-in-ammoniak`, `schreibweisen-deuten`, `schwefeldioxid-schreiben`, `sauerstoff-im-gemisch`, `zwei-oder-eines`.
 
 `periodensystem` (Das Periodensystem als Karte)
 - `periodensystem-lesen` (periodensystem-lesen): `element-finden`, `ordnungszahl-finden`, `periode-hauptgruppe-finden`,
   `periode-bedeutung`, `atommasse-ablesen`, `hauptgruppe-ablesen`.
-- `hauptgruppen` (hauptgruppen; `ahead: schalenmodell`): `hauptgruppe-finden`, `aussenelektronen-finden`,
-  `platz-finden`, `hauptgruppe-brom`, `aussen-aus-gruppe`.
+- `hauptgruppen` (hauptgruppen; `ahead: schalenmodell`): `gruppenname-zuordnen`, `hauptgruppe-finden`,
+  `aussenelektronen-finden`, `hauptgruppe-brom`, `aussen-aus-gruppe` (removed, never reuse: `platz-finden`).
 - `metalle-nichtmetalle` (metalle-und-nichtmetalle): `versuch-beobachtung`, `art-finden`, `metalle-fest`,
   `metall-eigenschaft`, `bor-halbmetall`, `metall-ordnungszahl`, `unbekanntes-metall`.
 
 `teilchen` (Kern und Hülle: Atome, Ionen und Moleküle)
 - `teilchenmodell` (teilchenmodell, aggregatzustaende-mit-teilchenmodell; moves to #418): `zustand-beschreibung`,
   `wasser-fliesst`, `teilchen-groesser`.
-- `atombau` (atombau-bausteine): `leitfaehigkeit-beobachtung`, `atom-bauen` (`AtomBuilder`), `neutronen-berechnen`.
+- `atombau` (atombau-bausteine): `baustein-zuordnen`, `leitfaehigkeit-beobachtung`, `neutronen-berechnen`, `atom-bauen`
+  (`AtomBuilder`).
 - `atome-ionen-molekuele` (atome-ionen-und-molekuele-unterscheiden): `teilchenarten-zuordnen`, `ladung-bestimmen`,
   `kochsalz-teilchen`, `trockenes-salz`, `wann-leuchtet`.
 
@@ -107,7 +108,8 @@ task must work without its page: an exercise that says "Schau auf die Karte" or 
 - Learners are addressed with "du". Short sentences, active voice, technical terms explained at first use and as a
   `definition` block (glossary).
 - Glossary (`definition`, each term once in the app): Reinstoff, Gemisch, Schmelz- and Siedetemperatur, Teilchenmodell,
-  Atom, Index, Vorzahl, Verbindung, Molekül, Formel, Elementsymbol, Periode, Gruppe, Hauptgruppe, Atommasse, Metall,
+  Atom, Index, Vorzahl, Verbindung, Molekül, Formel, Elementsymbol, Periode, Gruppe, Hauptgruppe, Atommasse, Alkalimetall,
+  Halogen, Edelgas, Metall,
   Nichtmetall, Halbmetall, Atomkern, Atomhülle, Proton, Neutron, Elektron, Ordnungszahl, Massenzahl (both on `atombau`,
   only explained again in `schalen`), Ion, Isotop, Schale, Außenelektron, Ionisierungsenergie, Energiestufe,
   Edelgasregel.
@@ -131,16 +133,17 @@ task must work without its page: an exercise that says "Schau auf die Karte" or 
   `{ choice: [...] }` (`zustand-bestimmen`). A mistake may not equal the answer for any record, so some have none; the hint
   then says where to look.
 - Finden: component `ElementFinder` (exercise) on the map of the 44 elements: task types `name`, `number`, `position` (period
-  and main group), `group` (tap all elements of a main group), `outer` (any element with n outer electrons), `kind` (a metal or
+  and main group), `group` (tap all elements of a family named by its name; only I without H, II, VI, VII, VIII; the
+  map shows no roman numerals), `outer` (any element with n outer electrons), `kind` (a metal or
   non-metal of a period). One block per task type (creator's decision, so that the tutor gets one task text per exercise): its
   prop `types` names exactly one type, and `labels` holds only the texts of that type (prompt, reason, solution texts; `kind` also
   `kindMetal`, `kindNonmetal`); the page lists the blocks in `uebung`, each after a one-line text "**Nach …:** …" saying what it
   practises; the `groups` list is written once per page with a YAML anchor (`groups: &groups`, then `groups: *groups`). Blocks:
   `element-finden` (name), `ordnungszahl-finden` (number), `periode-hauptgruppe-finden` (position) on `periodensystem-lesen`;
-  `hauptgruppe-finden` (group), `aussenelektronen-finden` (outer), `platz-finden` (position) on `hauptgruppen`; `art-finden`
-  (kind) on `metalle-nichtmetalle`. The task number picks the element, group, number or kind (44, 8, 8 or 12 tasks). It checks
+  `hauptgruppe-finden` (group), `aussenelektronen-finden` (outer) on `hauptgruppen`; `art-finden`
+  (kind) on `metalle-nichtmetalle`. The task number picks the element, group, number or kind (44, 5, 8 or 12 tasks). It checks
   the property, not one model solution. Cells are neutral grey, so the map never shows the answer. Borderline elements are never
-  an answer. Number words avoid plural errors: the prompt says "die Zahl der Außenelektronen ist n". A new task type is one more
+  an answer. Feedback for a family gives only how many marks are wrong or missing, never the names. Number words avoid plural errors: the prompt says "die Zahl der Außenelektronen ist n". A new task type is one more
   entry in `ElementFinder.ts` (case in `generate`, `params`, `reason`, its prompt in `PROMPTS`), its label texts in a new block's
   `labels`, its examples, and a test.
 - Auswählen: `multiple-choice` where several options are right, every option with `info` (`gemische-finden`).
@@ -159,7 +162,7 @@ task must work without its page: an exercise that says "Schau auf die Karte" or 
   `sichten` (`art`, `masse`, `en`: only those the page needs), `nebengruppen` (`aus`, `zuschaltbar` (default), `an`),
   `auswahl` (symbol), `texte` (all texts by language; `komma` is "," / "."; `periode` and `hauptgruppe` hold `{n}`). The
   block needs a `nojs` text. On `metalle-nichtmetalle` and `periodensystem-lesen` it stands in place of `PeriodicTable`; `hauptgruppen` keeps `PeriodicTable` (profiles with shells and group names). Own extensions: row numbers, `{g}` in
-  `texte.hauptgruppe`, `pfeile`.
+  `texte.hauptgruppe`, `pfeile` (a new property hides the sentences again until "Auflösen").
 - Versuch: component `VersuchAnzeige` (C-02, copied from lernapps/apps branch `vorgaben`, `konzepte/komponenten/C-02`,
   four files `VersuchAnzeige.{vue,ts,test.ts}` and `VersuchZeichen.ts`). Own changes to keep after each new copy:
   `feststoff: gelb` (sulfur) in `VersuchAnzeige.ts` and `.vue`; signs `ghs06` and `ghs09` in `.ts`, `.vue` and
@@ -182,6 +185,8 @@ task must work without its page: an exercise that says "Schau auf die Karte" or 
 - Experiments (`VersuchAnzeige`): the learner guesses before each step, so nothing above or directly below gives the
   result away; the explanation ("So erklärst du es: …") is the last step's sentence (and the end of `nojs`). Trend arrows
   show their sentences after "Auflösen" (`texte.aufloesen`, own extension of C-03).
+- A wrong answer never gets the result. Every `generated` exercise has `steps` for "Lösung"; a typical mistake that equals
+  the answer for some records gets its own data field (`falsch` in `ionen.yaml`, `weiter` in `schalen.yaml`).
 - Tasks use other substances, numbers and elements than the rule, the example and the captions on the same page.
 - `src/main.ts` holds two fixes for the template: narrow ordering lists and a charge typed as "2+".
 

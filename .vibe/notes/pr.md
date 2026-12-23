@@ -48,3 +48,12 @@
 - 22: „Richtige Antwort: 3“ ohne „+“: die Vorlage formatiert Zahlen ohne Vorzeichen.
 - 23: Siedetemperaturen Eisen 3070 °C / Kupfer 2595 °C stehen so in de.wikipedia (Quelle im Kopf von `stoffe.yaml`);
   Abgleich mit anderen Tabellen offen (Fachprüfung).
+
+## Lernprüfung (`.vibe/lernpruefung.md`): Funde 1–6 behoben, dazu 7, 9, 12–15, 18, 19; nicht behoben
+- 8 (`hauptgruppen` vor seinem Stoff): Umbau über zwei Kapitel, nicht billig; `ahead: schalenmodell` deckt es formal.
+- 10: Lücken in den Seiten für #418, dort zu beheben.
+- 11 (Kapitelanfang ohne Versuch): Seitenreihenfolge bleibt; der Versuch zur Leitfähigkeit passt nicht zum Ablesen der Karte.
+- 16 (Farben auf `symbole-formeln`, alte Namen ungeübt): braucht eine neue Sicht in der geteilten Komponente C-03.
+- 17 (allgemeine Rückmeldung bei Auswahl/Zuordnung): je Option eigene Fehlereinträge, nicht billig; Tipp steht bereit.
+- 20: Hinweise des Checks bleiben (Seiten für #418, Textlast `periodensystem-lesen`, `atombau`).
+- 21: `teilchenarten-zuordnen` umgebaut; `metall-eigenschaft` und `rubidium-vorhersage` bleiben in der Selbsteinschätzung.

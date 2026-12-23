@@ -194,8 +194,51 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: single-choice
+        id: edelgas-traege
+        text:
+          de: Warum reagiert Argon so gut wie nie?
+          en: Why does argon practically never react?
+        options:
+          - text:
+              de: "Seine äußere Schale hat gar keine Elektronen mehr."
+              en: "Its outer shell holds no electrons at all."
+            correct: false
+            info:
+              de: Argon hat 8 Außenelektronen.
+              en: Argon has 8 outer electrons.
+          - text:
+              de: Seine äußere Schale ist schon mit 8 Elektronen besetzt.
+              en: Its outer shell already holds 8 electrons.
+            correct: true
+            info:
+              de: Mit dieser Anordnung muss Argon nichts abgeben oder aufnehmen.
+              en: With this arrangement argon does not need to give or take anything.
+          - text:
+              de: "Sein Kern hat keine Ladung und zieht darum nichts an."
+              en: "Its nucleus has no charge, so it attracts nothing."
+            correct: false
+            info:
+              de: Der Kern hat 18 Protonen und ist positiv geladen.
+              en: The nucleus has 18 protons and is positively charged.
+        explanation:
+          de: Edelgase haben schon die Anordnung, die andere Atome durch Reaktionen erreichen.
+          en: Noble gases already have the arrangement that other atoms reach by reacting.
+        links:
+          - title:
+              de: Edelgasregel (Wikipedia)
+              en: Octet rule (Wikipedia)
+            url:
+              de: https://de.wikipedia.org/wiki/Edelgasregel
+              en: https://en.wikipedia.org/wiki/Octet_rule
       - type: generated
         id: ionenladung
+        steps:
+          - { de: "{{e.name}} hat {{e.aussen}} Außenelektronen.", en: "Outer electrons of {{e.name}}: {{e.aussen}}." }
+          - {
+              de: "Abgeben oder bis 8 auffüllen, je nachdem, was weniger Elektronen bewegt. Ladung: {{answer}}.",
+              en: "Give away or fill up to 8, whichever moves fewer electrons. Charge: {{answer}}.",
+            }
         practice:
           de: "Sage die Ladung des Ions voraus, mit immer neuen Atomen:"
           en: "Predict the charge of the ion, with new atoms every time:"
@@ -218,6 +261,10 @@ blocks:
             message:
               de: "Das Vorzeichen stimmt nicht. Elektronen sind negativ: Abgeben macht positiv, Aufnehmen macht negativ."
               en: "The sign is wrong. Electrons are negative: giving makes positive, taking makes negative."
+          - value: e.falsch
+            message:
+              de: "Das ist nicht die Zahl der Elektronen, die wechseln. Bei 1 bis 3 Außenelektronen gibt das Atom genau diese ab. Bei 5 bis 7 nimmt es so viele auf, wie bis 8 fehlen."
+              en: "That is not the number of electrons that move. With 1 to 3 outer electrons the atom gives exactly these away. With 5 to 7 it takes as many as are missing up to 8."
         hint:
           de: "Überlege zuerst: Wie viele Außenelektronen hat das Atom? Ist es kürzer, sie abzugeben oder bis 8 aufzufüllen?"
           en: "First think: how many outer electrons does the atom have? Is it shorter to give them away or to fill
@@ -259,45 +306,21 @@ blocks:
             url:
               de: https://de.wikipedia.org/wiki/Edelgasregel
               en: https://en.wikipedia.org/wiki/Octet_rule
-      - type: single-choice
-        id: edelgas-traege
-        text:
-          de: Warum reagiert Argon so gut wie nie?
-          en: Why does argon practically never react?
-        options:
-          - text:
-              de: "Seine äußere Schale hat gar keine Elektronen mehr."
-              en: "Its outer shell holds no electrons at all."
-            correct: false
-            info:
-              de: Argon hat 8 Außenelektronen.
-              en: Argon has 8 outer electrons.
-          - text:
-              de: Seine äußere Schale ist schon mit 8 Elektronen besetzt.
-              en: Its outer shell already holds 8 electrons.
-            correct: true
-            info:
-              de: Mit dieser Anordnung muss Argon nichts abgeben oder aufnehmen.
-              en: With this arrangement argon does not need to give or take anything.
-          - text:
-              de: "Sein Kern hat keine Ladung und zieht darum nichts an."
-              en: "Its nucleus has no charge, so it attracts nothing."
-            correct: false
-            info:
-              de: Der Kern hat 18 Protonen und ist positiv geladen.
-              en: The nucleus has 18 protons and is positively charged.
-        explanation:
-          de: Edelgase haben schon die Anordnung, die andere Atome durch Reaktionen erreichen.
-          en: Noble gases already have the arrangement that other atoms reach by reacting.
-        links:
-          - title:
-              de: Edelgasregel (Wikipedia)
-              en: Octet rule (Wikipedia)
-            url:
-              de: https://de.wikipedia.org/wiki/Edelgasregel
-              en: https://en.wikipedia.org/wiki/Octet_rule
       - type: generated
         id: salz-verhaeltnis
+        steps:
+          - {
+              de: "Ladungen nach der Edelgasregel: {{m.name}} +{{m.ladung}}, {{n.name}} {{n.ladung}}.",
+              en: "Charges by the noble gas rule: {{m.name}} +{{m.ladung}}, {{n.name}} {{n.ladung}}.",
+            }
+          - {
+              de: "6 Metall-Ionen haben zusammen 6 · {{m.ladung}} positive Ladungen. Ebenso viele negative braucht es.",
+              en: "6 metal ions together carry 6 · {{m.ladung}} positive charges. As many negative ones are needed.",
+            }
+          - {
+              de: "Teile diese Zahl durch die Ladung eines Ions von {{n.name}}: Es sind {{answer}} {{n.ion}}.",
+              en: "Divide this by the charge of one ion of {{n.name}}: {{answer}} {{n.ion}}.",
+            }
         practice:
           de: "Sage die Zusammensetzung eines Salzes voraus, mit immer neuen Stoffpaaren:"
           en: "Predict the make-up of a salt, with new pairs of substances every time:"
@@ -316,10 +339,11 @@ blocks:
           - m.name != "Aluminium" or n.name == "Sauerstoff" or n.name == "Fluor"
         task:
           text:
-            de: "{{m.name}} reagiert mit {{n.name}} zu einem Salz. Wie viele {{n.ion}} kommen darin auf 6
-              {{m.name}}-Ionen? Bestimme zuerst beide Ladungen."
+            de:
+              "Das Metall {{m.name}} reagiert mit dem Nichtmetall {{n.name}} zu einem Salz. Wie viele {{n.ion}} (die Ionen des
+              Nichtmetalls) kommen darin auf 6 {{m.name}}-Ionen? Bestimme zuerst beide Ladungen."
             en:
-              "The metal {{m.name}} reacts with the non-metal {{n.name}} to form a salt. In it, how many {{n.ion}} go with 6 {{m.name}} ions?
+              "The metal {{m.name}} reacts with the non-metal {{n.name}} to form a salt. In it, how many {{n.ion}} (the ions of the non-metal) go with 6 {{m.name}} ions?
               First find both charges."
         answer:
           value: 6 * m.ladung / (0 - n.ladung)
@@ -332,6 +356,14 @@ blocks:
               en:
                 "You swapped the charges. Check: all the positive charges together must be as large as all the negative
                 ones."
+          - value: "6"
+            message:
+              de: Du hast je ein Ion zu einem Ion genommen. Das geht nur, wenn beide Ladungen gleich groß sind. Bestimme zuerst beide.
+              en: You took one ion for each ion. That only works if both charges are equally large. Find both first.
+          - value: m.ladung
+            message:
+              de: Das ist die Ladung eines Metall-Ions. Gefragt ist die Zahl der Nichtmetall-Ionen.
+              en: That is the charge of one metal ion. Asked is the number of non-metal ions.
         hint:
           de: Rechne aus, wie viel positive Ladung 6 Metall-Ionen zusammen haben. Wie viele Nichtmetall-Ionen braucht
             man, um sie auszugleichen?

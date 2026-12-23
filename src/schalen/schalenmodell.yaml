@@ -19,8 +19,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Lithium, Natrium und Kalium sind weiche Metalle. Alle drei reagieren mit Wasser und bilden dabei eine alkalische Lösung. Natrium und Kalium reagieren dabei heftig, darum macht solche Versuche nur die Lehrkraft.\n\nIhre Atome haben aber 3, 11 und 19 Elektronen. Warum verhalten sie sich so ähnlich? Das Modell mit Kern und Hülle sagt dazu nichts. Es braucht Ordnung in der Hülle.",
-                  "en": "Lithium, sodium and potassium are soft metals. All three react with water and form an alkaline solution. Sodium and potassium react violently, so only the teacher does such experiments.\n\nBut their atoms have 3, 11 and 19 electrons. Why do they behave so alike? The model with nucleus and electron cloud says nothing about it. The electron cloud needs some order.",
+                  "de": "Lithium, Natrium und Kalium sind weiche Metalle. Alle drei reagieren mit Wasser und bilden dabei eine alkalische Lösung (eine Lauge). Natrium und Kalium reagieren dabei heftig, darum macht solche Versuche nur die Lehrkraft.\n\nIhre Atome haben aber 3, 11 und 19 Elektronen. Warum verhalten sie sich so ähnlich? Das Modell mit Kern und Hülle sagt dazu nichts. Es braucht Ordnung in der Hülle.",
+                  "en": "Lithium, sodium and potassium are soft metals. All three react with water and form an alkaline solution (a lye). Sodium and potassium react violently, so only the teacher does such experiments.\n\nBut their atoms have 3, 11 and 19 electrons. Why do they behave so alike? The model with nucleus and electron cloud says nothing about it. The electron cloud needs some order.",
                 },
             },
           ],
@@ -211,6 +211,17 @@
             {
               "type": "generated",
               "id": "aussenelektronen-zaehlen",
+              "steps":
+                [
+                  {
+                    "de": "Schalen von innen: {{e.k}}, {{e.l}}, {{e.m}}, {{e.n}} (0: leer).",
+                    "en": "Shells from the inside: {{e.k}}, {{e.l}}, {{e.m}}, {{e.n}} (0: empty).",
+                  },
+                  {
+                    "de": "Zahl der Elektronen auf der äußersten besetzten Schale: {{answer}}.",
+                    "en": "Number of electrons on the outermost filled shell: {{answer}}.",
+                  },
+                ],
               "practice":
                 {
                   "de": "Zähle die Außenelektronen, mit immer neuen Elementen:",
@@ -229,6 +240,14 @@
               "answer": { "value": "e.aussen", "compare": "number" },
               "mistakes":
                 [
+                  {
+                    "value": "e.weiter",
+                    "message":
+                      {
+                        "de": "Du hast die dritte Schale weiter gefüllt. Nach 8 Elektronen beginnt bei Kalium und Calcium schon die vierte.",
+                        "en": "You went on filling the third shell. After 8 electrons, potassium and calcium already start the fourth.",
+                      },
+                  },
                   {
                     "value": "e.ordnungszahl",
                     "message":
@@ -255,6 +274,17 @@
             {
               "type": "generated",
               "id": "aussenelektronen-ordnen",
+              "steps":
+                [
+                  {
+                    "de": "Außenelektronen: {{a.name}} {{a.aussen}}, {{b.name}} {{b.aussen}}, {{c.name}} {{c.aussen}}.",
+                    "en": "Outer electrons: {{a.name}} {{a.aussen}}, {{b.name}} {{b.aussen}}, {{c.name}} {{c.aussen}}.",
+                  },
+                  {
+                    "de": "Ordne nach diesen Zahlen, die kleinste zuerst.",
+                    "en": "Order by these numbers, the smallest first.",
+                  },
+                ],
               "practice":
                 {
                   "de": "Ordne nach Außenelektronen, mit immer neuen Elementen:",

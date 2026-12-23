@@ -2,7 +2,7 @@
 // C-03 Periodensystem. Herkunft: lernapps/anorganische-chemie (PeriodicTable.vue), Spezifikation C-03.
 // Zeigt nur (kein `answer`). Schnittstelle: Props unten; Texte je Sprache; `nojs` am Block beschreibt das Bild.
 // `pfeile` (optional): Trends als Pfeile an der Karte, je Trend ein Name und ein Satz nach rechts und nach unten.
-import { computed, ref } from "vue";
+import { computed, ref, watch } from "vue";
 import {
   ARTFARBEN,
   EN_FARBEN,
@@ -79,6 +79,8 @@ const alle = ref(modus.value === "an");
 const gewaehlt = ref<string | undefined>(props.auswahl);
 const trend = ref(0);
 const aufgeloest = ref(false);
+// another property: guess again before its sentences show
+watch(trend, () => (aufgeloest.value = false));
 const pfeil = computed(() => props.pfeile?.[trend.value]);
 const setzeTrend = (index: number) => (trend.value = index);
 const felder = new Map<string, HTMLButtonElement>();
