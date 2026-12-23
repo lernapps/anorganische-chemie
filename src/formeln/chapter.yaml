@@ -1,9 +1,12 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Symbole und Formeln
-  en: Symbols and formulas
+  de: Atome, Symbole und Formeln
+  en: Atoms, symbols and formulas
 summary:
-  de: Du schreibst Elemente und Verbindungen mit Symbolen und Formeln.
-  en: You write elements and compounds with symbols and formulas.
+  de: Du erklärst mit Daltons Atomen, warum die Masse gleich bleibt, und schreibst Stoffe mit Symbolen und Formeln.
+  en: You use Dalton's atoms to explain why mass stays the same, and you write substances with symbols and formulas.
 pages:
+  - wiederholung
+  - daltons-atommodell
   - symbole-formeln
+  - formeln-von-verbindungen

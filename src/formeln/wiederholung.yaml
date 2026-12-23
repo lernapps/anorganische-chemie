@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Zwei Dinge aus früheren Themen, die du in diesem Kapitel brauchst.
+  en: Two things from earlier topics that you need in this chapter.
+recap: [chemie/elemente-und-verbindungen, chemie/massenerhaltung]
+blocks:
+  - type: text
+    text:
+      de: |
+        **Elemente und Verbindungen.** Ich kann Elemente und Verbindungen als Reinstoffe unterscheiden. Ein Element ist ein Grundstoff: Man kann ihn chemisch nicht in andere Stoffe zerlegen, zum Beispiel Kohlenstoff oder Sauerstoff. Eine Verbindung besteht aus mehreren Elementen, zum Beispiel Wasser.
+
+        **Gesetz der Massenerhaltung.** Ich kann mit einem Versuch zeigen und erklären, dass bei einer Reaktion die Gesamtmasse gleich bleibt. Alles, was vor der Reaktion da war, ist danach noch da, wenn nichts hinein oder hinaus kann.
+      en: |
+        **Elements and compounds.** I can tell elements and compounds apart as pure substances. An element is a basic substance: you cannot split it into other substances chemically, for example carbon or oxygen. A compound consists of several elements, for example water.
+
+        **Law of conservation of mass.** I can show with an experiment and explain that the total mass stays the same in a reaction. Everything that was there before the reaction is still there afterwards, if nothing can get in or out.
+  - type: self-test
+    question:
+      de: Ein Kolben ist fest verschlossen. Darin brennt eine Kerze. Was zeigt die Waage danach?
+      en: A flask is tightly closed. A candle burns inside it. What does the balance show afterwards?
+    options:
+      - text: { de: So viel wie vorher, en: The same as before }
+        correct: true
+        info:
+          de: Nichts kann hinaus, deshalb bleibt die Masse gleich.
+          en: Nothing can get out, so the mass stays the same.
+      - text: { de: Weniger als vorher, en: Less than before }
+        correct: false
+        info:
+          de: Die Kerze wird zwar kleiner, aber die entstandenen Gase bleiben im Kolben.
+          en: The candle gets smaller, but the gases that form stay in the flask.
