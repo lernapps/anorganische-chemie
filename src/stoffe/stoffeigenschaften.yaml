@@ -22,13 +22,9 @@ blocks:
       - type: text
         text:
           de: |
-            Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest dort. Auf dem Tisch liegen Kupfer und Eisen. Solche Materialien nennt man Stoffe. Woran erkennst du sie, und wofür taugen sie?
-
-            Beim Untersuchen gelten die Regeln zur [Sicherheit beim Experimentieren](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/).
+            Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest dort. Auf dem Tisch liegen Kupfer und Eisen. Solche Materialien nennt man Stoffe. Woran erkennst du diese Stoffe? Wofür taugen sie?
           en: |
-            Chemistry often happens in a laboratory. Imagine you work there. Copper and iron lie on the bench. Materials like these are called substances. How do you recognise them, and what are they good for?
-
-            When you examine substances, follow the rules for [safety in experiments](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/) (German).
+            Chemistry often happens in a laboratory. Imagine you work there. Copper and iron lie on the bench. Materials like these are called substances. How do you recognise these substances? What are they good for?
   - type: section
     id: regel
     title:
@@ -42,11 +38,15 @@ blocks:
             - Der **Aggregatzustand** bei Zimmertemperatur (20 °C): fest, flüssig oder gasförmig.
             - Die **Schmelztemperatur**: Ab dieser Temperatur wird ein fester Stoff flüssig.
             - Die **Siedetemperatur**: Ab dieser Temperatur siedet ein flüssiger Stoff und wird gasförmig.
+
+            Beim Untersuchen gelten die Regeln zur [Sicherheit beim Experimentieren](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/).
           en: |
             Three properties help to sort substances:
             - The **state of matter** at room temperature (20 °C): solid, liquid or gaseous.
             - The **melting point**: from this temperature a solid becomes liquid.
             - The **boiling point**: from this temperature a liquid boils and becomes a gas.
+
+            When you examine substances, follow the rules for [safety in experiments](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/) (German).
       - type: definition
         term:
           de: Schmelztemperatur

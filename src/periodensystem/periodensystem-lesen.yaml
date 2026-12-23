@@ -14,13 +14,13 @@ blocks:
       - type: text
         text:
           de: |
-            Im Labor steht ein Glas. Auf dem Etikett steht nur **Na**.
+            Auf einem Glas im Chemieraum steht nur **Na**.
 
-            Was ist darin? Das verrät dir eine Karte: das **Periodensystem**. Es ordnet alle Elemente. Elemente sind die Grundstoffe, aus denen alle Stoffe bestehen. Jedes hat auf der Karte seinen festen Platz.
+            Was ist darin? Na steht für ein Element. Elemente sind die Grundstoffe, aus denen alle Stoffe bestehen. Eine Karte ordnet sie alle: das **Periodensystem**. Wo findest du Na darauf?
           en: |
-            There is a jar in the laboratory. The label only says **Na**.
+            A jar in the chemistry room is labelled only **Na**.
 
-            What is inside? A map tells you: the **periodic table**. It puts all elements in order. Elements are the basic substances that all matter consists of. Each has its fixed place on the map.
+            What is inside? Na stands for an element. Elements are the basic substances that all matter consists of. A map puts them all in order: the **periodic table**. Where do you find Na on it?
   - type: section
     id: entdecken
     title: { de: Die Karte, en: The map }

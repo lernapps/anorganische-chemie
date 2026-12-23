@@ -16,13 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            Im Labor fließt Wasser aus dem Hahn, aber ein Stein bleibt liegen.
+            Wasser fließt aus dem Hahn, aber ein Stein bleibt liegen.
 
-            Luft füllt sogar den ganzen Raum. Warum ist das so? Die kleinsten Teile dieser Stoffe kannst du nicht sehen. Deshalb hilft dir ein Modell, also eine Vorstellung von ihnen.
+            Luft füllt sogar das ganze Zimmer. Alle drei bestehen aus winzigen Teilchen. Du kannst sie nicht sehen. Darum machst du dir ein Bild von ihnen: ein Modell. Wie erklärt es diese Unterschiede?
           en: |
-            In the laboratory water flows from the tap, but a stone stays where it is.
+            Water flows from the tap, but a stone stays where it is.
 
-            Air even fills the whole room. Why is that? You cannot see the smallest parts of these substances. So a model helps you, that is, a way of picturing them.
+            Air even fills the whole room. All three consist of tiny particles. You cannot see them. So you make yourself a picture of them: a model. How does it explain these differences?
   - type: section
     id: regel
     title:

@@ -16,13 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            Im Labor steht auf einer Flasche **CO**. Auf einem Werkzeug steht **Co**.
+            Auf einer Gasflasche liest du **CO**. Auf einem Werkzeug steht **Co**.
 
-            Das eine ist ein giftiges Gas, das andere ein Metall. Diese Kurzschrift liest man überall auf der Welt gleich. Sie besteht aus **Symbolen** und **Formeln**.
+            CO ist ein giftiges Gas, Co ein Metall. Beides ist eine Kurzschrift der Chemie. Wie liest man sie?
           en: |
-            In the laboratory a bottle is labelled **CO**. A tool is labelled **Co**.
+            On a gas cylinder you read **CO**. A tool says **Co**.
 
-            One is a poisonous gas, the other a metal. This shorthand is read the same way all over the world. It consists of **symbols** and **formulas**.
+            CO is a poisonous gas, Co a metal. Both are a shorthand used in chemistry. How do you read it?
   - type: section
     id: entdecken
     title: { de: Die Zeichen, en: The symbols }
@@ -30,9 +30,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Ebene: Formel**, also Zeichen. **Das siehst du:** Die Karte aller Hauptgruppen-Elemente. Jedes Feld trägt ein Symbol. Die Farbe zeigt Metall, Nichtmetall oder Grenzfall (Halbmetall), mehr dazu auf [Metalle und Nichtmetalle](/periodensystem/metalle-nichtmetalle/). „Nicht erforscht“ heißt: Von diesem Element wurden erst wenige Atome hergestellt. **Das bedienst du:** Tippe auf ein Feld, dann nennt ein Satz den Namen. Mehr zur Karte: [Periodensystem lesen](/periodensystem/periodensystem-lesen/).
+            **Ebene: Formel**, also Zeichen. Die Kurzschrift besteht aus **Symbolen** und **Formeln**. Man liest sie überall auf der Welt gleich. **Das siehst du:** Die Karte aller Hauptgruppen-Elemente. Jedes Feld trägt ein Symbol. Die Farbe zeigt Metall, Nichtmetall oder Grenzfall (Halbmetall), mehr dazu auf [Metalle und Nichtmetalle](/periodensystem/metalle-nichtmetalle/). „Nicht erforscht“ heißt: Von diesem Element wurden erst wenige Atome hergestellt. **Das bedienst du:** Tippe auf ein Feld, dann nennt ein Satz den Namen. Mehr zur Karte: [Periodensystem lesen](/periodensystem/periodensystem-lesen/).
           en: |
-            **Level: formula**, that is, signs. **What you see:** the map of all main group elements. Every box carries a symbol. The colour shows metal, non-metal or borderline case (metalloid), more on [Metals and non-metals](/periodensystem/metalle-nichtmetalle/). “Not studied” means: only a few atoms of this element have ever been made. **What you can do:** tap a box and a sentence names the element. More about the map: [Reading the periodic table](/periodensystem/periodensystem-lesen/).
+            **Level: formula**, that is, signs. The shorthand consists of **symbols** and **formulas**. It is read the same way all over the world. **What you see:** the map of all main group elements. Every box carries a symbol. The colour shows metal, non-metal or borderline case (metalloid), more on [Metals and non-metals](/periodensystem/metalle-nichtmetalle/). “Not studied” means: only a few atoms of this element have ever been made. **What you can do:** tap a box and a sentence names the element. More about the map: [Reading the periodic table](/periodensystem/periodensystem-lesen/).
       - type: vue-component
         component: PeriodensystemAnzeige
         props:

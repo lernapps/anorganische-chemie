@@ -14,13 +14,13 @@ blocks:
       - type: text
         text:
           de: |
-            Im Labor suchst du Material für ein neues Kabel. Vor dir liegen Kupfer, Eisen und gelber Schwefel.
+            Du suchst Material für ein neues Kabel. Zur Wahl stehen Kupfer, Eisen und gelber Schwefel.
 
-            Alle drei sind **Elemente**, also Grundstoffe. Aber welcher leitet Strom? Schau dir den Versuch an. Rate vor jedem Schritt: Leuchtet die Lampe?
+            Alle drei sind Grundstoffe. Man nennt sie auch **Elemente**. Aber durch welchen fließt Strom? Schau dir den Versuch an. Rate vor jedem Schritt: Leuchtet die Lampe?
           en: |
-            In the laboratory you are looking for material for a new cable. Copper, iron and yellow sulfur lie in front of you.
+            You are looking for material for a new cable. You can choose copper, iron or yellow sulfur.
 
-            All three are **elements**, that is, basic substances. But which one conducts electricity? Watch the experiment. Guess before each step: will the lamp light up?
+            All three are basic substances. They are also called **elements**. But through which of them does electricity flow? Watch the experiment. Guess before each step: will the lamp light up?
   - type: section
     id: versuch
     title: { de: Versuch, en: Experiment }

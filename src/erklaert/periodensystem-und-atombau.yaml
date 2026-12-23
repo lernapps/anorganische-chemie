@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Im Labor hängt das Periodensystem, eine Karte aller Elemente. Lithium, Natrium und Kalium stehen darauf untereinander.\n\nDie Karte zeigt nur Zahlen und Zeichen. Warum sollten sich diese drei Metalle ähnlich verhalten? Schau zuerst zu, was die Stoffe tun."
-          en: "The periodic table, a map of all elements, hangs in the laboratory. On it, lithium, sodium and potassium stand one below the other.\n\nThe map shows only numbers and symbols. Why should these three metals behave alike? First watch what the substances do."
+          de: "Das Periodensystem ist eine Karte aller Grundstoffe. Darauf stehen Lithium, Natrium und Kalium untereinander.\n\nDie Karte zeigt nur Zahlen und Zeichen. Warum sollten sich diese drei Metalle ähnlich verhalten? Schau zuerst zu, was die Stoffe tun."
+          en: "The periodic table is a map of all basic substances. On it, lithium, sodium and potassium stand one below the other.\n\nThe map shows only numbers and symbols. Why should these three metals behave alike? First watch what the substances do."
   - type: section
     id: versuch
     title:

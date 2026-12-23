@@ -14,13 +14,13 @@ blocks:
       - type: text
         text:
           de: |
-            Im Labor stehen zwei Flaschen. Auf einer steht H₂O, die Formel für Wasser.
+            Zwei Flaschen stehen nebeneinander. Auf einer steht H₂O. Das ist die Formel für Wasser, seine Kurzschrift.
 
-            Auf der anderen steht H₂O₂: Wasserstoffperoxid. Nur eine kleine Zahl mehr, und es ist ein anderer Stoff. Was sagt jede Zahl in so einer Formel?
+            Auf der anderen steht H₂O₂. Nur eine kleine Zahl mehr, und es ist ein anderer Stoff: Wasserstoffperoxid. Was sagt jede Zahl in so einer Formel?
           en: |
-            There are two bottles in the laboratory. One is labelled H₂O, the formula for water.
+            Two bottles stand side by side. One says H₂O. This is the formula for water, its shorthand.
 
-            The other is labelled H₂O₂: hydrogen peroxide. Just one more small number, and it is a different substance. What does each number in such a formula say?
+            The other says H₂O₂. Just one more small number, and it is a different substance: hydrogen peroxide. What does each number in such a formula say?
   - type: section
     id: entdecken
     title: { de: Teilchen ansehen, en: Look at particles }

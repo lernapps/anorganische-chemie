@@ -1,7 +1,8 @@
 # Offene Punkte für den PR `work` → `main`
 
 ## Noch nicht gemacht
-- Lerncheck der Kapitel 1 und 3–5 (nur die Musterseite ist geprüft), Prüfung als Kind (de, en), Prüfung der Lernbarkeit (Nachtrag 3, `model: fable`).
+- Haltepunkt „Musterseite dem Ersteller zeigen“ (keine Antwort festgehalten). Die nach den Prüfungen überarbeiteten Einstiege
+  und die neue Einleitung hat kein neuer Agent als Lernender gelesen.
 
 ## Unbelegt / ungeprüft (Details je Kapitel in `.vibe/notes/kapitel1–5.md`)
 - Sicherheitsdatenblätter zu Li, Na, K, S sind alt und nicht von der Herstellerseite; kein Datenblatt zu NaCl, Cu, Fe.

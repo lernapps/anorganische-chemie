@@ -19,8 +19,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Im Labor steht ein Gerät, das Atome nach ihrer Masse sortiert. Atome sind sehr kleine Teilchen.\n\nDas Gerät heißt Massenspektrometer. Bei Chlor zeigt es eine Überraschung: Es gibt **zwei Sorten**. Etwa 76 von 100 Atomen haben die Massenzahl 35. Etwa 24 haben die Massenzahl 37. Trotzdem ist alles Chlor. Wie passt das zusammen?",
-                  "en": "In the laboratory there is a device that sorts atoms by mass. Atoms are very small particles.\n\nThe device is called a mass spectrometer. With chlorine it shows a surprise: there are **two sorts**. About 76 out of 100 atoms have the mass number 35. About 24 have the mass number 37. Still, all of it is chlorine. How does that fit?",
+                  "de": "Ein Gerät im Labor sortiert Atome nach ihrer Masse. Atome sind sehr kleine Teilchen.\n\nBeim Gas Chlor zeigt es **zwei Sorten**. Jede hat eine Zahl für ihre Masse, die **Massenzahl**: 35 oder 37. Trotzdem ist alles Chlor. Wie passt das zusammen?",
+                  "en": "A device in the laboratory sorts atoms by mass. Atoms are very small particles.\n\nWith the gas chlorine it shows **two sorts**. Each has a number for its mass, the **mass number**: 35 or 37. Still, all of it is chlorine. How does that fit?",
                 },
             },
             { "type": "text", "text": { "de": "**Ebene: Teilchen.**", "en": "**Level: particle.**" } },
@@ -38,6 +38,14 @@
                 {
                   "de": "Natürliches Chlor: zwei Sorten von Atomen. A ist die Massenzahl.",
                   "en": "Natural chlorine: two sorts of atoms. A is the mass number.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Das Gerät heißt Massenspektrometer. Etwa 76 von 100 Chlor-Atomen haben die Massenzahl 35. Etwa 24 haben die Massenzahl 37.",
+                  "en": "The device is called a mass spectrometer. About 76 out of 100 chlorine atoms have the mass number 35. About 24 have the mass number 37.",
                 },
             },
           ],

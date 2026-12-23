@@ -125,8 +125,10 @@ task must work without its page: an exercise that says "Schau auf die Karte" or 
 
 - Every learning page opens the `warum` text so that somebody who lands there by chance knows where they are and what they
   do: world → role → thing → question, each sentence building on the one before; new words are introduced before use.
-- One world and role throughout: the learner works in a laboratory. „Stell dir vor“ appears once in the app, on the first
-  learning page; follow pages just name the place („Im Labor …“). Dangerous experiments are shown by a teacher.
+- One role throughout: the learner examines substances. „Stell dir vor“ appears once in the app, on the first
+  learning page. No refrain: no two pages open with the same phrase („Im Labor …“); each opens with its own concrete
+  thing or process, and everyday things need no laboratory. Dangerous experiments are shown by a teacher.
+- The app `intro` (`src/app.yaml`, de and en) says in two or three short sentences also what one does in the app.
 - Sentences of an opening: one thought each, at most about 15 words. Explain a new word in its own sentence, not as an
   insert between commas. At most two new words; the rest comes where it is needed (move cut explanations there).
 - First learning page of the app: three to five short sentences. Chapter start and follow page: one or two sentences for

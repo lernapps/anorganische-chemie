@@ -19,11 +19,19 @@
               "type": "text",
               "text":
                 {
-                  "de": "Im Labor untersuchst du Atome, sehr kleine Teilchen. Du kannst ihnen Elektronen entreißen.\n\nElektronen sind negativ geladene Teilchen im Atom. Das Entreißen braucht Energie. Beim Natrium-Atom kostet das erste Elektron 5,1 eV. Das zweite kostet 47 eV, also neunmal so viel!\n\nDas Schalenbild zeigt, wo Elektronen sind. Wie fest sie sitzen, zeigt es nicht.\n\nDie Einheit eV (Elektronenvolt) misst sehr kleine Energien einzelner Teilchen.",
-                  "en": "In the laboratory you study atoms, very small particles. You can tear electrons off them.\n\nElectrons are negatively charged particles in the atom. Tearing them off takes energy. In a sodium atom the first electron costs 5.1 eV. The second costs 47 eV, nine times as much!\n\nThe shell picture shows where electrons are. It does not show how firmly they are held.\n\nThe unit eV (electronvolt) measures the very small energies of single particles.",
+                  "de": "Atome sind sehr kleine Teilchen. Darin stecken noch kleinere, negativ geladene Elektronen.\n\nMan kann sie herausreißen. Das kostet Energie. Sitzen alle gleich fest?",
+                  "en": "Atoms are very small particles. Inside them are even smaller, negatively charged electrons.\n\nYou can tear them off. That takes energy. Are they all held equally firmly?",
                 },
             },
             { "type": "text", "text": { "de": "**Ebene: Teilchen.**", "en": "**Level: particle.**" } },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Elektronenvolt, kurz eV, ist eine Einheit für sehr kleine Energien. Beim Natrium-Atom kostet das erste Elektron 5,1 eV. Das zweite kostet 47 eV, also neunmal so viel!\n\nDas Bild mit den Schalen zeigt, wo Elektronen sind. Wie fest sie sitzen, zeigt es nicht.",
+                  "en": "The electronvolt, eV for short, is a unit for very small energies. In a sodium atom the first electron costs 5.1 eV. The second costs 47 eV, nine times as much!\n\nThe picture with the shells shows where electrons are. It does not show how firmly they are held.",
+                },
+            },
             {
               "type": "figure",
               "image": "images/schalen-ionisierung-natrium.svg",

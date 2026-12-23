@@ -16,13 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            Im Labor willst du heute Stoffe ordnen: Wasser, Luft, Eisen, Milch.
+            Wasser, Luft, Eisen und Milch kennst du aus dem Alltag. Alle vier sind Stoffe. Du willst sie ordnen.
 
-            Zuerst fragst du: Ist das nur ein Stoff? Oder sind mehrere gemischt?
+            Bei jedem fragst du: Ist das nur ein Stoff? Oder sind mehrere gemischt?
           en: |
-            In the laboratory you want to sort substances today: water, air, iron, milk.
+            You know water, air, iron and milk from everyday life. All four are substances. You want to sort them.
 
-            First you ask: is this just one substance? Or are several mixed together?
+            For each one you ask: is this just one substance? Or are several mixed together?
   - type: section
     id: regel
     title:

@@ -16,11 +16,11 @@ blocks:
           de: |
             Beim Grillen verschwindet die Holzkohle fast ganz. „Die Kohle ist weg“, sagt Lea.
 
-            Ob das stimmt, zeigt dir eine Lehrkraft im Labor. Sie nimmt einen verschlossenen Glaskolben. Daraus kann nichts heimlich verschwinden.
+            Ob das stimmt, zeigt dir eine Lehrkraft im Labor. Sie nimmt eine bauchige Flasche aus Glas. Dieser Kolben ist fest verschlossen. Daraus kann nichts heimlich verschwinden.
           en: |
             At a barbecue the charcoal almost completely disappears. “The charcoal is gone,” says Lea.
 
-            A teacher in the laboratory shows you whether that is true. The teacher uses a closed glass flask. Nothing can secretly disappear from it.
+            A teacher in the laboratory shows you whether that is true. The teacher takes a round-bellied glass bottle. This flask is tightly closed. Nothing can secretly disappear from it.
   - type: section
     id: versuch
     title: { de: Versuch, en: Experiment }

@@ -45,6 +45,8 @@ und erklären damit das Periodensystem (Explainer nach #420, DE und EN).
   heraus, warum das Periodensystem so aufgebaut ist. Auf jeder Seite übst du selbst.“ / “What are substances made of?
   Atoms. You write them with symbols and formulas, look inside them and find out why the periodic table is built the
   way it is. You practise on every page.” Ohne Klassenstufe.
+- Einstiege (Nachtrag 4): kein Kehrvers, jede Seite beginnt anders; die Einleitung der App sagt auch, was man tut
+  (Vorgabe des Koordinators, ersetzt den Wortlaut der Einleitung oben).
 - Die Kapitel `stoffe` und `teilchen/teilchenmodell` bleiben in diesem PR stehen (entfernt erst, wenn #418 online ist).
 - Didaktik aus #420: Formel-Baukasten = eigene Übungskomponente `FormelBaukasten` (Slice 5), Elektronen-Baukasten =
   `SchalenBaukasten` (Slice 9, Schalen der Elemente 1–20). Teilchenkasten: **Abweichung**, kein eigenes Sortierbauteil:

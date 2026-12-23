@@ -14,13 +14,13 @@ blocks:
       - type: text
         text:
           de: |
-            Im Labor prüfst du, welche Stoffe Strom leiten. Alle Stoffe bestehen aus **Atomen**.
+            Eine Lampe und zwei Stäbe liegen auf dem Labortisch. Damit prüfst du, durch welche Stoffe Strom fließt, zum Beispiel durch Salzwasser.
 
-            Das sind sehr kleine Teilchen. John Dalton stellte sie sich um 1800 als volle Kugeln vor. Darin war nichts, auch keine elektrische Ladung. Damit erklärst du vieles. Aber passt das auch zu diesem Versuch?
+            Alle Stoffe bestehen aus **Atomen**. Das sind sehr kleine Teilchen. John Dalton stellte sie sich um 1800 als volle Kugeln vor. Kann man mit solchen Kugeln erklären, wann Strom fließt?
           en: |
-            In the laboratory you test which substances conduct electricity. All substances consist of **atoms**.
+            A lamp and two rods lie on the laboratory bench. With them you test which substances let electricity flow, for example salt water.
 
-            These are very small particles. Around 1800 John Dalton imagined them as solid balls. There was nothing inside, not even electric charge. That explains a lot. But does it fit this experiment?
+            All substances consist of **atoms**. These are very small particles. Around 1800 John Dalton imagined them as solid balls. Can such balls explain when electricity flows?
   - type: section
     id: entdecken
     title: { de: Versuch und Blick ins Atom, en: Experiment and a look into the atom }
@@ -78,15 +78,15 @@ blocks:
               stand: { lampe: true }
             - satz:
                 {
-                  de: "So erklärst du es: Strom fließt durch eine Flüssigkeit, wenn sich darin geladene Teilchen bewegen. Eine volle Kugel ohne Ladung kann das nicht erklären. Also muss im Atom etwas Geladenes stecken. Das Modell wächst: Ein Atom hat einen Kern und eine Hülle. Ebene: Teilchen. Das siehst du: ein Atom mit seinem Kern in der Mitte. Das bedienst du: Wähle ein Element und vergleiche die Zahlen im Satz darunter. Die Größen stimmen nicht: In Wirklichkeit ist der Kern winzig gegen die Hülle.",
-                  en: "How to explain it: current flows through a liquid when charged particles move in it. A solid ball without charge cannot explain that. So something charged must be inside the atom. The model grows: an atom has a nucleus and an electron cloud around it. Level: particles. What you see: an atom with its nucleus in the middle. What you can do: choose an element and compare the numbers in the sentence below. The sizes are not right: in reality the nucleus is tiny compared with the cloud.",
+                  de: "So erklärst du es: Strom fließt durch eine Flüssigkeit, wenn sich darin geladene Teilchen bewegen. Geladen heißt: Das Teilchen trägt elektrische Ladung. Daltons Kugeln hatten keine. Eine volle Kugel ohne Ladung kann das nicht erklären. Also muss im Atom etwas Geladenes stecken. Das Modell wächst: Ein Atom hat einen Kern und eine Hülle. Ebene: Teilchen. Das siehst du: ein Atom mit seinem Kern in der Mitte. Das bedienst du: Wähle ein Element und vergleiche die Zahlen im Satz darunter. Die Größen stimmen nicht: In Wirklichkeit ist der Kern winzig gegen die Hülle.",
+                  en: "How to explain it: current flows through a liquid when charged particles move in it. Charged means: the particle carries electric charge. Dalton's balls had none. A solid ball without charge cannot explain that. So something charged must be inside the atom. The model grows: an atom has a nucleus and an electron cloud around it. Level: particles. What you see: an atom with its nucleus in the middle. What you can do: choose an element and compare the numbers in the sentence below. The sizes are not right: in reality the nucleus is tiny compared with the cloud.",
                 }
               inhalt: { fluessig: 0.82, farbe: wasser }
               stand: { lampe: true }
         nojs:
           {
-            de: "Bild: Zwei Stäbe mit einer Lampe stecken in einem Becherglas. In trockenem Kochsalz bleibt die Lampe aus, in reinem Wasser auch. In Salzwasser leuchtet sie. So erklärst du es: Strom fließt durch eine Flüssigkeit, wenn sich darin geladene Teilchen bewegen. Eine volle Kugel ohne Ladung kann das nicht erklären. Also muss im Atom etwas Geladenes stecken. Das Modell wächst: Ein Atom hat einen Kern und eine Hülle. Ebene: Teilchen. Das siehst du: ein Atom mit seinem Kern in der Mitte. Das bedienst du: Wähle ein Element und vergleiche die Zahlen im Satz darunter. Die Größen stimmen nicht: In Wirklichkeit ist der Kern winzig gegen die Hülle.",
-            en: "Picture: two rods with a lamp are in a beaker. In dry table salt the lamp stays off, in pure water too. In salt water it lights up. How to explain it: current flows through a liquid when charged particles move in it. A solid ball without charge cannot explain that. So something charged must be inside the atom. The model grows: an atom has a nucleus and an electron cloud around it. Level: particles. What you see: an atom with its nucleus in the middle. What you can do: choose an element and compare the numbers in the sentence below. The sizes are not right: in reality the nucleus is tiny compared with the cloud.",
+            de: "Bild: Zwei Stäbe mit einer Lampe stecken in einem Becherglas. In trockenem Kochsalz bleibt die Lampe aus, in reinem Wasser auch. In Salzwasser leuchtet sie. So erklärst du es: Strom fließt durch eine Flüssigkeit, wenn sich darin geladene Teilchen bewegen. Geladen heißt: Das Teilchen trägt elektrische Ladung. Daltons Kugeln hatten keine. Eine volle Kugel ohne Ladung kann das nicht erklären. Also muss im Atom etwas Geladenes stecken. Das Modell wächst: Ein Atom hat einen Kern und eine Hülle. Ebene: Teilchen. Das siehst du: ein Atom mit seinem Kern in der Mitte. Das bedienst du: Wähle ein Element und vergleiche die Zahlen im Satz darunter. Die Größen stimmen nicht: In Wirklichkeit ist der Kern winzig gegen die Hülle.",
+            en: "Picture: two rods with a lamp are in a beaker. In dry table salt the lamp stays off, in pure water too. In salt water it lights up. How to explain it: current flows through a liquid when charged particles move in it. Charged means: the particle carries electric charge. Dalton's balls had none. A solid ball without charge cannot explain that. So something charged must be inside the atom. The model grows: an atom has a nucleus and an electron cloud around it. Level: particles. What you see: an atom with its nucleus in the middle. What you can do: choose an element and compare the numbers in the sentence below. The sizes are not right: in reality the nucleus is tiny compared with the cloud.",
           }
       - type: vue-component
         component: AtomLupe
