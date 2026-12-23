@@ -6,7 +6,10 @@ description: Use for any content work in this app - researching, writing, extend
 # Content guide of this app
 
 Explainer "Anorganische Chemie – Einstieg" (de, en) for Klasse 7/8 (assumption of the creator, not fixed by a Lehrplan).
-Plan: `.vibe/plans/01-anorganische-chemie.md`. Extensions (Bindungen): issue #1. Die Reaktionsseiten stehen in der App
+Plan: `.vibe/plans/01-anorganische-chemie.md`; current work: `.vibe/plans/05-atome-periodensystem.md`.
+Being rebuilt as "Atome und Periodensystem" (lernapps/apps#420, strand `chemie/stoffe-und-teilchen`): no school year in
+any text, levels Stoff/Teilchen/Formel marked, observe before explaining; `stoffe/*` and `teilchen/teilchenmodell` move
+to #418 and stay until that explainer is online. Extensions (Bindungen): issue #1. Die Reaktionsseiten stehen in der App
 chemie-reaktionen (Strang `chemie/chemische-reaktion`, Plan `.vibe/plans/04-reaktionen-abgeben.md`).
 
 ## Curriculum
@@ -41,7 +44,7 @@ Page and exercise ids (page file, exercise id):
 - `teilchen`: `src/teilchen/teilchenmodell.yaml` (`zustand-beschreibung`, `wasser-fliesst`, `teilchen-groesser`, component
   `ParticleModel`); `src/teilchen/atombau.yaml` (component `AtomBuilder` id `atom-bauen`, `neutronen-berechnen`).
 - `periodensystem`: `periodensystem-lesen.yaml` (`element-finden`, `ordnungszahl-finden`, `periode-hauptgruppe-finden`,
-  `periode-bedeutung`); `hauptgruppen.yaml` (`hauptgruppe-finden`, `aussenelektronen-finden`, `platz-finden`,
+  `periode-bedeutung`, `atommasse-ablesen`, `hauptgruppe-ablesen`); `hauptgruppen.yaml` (`hauptgruppe-finden`, `aussenelektronen-finden`, `platz-finden`,
   `hauptgruppe-brom`); `metalle-nichtmetalle.yaml` (`art-finden`, `metalle-fest`, `metall-eigenschaft`, `bor-halbmetall`).
 - `formeln`: `symbole-formeln.yaml` (`symbol-zuordnen`, `atome-ammoniak`, `atome-methan`).
 
@@ -54,7 +57,7 @@ Page and exercise ids (page file, exercise id):
   `uebung`. Titles: Warum, Regel, Beispiel, Übung (English: Why, Rule, Example, Practice). Every page has at least one
   exercise in `uebung`.
 - Exception: the three pages of the chapter `periodensystem` have a second section `entdecken` (after `warum`) with the
-  component `PeriodicTable` (its `nojs` text is the text version) and end with the exercise component `ElementFinder`; the
+  component `PeriodicTable` or `PeriodensystemAnzeige` (its `nojs` text is the text version) and end with the exercise component `ElementFinder`; the
   rule text is kept to a few sentences and the definitions. Every page also needs one standard exercise (quiz type or
   `generated`): an exercise component alone does not count as the page's exercise (build message "the page has no exercise").
 - A page explains one competency group in about 150–250 words in plain German plus figure and exercises.
@@ -108,8 +111,8 @@ Page and exercise ids (page file, exercise id):
 - Urteilen: `true-false` with the reason in `explanation` (`metalle-fest`: mercury is a liquid metal).
 - Aufbauen: component `AtomBuilder` (exercise, elements 1–10): set protons, neutrons, electrons for a given element;
   checks the property, not one model solution.
-- Entdecken: component `PeriodicTable` (not an exercise), section `entdecken` of the three pages of `periodensystem`: colour map
-  of the 44 elements (pages `periodensystem-lesen` and `hauptgruppen`); tap an element for a profile (shell picture, common compounds, uses, one "Wusstest du?" fact), tap a group
+- Entdecken: component `PeriodicTable` (not an exercise), section `entdecken` of `hauptgruppen`: colour map
+  of the 44 elements (page `hauptgruppen`); tap an element for a profile (shell picture, common compounds, uses, one "Wusstest du?" fact), tap a group
   or kind in the legend to highlight it, tap a period number to highlight a row (prop `labels.periodText`), arrow keys move
   between elements. Props: `mode` (`group` or `kind`), `toggle` and `kinds` (no page uses them at present). All texts are props of the block (de, en); its `nojs` text lists every element with the same
   facts.
@@ -118,7 +121,7 @@ Page and exercise ids (page file, exercise id):
   `src/data/elemente.yaml`, a copy of `konzepte/daten`, never edited by hand). Props: `elemente: { data: elemente }`,
   `sichten` (`art`, `masse`, `en`: only those the page needs), `nebengruppen` (`aus`, `zuschaltbar` (default), `an`),
   `auswahl` (symbol), `texte` (all texts by language; `komma` is "," / "."; `periode` and `hauptgruppe` hold `{n}`). The
-  block needs a `nojs` text. On `metalle-nichtmetalle` it stands in place of `PeriodicTable`; the other two pages follow when rebuilt (plan 05).
+  block needs a `nojs` text. On `metalle-nichtmetalle` and `periodensystem-lesen` it stands in place of `PeriodicTable`; `hauptgruppen` follows when rebuilt (plan 05).
 - Visualisieren: component `ParticleModel` (not an exercise) with a temperature slider and a `nojs` text.
 - Data files `src/data/`: `stoffe.yaml` (9 pure substances: state, melting and boiling point), `elementprofile.yaml` (all 44
   elements of the eight main groups without the superheavy ones: `number`, `shells`, `group`, `mainGroup`, `outer`
@@ -126,6 +129,13 @@ Page and exercise ids (page file, exercise id):
   `fact` and, where fewer exist, a `note`), `atome.yaml` (elements 1–20 with mass number and neutrons, because the most common isotope is not clear for
   heavier elements). Same fields in every record, but `note`. Every value was checked against an opened source (named in the file's
   comment); new values need the same check.
+
+## Pattern page (rebuild)
+
+`periodensystem/periodensystem-lesen`: conventions in plan 05 ("Konventionen der Musterseite"): short story in `warum`,
+"Ebene / Das siehst du / Das bedienst du" before a component, at most 4 text blocks in a row, own SVG figures with
+credit, `generated` tasks with `mistakes` that never name the result, naive solvers tested over 67 seeds
+(`components/PeriodensystemAufgaben.*`). Shells are not used on this page (introduced later).
 
 ## Figures
 

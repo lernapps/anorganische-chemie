@@ -4,11 +4,11 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { accessible: 1, checks-pass: 2 }
+failedChecks: { accessible: 1, checks-pass: 3 }
 ---
 
 # Increment: Atome und Periodensystem (Issue lernapps/apps#420)
@@ -36,10 +36,32 @@ und erklären damit das Periodensystem (Explainer nach #420, DE und EN).
   Haltepunkte bleiben bis zu dessen Antwort offen. Merge und Veröffentlichen sind davon nicht erfasst.
 - Auftrag C-03 bauen läuft schon vorher (Vorgabe: Komponente vor den Seiten, epic/regeln.md §1).
 - Branch `work`, am Ende ein PR `work` → `main`; nie auf `main` pushen (ersetzt `increment/<NN>`, §6).
+- Auflagen der Genehmigung (Orchestrator, 2026-12-23): kein Veröffentlichen, Merge, Push auf `main`, Listing oder
+  Katalog-PR; die Aufgaben in Commit dazu werden mit `plan skip` und diesem Grund abgehakt. Ende ist der PR
+  `work` → `main`. Musterseite prüft ein frischer Agent als Lernender; vor dem PR zwei neue Agenten: Kind der
+  Zielstufe (de und en) und Chemie/Sicherheit/Bildrechte.
+- Neuer Titel: „Atome und Periodensystem“ / “Atoms and the periodic table”. Neue Beschreibung (`intro`):
+  „Woraus bestehen Stoffe? Aus Atomen. Du schreibst sie mit Symbolen und Formeln, schaust in ihr Inneres und findest
+  heraus, warum das Periodensystem so aufgebaut ist. Auf jeder Seite übst du selbst.“ / “What are substances made of?
+  Atoms. You write them with symbols and formulas, look inside them and find out why the periodic table is built the
+  way it is. You practise on every page.” Ohne Klassenstufe.
+- Die Kapitel `stoffe` und `teilchen/teilchenmodell` bleiben in diesem PR stehen (entfernt erst, wenn #418 online ist).
+- Didaktik aus #420: Formel-Baukasten = eigene Übungskomponente `FormelBaukasten` (Slice 5), Elektronen-Baukasten =
+  `SchalenBaukasten` (Slice 9, Schalen der Elemente 1–20). Teilchenkasten: **Abweichung**, kein eigenes Sortierbauteil:
+  Bilder (C-01, `figure`) mit `matching`/`generated` leisten dasselbe, zugänglich und ohne neuen Code (Slice 7).
+  Trendpfeile = optionale Erweiterung von C-03 (Prop `pfeile`, Slice 13), dem Orchestrator melden. Versuche mit
+  Alkalimetallen und Halogenen (Slice 11/14): nur zeigen und vorhersagen, keine Mengen, keine Anleitung, Gefahren
+  aus GESTIS; kann C-02 das Bild nicht, eine eigene SVG-Bildfolge.
+- `periodensystem/hauptgruppen` (Kap. 2) setzt das Schalenmodell voraus: Seite und ID bleiben, `competencies:
+  [hauptgruppen]` mit `ahead: [schalenmodell]` und eine kurze Wiederholung „Außenelektronen“ auf der Seite (Slice 11).
+- Quellen werden geöffnet, bevor geschrieben wird; Unbelegtes steht im PR.
+- Der Versuch von Kapitel 2 steht auf `metalle-nichtmetalle` (Leitfähigkeit), nicht auf der Musterseite: Zum Ablesen
+  der Karte gibt es nichts zu beobachten (guess; abweichend von „jedes Kapitel beginnt mit einem Versuch“).
 - IDs und Adressen bleibender Seiten und Übungen ändern sich nicht: Keine Seite wechselt den Kapitelordner.
 - `stoffe/reinstoffe-gemische`, `stoffe/stoffeigenschaften`, `teilchen/teilchenmodell` gehen an #418 und bleiben
   vorerst stehen, bis der neue Explainer online ist.
-- C-01 und C-02 baut #418 (noch nicht da): Stellen bleiben offen, nicht nachbauen. C-01 `atom`/`ion` danach hier (§1).
+- C-01 (`kugel`) und C-02 liegen seit 2026-12-23 als Kopiervorlage in `konzepte/komponenten/`: kopieren, nicht
+  nachbauen. C-01 `atom`/`ion` ergänzt dieses Repo.
 - C-03 `PeriodensystemAnzeige` baut dieses Repo. `PeriodicTable` bleibt, wo es noch gebraucht wird.
 - `src/data/elemente.yaml` wird die gemeinsame Datei (C-03); die alten Profile heißen `elementprofile.yaml`.
 - C-03 nennt im Satz Atommasse und Elektronegativität nur, wenn die Sicht angeboten wird (guess).
@@ -95,11 +117,55 @@ keine Klassenstufe in Texten, Titel oder Katalog; Schreibweisen nach epic/regeln
 | Teil | Stand |
 |---|---|
 | C-03 | fertig (Tests, `lernapps check`, Browser DE/EN, 360 px, dunkel); auf `metalle-nichtmetalle` eingebunden (Sicht `art`), `masse`/`en` nur vorübergehend im Browser geprüft |
-| Kapitel 1–5 | offen; Versuche warten auf C-02, Teilchenbilder auf C-01 |
+| Update | Tooling 0.27.0 und Templates 0.45.6 schon aktuell, nichts zu ändern |
+| Slice 1 `periodensystem-lesen` | gebaut (Musterseite), `lernapps check` grün; Lerncheck durch frischen Agenten offen |
+| Kapitel 1–5 sonst | offen |
 
 C-03 (Kopiervorlage): `src/components/PeriodensystemAnzeige.{vue,ts,test.ts}`, Daten `src/data/elemente.yaml`.
 Props: `elemente`, `sichten`, `nebengruppen?`, `auswahl?`, `texte` (Felder: siehe `defineProps`); Block braucht `nojs`.
 `metalle-nichtmetalle` zeigt C-03 statt `PeriodicTable`; dessen Steckbriefe bleiben auf den zwei anderen Seiten.
+
+### Quellen der Musterseite (2026-12-23 geöffnet)
+
+de.wikipedia.org `Periodensystem` (Zeilen/Spalten, Reihenfolge, ähnliches Verhalten je Gruppe), `Elementsymbol`,
+`Atommasse` (Einheit u); en.wikipedia.org `Periodic table`; CIAAW abridged atomic weights (erreicht; die Werte selbst
+stammen aus `elemente.yaml`, nicht einzeln nachgeprüft). Serlo „Das Periodensystem“: erreichbar, nur Titelgerüst
+lesbar. Unbelegt für den PR: „im Chemieraum ein Glas mit Na“ ist eine erfundene Rahmengeschichte.
+
+### Übergabe: ein Agent je Kapitel
+
+Eigene Worktrees auf `work`, vor dem Push `git pull --rebase origin work`. Nur der Koordinator ändert `src/app.yaml`,
+`chapter.yaml`, `src/data/`, `app-content`, diesen Plan und kopiert C-01/C-02 (je einmal, mit der ersten Seite, die sie
+nutzt; eine ungenutzte Datei bleibt nicht liegen).
+
+| Kap. | Slices | Dateien (`src/…`) | Braucht | Parallel |
+|---|---|---|---|---|
+| 1 `formeln` | 3, 4, 5 | `formeln/{dalton…,symbole-formeln,formeln-von-verbindungen}.yaml`, `components/FormelBaukasten.*` | C-01 `atom`, C-02 Waage (#419, sonst offen) | ja |
+| 2 `periodensystem` | 2 | `periodensystem/metalle-nichtmetalle.yaml` | C-02, C-03 | ja |
+| 3 `teilchen` | 6, 7 | `teilchen/{atombau,…molekuele}.yaml`, `components/AtomLupe.*` | Atom-Lupe, C-01 `atom`/`ion`, C-02 | nach C-01 und Atom-Lupe |
+| 4 `schalen` (neu) | 8, 9, 10 | `schalen/*.yaml`, `components/SchalenBaukasten.*` | Atom-Lupe | nach Atom-Lupe |
+| 5 `erklaert` (neu) | 11–14 | `periodensystem/hauptgruppen.yaml`, `erklaert/*.yaml`, C-03 `pfeile` | Atom-Lupe, C-02, C-03 | nach Kap. 4 und C-03-Arbeit |
+
+Reihenfolge: zuerst C-01 `atom`/`ion` und Atom-Lupe (parallel zu Kap. 1 Symbole und Kap. 2), dann Kap. 3 und 4
+parallel, dann Kap. 5. Am Ende Koordinator: `app.yaml` (Titel, `intro`, Kapitelreihenfolge formeln, periodensystem,
+teilchen, schalen, erklaert; stoffe bleibt), `app-content`, `LICENSE`, die zwei Prüfungen, PR.
+
+### Konventionen der Musterseite (`periodensystem/periodensystem-lesen.yaml`)
+
+- Abschnitte `warum` (kleine Geschichte, Fachwort erklärt), `entdecken` (nur bei Komponente: „**Ebene: …**“, „**Das
+  siehst du:**“, „**Das bedienst du:**“), `regel`, `beispiel` (Box), `uebung`.
+- Marke als Textzeile „**Ebene: Stoff|Teilchen|Formel.**“ über dem Bild.
+- Höchstens 4 Textblöcke hintereinander (`explainer-text-load`): eine Abbildung dazwischen.
+- Komponente nur mit den Sichten/Optionen, die die Seite braucht; `nojs` mit Inhalt, je Sprache.
+- `figure`: eigene SVG in `src/images/`, `source: { de: eigene Zeichnung, en: own drawing }`, `licence: MIT`, `alt`,
+  Bildunterschrift.
+- Übungen nicht ohne die Seite lösbar; `generated` mit `mistakes` (Fehler und Weg, nie das Ergebnis, keine `steps` mit
+  `{{answer}}`), `practice`, `hint`, Rundung genannt. Naive Löser in `components/<Seite>Aufgaben.ts` mit Test über 67
+  Seeds (`PeriodensystemAufgaben.*`; der Test wiederholt die `where`-Bedingungen der Seite).
+- Fachwort ins Glossar (`definition`) nur einmal in der App. `Ordnungszahl` steht noch als `definition` auf `atombau`:
+  Slice 6 lässt sie dort oder verschiebt sie hierher; hier ist sie im Text erklärt.
+- Ansehen: `npx vp build && npx --no -- lernapps screenshots --desktop --out <scratchpad>`; Abschnitte sind in der
+  App ggf. einzeln sichtbar (`#entdecken`).
 
 ### Funde an Vorlage, Werkzeug, Karte
 
@@ -132,8 +198,9 @@ Props: `elemente`, `sichten`, `nebengruppen?`, `auswahl?`, `texte` (Felder: sieh
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-<archetype>-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Genehmigt am 2026-12-23 vom Orchestrator (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen, mit den Auflagen unter Key decisions
 
 ### Answers
 
@@ -154,10 +221,11 @@ Props: `elemente`, `sichten`, `nebengruppen?`, `auswahl?`, `texte` (Felder: sieh
 - [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-<archetype>-design` says, and say why the guide's patterns do not fit.
 - [x] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Genehmigt am 2026-12-23 vom Orchestrator (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen, mit den Auflagen unter Key decisions
 
 ### Content method
 
@@ -198,12 +266,17 @@ mit „Das siehst du“ und danach „So erklärst du es“. Marke Stoff/Teilche
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] (skipped: Branch work statt increment/… (Vorgabe epic/regeln.md §6)) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-<archetype>` and the content guide.
+- [x] Load skill `lernapps-<archetype>` and the content guide.
 <!-- archetype: code-start -->
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] C-01 kopieren (vorgaben, konzepte/komponenten/C-01) und um die Modelle `atom` und `ion` erweitern (allein, vor Kapitel 3).
+- [ ] Musterseite: Lerncheck durch einen frischen Agenten als Lernender (Skill lernapps-learner-check).
+- [ ] Vor dem PR: neuer Agent als Kind der Zielstufe (de und en).
+- [ ] Vor dem PR: neuer Agent prüft Chemie, Sicherheit und Bildrechte.
+- [ ] PR `work` → `main` mit Funden und Ungeprüftem; kein Merge, kein Veröffentlichen, kein Katalog.
+<!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [x] C-03 `PeriodensystemAnzeige` mit Daten und Tests (allein).
 - [ ] Atom-Lupe (allein, vor Kapitel 3).
 - [ ] Slice 1: periodensystem-lesen (Musterseite, zuerst).
