@@ -43,9 +43,7 @@ Manche Elektronen lassen sich leicht entfernen, andere kaum. Das zeigt das Model
 
 ### Warum
 
-Atome sind sehr kleine Teilchen. Darin stecken noch kleinere, negativ geladene Elektronen.
-
-Man kann sie herausreißen. Das kostet Energie. Sitzen alle gleich fest?
+Auf den Schalen eines Atoms sitzen Elektronen. Mit Energie reißt man eines nach dem anderen heraus. Sitzen alle gleich fest?
 
 **Ebene: Teilchen.**
 

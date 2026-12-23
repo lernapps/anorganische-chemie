@@ -53,7 +53,11 @@ Alle Stoffe bestehen aus **Atomen**. Das sind sehr kleine Teilchen. John Dalton 
 
 **Das siehst du:** ein Becherglas, die beiden Stäbe und die Lampe. **Das bedienst du:** Mit „Nächster Schritt“ gehst du durch den Versuch. Merke dir, wann die Lampe leuchtet.
 
-Interaktiv: Bild: Zwei Stäbe mit einer Lampe stecken in einem Becherglas. In trockenem Kochsalz bleibt die Lampe aus, in reinem Wasser auch. In Salzwasser leuchtet sie. So erklärst du es: Strom fließt durch eine Flüssigkeit, wenn sich darin geladene Teilchen bewegen. Geladen heißt: Das Teilchen trägt elektrische Ladung. Daltons Kugeln hatten keine. Eine volle Kugel ohne Ladung kann das nicht erklären. Also muss im Atom etwas Geladenes stecken. Das Modell wächst: Ein Atom hat einen Kern und eine Hülle. Ebene: Teilchen. Das siehst du: ein Atom mit seinem Kern in der Mitte. Das bedienst du: Wähle ein Element und vergleiche die Zahlen im Satz darunter. Die Größen stimmen nicht: In Wirklichkeit ist der Kern winzig gegen die Hülle.
+Interaktiv: Bild: Zwei Stäbe mit einer Lampe stecken in einem Becherglas. In trockenem Kochsalz bleibt die Lampe aus, in reinem Wasser auch. In Salzwasser leuchtet sie. So erklärst du es: Strom fließt durch eine Flüssigkeit, wenn sich darin geladene Teilchen bewegen. Geladen heißt: Das Teilchen trägt elektrische Ladung. Daltons Kugeln hatten keine. Eine volle Kugel ohne Ladung kann das nicht erklären. Also muss im Atom etwas Geladenes stecken. Das Modell wächst: Ein Atom hat einen Kern und eine Hülle.
+
+**Ebene: Teilchen.** **Das siehst du:** ein Atom mit seinem Kern in der Mitte.
+
+**Das bedienst du:** Wähle ein Element. Vergleiche die Zahlen im Satz darunter. Die Größen stimmen nicht: In Wirklichkeit ist der Kern winzig gegen die Hülle.
 
 Interaktiv: Bild eines Lithium-Atoms: in der Mitte der Kern aus 3 Protonen und 4 Neutronen, außen herum die Hülle mit 3 Elektronen.
 

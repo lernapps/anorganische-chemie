@@ -50,7 +50,7 @@ Chemistry often happens in a laboratory. Imagine you work there. Copper and iron
 Three properties help to sort substances:
 - The **state of matter** at room temperature (20 °C): solid, liquid or gaseous.
 - The **melting point**: from this temperature a solid becomes liquid.
-- The **boiling point**: from this temperature a liquid boils and becomes a gas.
+- The **boiling point**: at this temperature a liquid boils: gas also forms inside it (at normal air pressure).
 
 When you examine substances, follow the rules for [safety in experiments](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/) (German).
 
@@ -61,7 +61,7 @@ When you examine substances, follow the rules for [safety in experiments](https:
 Melting and boiling points of some substances:
 - Substance | Melting point | Boiling point
 - water | 0 °C | 100 °C
-- iron | 1539 °C | 3070 °C
+- iron | 1539 °C | 2861 °C
 - copper | 1085 °C | 2595 °C
 - aluminium | 660 °C | 2470 °C
 - table salt (sodium chloride) | 801 °C | 1461 °C
@@ -105,7 +105,7 @@ Water melts at 0 °C and boils at 100 °C. Room temperature (20 °C) lies in bet
 
 ```
 No. | e.name | e.schmelz | e.siede | Choices | Solution
-1 | iron | 1,539 | 3,070 | solid; liquid; gaseous | solid
+1 | iron | 1,539 | 2,861 | solid; liquid; gaseous | solid
 2 | aluminium | 660 | 2,470 | solid; liquid; gaseous | solid
 3 | copper | 1,085 | 2,595 | solid; liquid; gaseous | solid
 4 | mercury | -39 | 357 | solid; liquid; gaseous | liquid
@@ -230,7 +230,7 @@ No. | e.schmelz | e.siede | Choices | Solution
 4 | -115 | 78 | water; iron; copper; aluminium; table salt (sodium chloride); ethanol; oxygen; mercury; nitrogen | ethanol
 5 | 0 | 100 | water; iron; copper; aluminium; table salt (sodium chloride); ethanol; oxygen; mercury; nitrogen | water
 6 | 1,085 | 2,595 | water; iron; copper; aluminium; table salt (sodium chloride); ethanol; oxygen; mercury; nitrogen | copper
-7 | 1,539 | 3,070 | water; iron; copper; aluminium; table salt (sodium chloride); ethanol; oxygen; mercury; nitrogen | iron
+7 | 1,539 | 2,861 | water; iron; copper; aluminium; table salt (sodium chloride); ethanol; oxygen; mercury; nitrogen | iron
 8 | -210 | -196 | water; iron; copper; aluminium; table salt (sodium chloride); ethanol; oxygen; mercury; nitrogen | nitrogen
 9 | 660 | 2,470 | water; iron; copper; aluminium; table salt (sodium chloride); ethanol; oxygen; mercury; nitrogen | aluminium
 ```

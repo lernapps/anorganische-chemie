@@ -43,9 +43,9 @@ Two numbers tell you how an atom is built. And you find out why not all chlorine
 
 ### Why
 
-A device in the laboratory sorts atoms by mass. Atoms are very small particles.
+Atoms are very small particles. A device in the laboratory sorts them by mass.
 
-With the gas chlorine it shows **two sorts**. Each has a number for its mass, the **mass number**: 35 or 37. Still, all of it is chlorine. How does that fit?
+With the gas chlorine it shows **two sorts**. Each has a number for its mass. This number is called the **mass number**. It is 35 or 37. Still, all of it is chlorine. How does that fit?
 
 **Level: particle.**
 

@@ -43,9 +43,7 @@ Größe, Ionisierungsenergie und Metalleigenschaften ändern sich in Zeilen und 
 
 ### Warum
 
-Eine Lehrkraft lässt drei Metalle mit Wasser reagieren. Kalium reagiert viel heftiger als Lithium.
-
-Ihre kleinsten Teilchen heißen Atome. Darin stecken noch kleinere Teilchen, die Elektronen. Außen haben alle drei Atome gleich viele, nämlich eines. Was ist dann verschieden?
+Lithium, Natrium und Kalium reagieren mit Wasser, Kalium am heftigsten. Alle drei bestehen aus Atomen. Jedes Atom hat außen genau ein Elektron. Warum reagieren die Metalle trotzdem verschieden stark?
 
 ### Pfeile auf der Karte
 

@@ -43,9 +43,9 @@ Aus zwei Zahlen liest du den Bau eines Atoms ab. Und du erfährst, warum nicht a
 
 ### Warum
 
-Ein Gerät im Labor sortiert Atome nach ihrer Masse. Atome sind sehr kleine Teilchen.
+Atome sind sehr kleine Teilchen. Ein Gerät im Labor sortiert sie nach ihrer Masse.
 
-Beim Gas Chlor zeigt es **zwei Sorten**. Jede hat eine Zahl für ihre Masse, die **Massenzahl**: 35 oder 37. Trotzdem ist alles Chlor. Wie passt das zusammen?
+Beim Gas Chlor zeigt es **zwei Sorten**. Jede hat eine Zahl für ihre Masse. Diese Zahl heißt **Massenzahl**. Sie ist 35 oder 37. Trotzdem ist alles Chlor. Wie passt das zusammen?
 
 **Ebene: Teilchen.**
 

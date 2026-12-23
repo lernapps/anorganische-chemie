@@ -159,7 +159,7 @@ Nr. | p | n | Lösung | F1 | F2 | F3
 
 ### Aufgabe wann-leuchtet
 
-- Aufgabe: Du tauchst die Stäbe des Leitfähigkeitsprüfers nacheinander in vier Dinge. Wobei leuchtet die Lampe?
+- Aufgabe: Eine Lehrkraft taucht die Stäbe des Leitfähigkeitsprüfers nacheinander in vier Dinge. Wobei leuchtet die Lampe?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ in geschmolzenes Kaliumbromid (ein Salz) – Geschmolzen sind die Ionen frei beweglich.

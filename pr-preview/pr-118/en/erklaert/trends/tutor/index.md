@@ -43,9 +43,7 @@ Size, ionisation energy and metal properties change along rows and columns.
 
 ### Why
 
-A teacher lets three metals react with water. Potassium reacts much more violently than lithium.
-
-Their smallest particles are called atoms. Inside them are even smaller particles, the electrons. On the outside all three atoms have the same number of them, namely one. So what is different?
+Lithium, sodium and potassium react with water, potassium most violently. All three consist of atoms. Each atom has exactly one electron on the outside. So why do the metals react with different strength?
 
 ### Arrows on the map
 

@@ -53,7 +53,11 @@ All substances consist of **atoms**. These are very small particles. Around 1800
 
 **What you see:** a beaker, the two rods and the lamp. **What you can do:** “Next step” takes you through the experiment. Note when the lamp lights up.
 
-Interactive: Picture: two rods with a lamp are in a beaker. In dry table salt the lamp stays off, in pure water too. In salt water it lights up. How to explain it: current flows through a liquid when charged particles move in it. Charged means: the particle carries electric charge. Dalton's balls had none. A solid ball without charge cannot explain that. So something charged must be inside the atom. The model grows: an atom has a nucleus and an electron cloud around it. Level: particles. What you see: an atom with its nucleus in the middle. What you can do: choose an element and compare the numbers in the sentence below. The sizes are not right: in reality the nucleus is tiny compared with the cloud.
+Interactive: Picture: two rods with a lamp are in a beaker. In dry table salt the lamp stays off, in pure water too. In salt water it lights up. How to explain it: current flows through a liquid when charged particles move in it. Charged means: the particle carries electric charge. Dalton's balls had none. A solid ball without charge cannot explain that. So something charged must be inside the atom. The model grows: an atom has a nucleus and an electron cloud around it.
+
+**Level: particles.** **What you see:** an atom with its nucleus in the middle.
+
+**What you can do:** choose an element. Compare the numbers in the sentence below. The sizes are not right: in reality the nucleus is tiny compared with the cloud.
 
 Interactive: Picture of a lithium atom: in the middle the nucleus of 3 protons and 4 neutrons, around it the cloud with 3 electrons.
 

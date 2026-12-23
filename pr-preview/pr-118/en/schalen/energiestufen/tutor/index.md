@@ -43,9 +43,7 @@ Some electrons are easy to remove, others hardly at all. The model of energy lev
 
 ### Why
 
-Atoms are very small particles. Inside them are even smaller, negatively charged electrons.
-
-You can tear them off. That takes energy. Are they all held equally firmly?
+Electrons sit on the shells of an atom. With energy you can tear them out one after another. Are they all held equally firmly?
 
 **Level: particle.**
 

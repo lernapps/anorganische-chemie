@@ -43,9 +43,9 @@ Why does the mass stay the same although the charcoal disappears? Dalton's model
 
 ### Why
 
-At a barbecue the charcoal almost completely disappears. “The charcoal is gone,” says Lea.
+At a barbecue the charcoal almost completely disappears. “The charcoal is gone,” says Lea. Is it really gone?
 
-A teacher in the laboratory shows you whether that is true. The teacher takes a round-bellied glass bottle. This flask is tightly closed. Nothing can secretly disappear from it.
+A teacher checks this in the laboratory. The teacher takes a flask. That is a round-bellied glass bottle. The flask is tightly closed. Nothing can secretly disappear from it.
 
 ### Experiment
 

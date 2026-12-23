@@ -159,7 +159,7 @@ No. | p | n | Solution | F1 | F2 | F3
 
 ### Exercise wann-leuchtet
 
-- Task: You dip the rods of the conductivity tester into four things, one after the other. When does the lamp light up?
+- Task: A teacher dips the rods of the conductivity tester into four things, one after the other. When does the lamp light up?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ into molten potassium bromide (a salt) – When molten, the ions can move freely.

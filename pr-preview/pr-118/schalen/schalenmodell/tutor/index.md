@@ -45,7 +45,7 @@ Die Elektronen sitzen in Schalen um den Kern. Du füllst sie selbst und findest 
 
 Drei weiche Metalle reagieren ähnlich mit Wasser: Lithium, Natrium und Kalium.
 
-Sie bestehen aus sehr kleinen Teilchen, den Atomen. Darin stecken noch kleinere Teilchen. Sie heißen Elektronen. Es sind 3, 11 und 19. Warum verhalten sich die Metalle trotzdem so ähnlich?
+Sie bestehen aus sehr kleinen Teilchen, den Atomen. In jedem Atom stecken Elektronen: beim Lithium 3, beim Natrium 11, beim Kalium 19. Warum verhalten sich die Metalle trotzdem ähnlich?
 
 ### Die Atom-Lupe
 

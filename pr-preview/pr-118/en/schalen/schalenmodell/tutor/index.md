@@ -45,7 +45,7 @@ The electrons sit in shells around the nucleus. You fill them yourself and find 
 
 Three soft metals react with water in a similar way: lithium, sodium and potassium.
 
-They consist of very small particles, atoms. Inside them are even smaller particles. They are called electrons. There are 3, 11 and 19 of them. Why do the metals still behave so alike?
+They consist of very small particles, atoms. Every atom contains electrons: 3 in lithium, 11 in sodium, 19 in potassium. So why do the metals behave alike?
 
 ### The atom magnifier
 

@@ -43,9 +43,9 @@ Warum bleibt die Masse gleich, obwohl die Kohle verschwindet? Daltons Modell mit
 
 ### Warum
 
-Beim Grillen verschwindet die Holzkohle fast ganz. „Die Kohle ist weg“, sagt Lea.
+Beim Grillen verschwindet die Holzkohle fast ganz. „Die Kohle ist weg“, sagt Lea. Ist sie wirklich weg?
 
-Ob das stimmt, zeigt dir eine Lehrkraft im Labor. Sie nimmt eine bauchige Flasche aus Glas. Dieser Kolben ist fest verschlossen. Daraus kann nichts heimlich verschwinden.
+Das prüft eine Lehrkraft im Labor. Sie nimmt einen Kolben. Das ist eine bauchige Flasche aus Glas. Der Kolben ist fest verschlossen. Daraus kann nichts heimlich verschwinden.
 
 ### Versuch
 

@@ -50,7 +50,7 @@ Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest dort. Auf de
 Drei Eigenschaften helfen beim Ordnen:
 - Der **Aggregatzustand** bei Zimmertemperatur (20 °C): fest, flüssig oder gasförmig.
 - Die **Schmelztemperatur**: Ab dieser Temperatur wird ein fester Stoff flüssig.
-- Die **Siedetemperatur**: Ab dieser Temperatur siedet ein flüssiger Stoff und wird gasförmig.
+- Die **Siedetemperatur**: Bei dieser Temperatur siedet ein flüssiger Stoff: Auch in seinem Inneren entsteht Gas (bei normalem Luftdruck).
 
 Beim Untersuchen gelten die Regeln zur [Sicherheit beim Experimentieren](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/).
 
@@ -61,7 +61,7 @@ Beim Untersuchen gelten die Regeln zur [Sicherheit beim Experimentieren](https:/
 Schmelz- und Siedetemperatur einiger Stoffe:
 - Stoff | Schmelztemperatur | Siedetemperatur
 - Wasser | 0 °C | 100 °C
-- Eisen | 1539 °C | 3070 °C
+- Eisen | 1539 °C | 2861 °C
 - Kupfer | 1085 °C | 2595 °C
 - Aluminium | 660 °C | 2470 °C
 - Kochsalz (Natriumchlorid) | 801 °C | 1461 °C
@@ -105,7 +105,7 @@ Wasser schmilzt bei 0 °C und siedet bei 100 °C. Zimmertemperatur (20 °C) lieg
 
 ```
 Nr. | e.name | e.schmelz | e.siede | Zur Wahl | Lösung
-1 | Eisen | 1539 | 3070 | fest; flüssig; gasförmig | fest
+1 | Eisen | 1539 | 2861 | fest; flüssig; gasförmig | fest
 2 | Aluminium | 660 | 2470 | fest; flüssig; gasförmig | fest
 3 | Kupfer | 1085 | 2595 | fest; flüssig; gasförmig | fest
 4 | Quecksilber | −39 | 357 | fest; flüssig; gasförmig | flüssig
@@ -230,7 +230,7 @@ Nr. | e.schmelz | e.siede | Zur Wahl | Lösung
 4 | −115 | 78 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Ethanol
 5 | 0 | 100 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Wasser
 6 | 1085 | 2595 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Kupfer
-7 | 1539 | 3070 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Eisen
+7 | 1539 | 2861 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Eisen
 8 | −210 | −196 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Stickstoff
 9 | 660 | 2470 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Aluminium
 ```
