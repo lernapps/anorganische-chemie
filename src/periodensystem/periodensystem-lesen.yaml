@@ -28,13 +28,13 @@ blocks:
 
             **Das siehst du:** Jedes Feld ist ein Element mit seinem Symbol. Oben stehen die Nummern der Spalten.
 
-            **Das bedienst du:** Tippe auf ein Feld. Darunter nennt ein Satz Name, Ordnungszahl, Periode, Gruppe und Atommasse. Mit „Atommasse“ zeigt die Karte auf breiten Bildschirmen die Massen in den Feldern.
+            **Das bedienst du:** Tippe auf ein Feld. Darunter nennt ein Satz Name, Ordnungszahl, Periode, Gruppe und Atommasse. Mit „Atommasse“ zeigt die Karte die Massen in den Feldern, auf schmalen Bildschirmen in einer Liste darunter.
           en: |
             **Level: formula.** The map shows signs for elements, not the substances themselves.
 
             **What you see:** every box is one element with its symbol. The numbers of the columns are at the top.
 
-            **What you can do:** tap a box. A sentence below names the element, its atomic number, period, group and atomic mass. With “Atomic mass” the map shows the masses in the boxes on wide screens.
+            **What you can do:** tap a box. A sentence below names the element, its atomic number, period, group and atomic mass. With “Atomic mass” the map shows the masses in the boxes, on narrow screens in a list below.
       - type: vue-component
         component: PeriodensystemAnzeige
         props:

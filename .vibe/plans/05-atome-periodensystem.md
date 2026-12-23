@@ -51,9 +51,11 @@ und erklären damit das Periodensystem (Explainer nach #420, DE und EN).
   Bilder (C-01, `figure`) mit `matching`/`generated` leisten dasselbe, zugänglich und ohne neuen Code (Slice 7).
   Trendpfeile = optionale Erweiterung von C-03 (Prop `pfeile`, Slice 13), dem Orchestrator melden. Versuche mit
   Alkalimetallen und Halogenen (Slice 11/14): nur zeigen und vorhersagen, keine Mengen, keine Anleitung, Gefahren
-  aus GESTIS; kann C-02 das Bild nicht, eine eigene SVG-Bildfolge.
+  aus Sicherheitsdatenblättern, ECHA oder RiSU; kann C-02 das Bild nicht, eine eigene SVG-Bildfolge.
 - `periodensystem/hauptgruppen` (Kap. 2) setzt das Schalenmodell voraus: Seite und ID bleiben, `competencies:
   [hauptgruppen]` mit `ahead: [schalenmodell]` und eine kurze Wiederholung „Außenelektronen“ auf der Seite (Slice 11).
+- Nachtrag 2: `gestis-api.dguv.de` und jedes nicht an uns gegebene Token, Passwort oder Schlüssel sind tabu (auch für
+  Subagenten, im Auftrag nennen); 401/403 heißt andere Quelle. Unbelegte Gefahren streichen oder im PR nennen.
 - Quellen werden geöffnet, bevor geschrieben wird; Unbelegtes steht im PR.
 - Der Versuch von Kapitel 2 steht auf `metalle-nichtmetalle` (Leitfähigkeit), nicht auf der Musterseite: Zum Ablesen
   der Karte gibt es nichts zu beobachten (guess; abweichend von „jedes Kapitel beginnt mit einem Versuch“).
@@ -106,7 +108,7 @@ Quellen (je Absatz beim Bau am Text geprüft, nichts kopiert):
   Schalenmodell, Halogene, Edelgasregel, Elektronegativität.
 - Serlo Chemie (CC BY-SA 4.0), Atommodelle: erreichbar, nicht gelesen.
 - Daten: `konzepte/daten` (CIAAW, Pauling-Tabelle, Wikidata). Stoffwerte aus `stoffe.yaml` vor Nutzung an der Quelle
-  prüfen (Leitfähigkeit dort unbelegt). Gefahren aus GESTIS. `.vibe/research-chemie.md` aus lernapps/apps: nicht gelesen.
+  prüfen (Leitfähigkeit dort unbelegt). Gefahren aus Sicherheitsdatenblättern, ECHA oder RiSU (Nachtrag 2; ersetzt GESTIS). `.vibe/research-chemie.md` aus lernapps/apps: nicht gelesen.
 
 Umfang: drin Atome, Symbole, Formeln, Periodensystem, Atombau, Schalen, Energiestufen, Trends. Draußen Bindungen
 (#422), Reaktionsgleichungen (#421), Stoffebene (#418), Orbitale, Lanthanoide/Actinoide. Sprachen DE und EN, „du“,
@@ -119,6 +121,7 @@ keine Klassenstufe in Texten, Titel oder Katalog; Schreibweisen nach epic/regeln
 | C-03 | fertig (Tests, `lernapps check`, Browser DE/EN, 360 px, dunkel); auf `metalle-nichtmetalle` eingebunden (Sicht `art`), `masse`/`en` nur vorübergehend im Browser geprüft |
 | Update | Tooling 0.27.0 und Templates 0.45.6 schon aktuell, nichts zu ändern |
 | Slice 1 `periodensystem-lesen` | gebaut (Musterseite), `lernapps check` grün; Lerncheck durch frischen Agenten offen |
+| C-01 `kugel`, `atom`, `ion` | fertig (Commit d16f97a, anderer Agent; Schnittstelle `komponenten/teilchen-anzeige/README.md`), noch auf keiner Seite |
 | Kapitel 1–5 sonst | offen |
 
 C-03 (Kopiervorlage): `src/components/PeriodensystemAnzeige.{vue,ts,test.ts}`, Daten `src/data/elemente.yaml`.
@@ -142,11 +145,11 @@ nutzt; eine ungenutzte Datei bleibt nicht liegen).
 |---|---|---|---|---|
 | 1 `formeln` | 3, 4, 5 | `formeln/{dalton…,symbole-formeln,formeln-von-verbindungen}.yaml`, `components/FormelBaukasten.*` | C-01 `atom`, C-02 Waage (#419, sonst offen) | ja |
 | 2 `periodensystem` | 2 | `periodensystem/metalle-nichtmetalle.yaml` | C-02, C-03 | ja |
-| 3 `teilchen` | 6, 7 | `teilchen/{atombau,…molekuele}.yaml`, `components/AtomLupe.*` | Atom-Lupe, C-01 `atom`/`ion`, C-02 | nach C-01 und Atom-Lupe |
+| 3 `teilchen` | 6, 7 | `teilchen/{atombau,…molekuele}.yaml`, `components/AtomLupe.*` | Atom-Lupe, C-01 `atom`/`ion`, C-02 | nach Atom-Lupe |
 | 4 `schalen` (neu) | 8, 9, 10 | `schalen/*.yaml`, `components/SchalenBaukasten.*` | Atom-Lupe | nach Atom-Lupe |
 | 5 `erklaert` (neu) | 11–14 | `periodensystem/hauptgruppen.yaml`, `erklaert/*.yaml`, C-03 `pfeile` | Atom-Lupe, C-02, C-03 | nach Kap. 4 und C-03-Arbeit |
 
-Reihenfolge: zuerst C-01 `atom`/`ion` und Atom-Lupe (parallel zu Kap. 1 Symbole und Kap. 2), dann Kap. 3 und 4
+Reihenfolge: zuerst Atom-Lupe (parallel zu Kap. 1 und Kap. 2; C-01 ist fertig), dann Kap. 3 und 4
 parallel, dann Kap. 5. Am Ende Koordinator: `app.yaml` (Titel, `intro`, Kapitelreihenfolge formeln, periodensystem,
 teilchen, schalen, erklaert; stoffe bleibt), `app-content`, `LICENSE`, die zwei Prüfungen, PR.
 
