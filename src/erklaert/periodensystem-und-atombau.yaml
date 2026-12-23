@@ -106,20 +106,23 @@ blocks:
                 blasen: true
                 glut: true
               stand: {}
+            - satz:
+                {
+                  de: "So erklärst du es: Alle drei Atome haben genau ein Elektron auf der äußersten Schale. Darum verhalten sie sich ähnlich. Sie unterscheiden sich in der Zahl der Schalen: Bei Kalium ist das Außenelektron am weitesten vom Kern entfernt und geht am leichtesten weg. Darum reagiert Kalium am heftigsten.",
+                  en: "How to explain it: all three atoms have exactly one electron on the outer shell. So they behave alike. They differ in the number of shells: in potassium the outer electron is furthest from the nucleus and leaves most easily. So potassium reacts most violently.",
+                }
+              inhalt:
+                fluessig: 0.6
+                farbe: wasser
+                feststoff: grau
+                blasen: true
+                glut: true
+              stand: {}
         nojs:
-          de: "Versuch (nur durch die Lehrkraft): Lithium sprudelt gleichmäßig auf Wasser. Natrium reagiert heftiger,
-            schmilzt und kann sich entzünden. Kalium reagiert heftig und brennt mit violetter Flamme."
-          en: "Experiment (teacher only): lithium fizzes steadily on water. Sodium reacts more violently, melts and
-            can catch fire. Potassium reacts violently and burns with a violet flame."
-      - type: text
-        text:
-          de: "**So erklärst du es:** Alle drei Atome haben genau ein Elektron auf der äußersten Schale. Darum verhalten
-            sie sich ähnlich. Sie unterscheiden sich in der Zahl der Schalen: Bei Kalium ist das Außenelektron am weitesten
-            vom Kern entfernt und geht am leichtesten weg. Darum reagiert Kalium am heftigsten."
-          en:
-            "**How to explain it:** all three atoms have exactly one electron on the outer shell. So they behave alike.
-            They differ in the number of shells: in potassium the outer electron is furthest from the nucleus and leaves
-            most easily. So potassium reacts most violently."
+          {
+            de: "Versuch (nur durch die Lehrkraft): Lithium sprudelt gleichmäßig auf Wasser. Natrium reagiert heftiger, schmilzt und kann sich entzünden. Kalium reagiert heftig und brennt mit violetter Flamme. So erklärst du es: Alle drei Atome haben genau ein Elektron auf der äußersten Schale. Darum verhalten sie sich ähnlich. Sie unterscheiden sich in der Zahl der Schalen: Bei Kalium ist das Außenelektron am weitesten vom Kern entfernt und geht am leichtesten weg. Darum reagiert Kalium am heftigsten.",
+            en: "Experiment (teacher only): lithium fizzes steadily on water. Sodium reacts more violently, melts and can catch fire. Potassium reacts violently and burns with a violet flame. How to explain it: all three atoms have exactly one electron on the outer shell. So they behave alike. They differ in the number of shells: in potassium the outer electron is furthest from the nucleus and leaves most easily. So potassium reacts most violently.",
+          }
   - type: section
     id: entdecken
     title:

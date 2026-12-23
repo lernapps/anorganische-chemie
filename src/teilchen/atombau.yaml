@@ -72,19 +72,18 @@ blocks:
                 }
               inhalt: { fluessig: 0.82, farbe: wasser }
               stand: { lampe: true }
+            - satz:
+                {
+                  de: "So erklärst du es: Strom fließt durch eine Flüssigkeit, wenn sich darin geladene Teilchen bewegen. Eine volle Kugel ohne Ladung kann das nicht erklären. Also muss im Atom etwas Geladenes stecken. Das Modell wächst: Ein Atom hat einen Kern und eine Hülle. Ebene: Teilchen. Das siehst du: ein Atom mit seinem Kern in der Mitte. Das bedienst du: Wähle ein Element und vergleiche die Zahlen im Satz darunter. Die Größen stimmen nicht: In Wirklichkeit ist der Kern winzig gegen die Hülle.",
+                  en: "How to explain it: current flows through a liquid when charged particles move in it. A solid ball without charge cannot explain that. So something charged must be inside the atom. The model grows: an atom has a nucleus and an electron cloud around it. Level: particles. What you see: an atom with its nucleus in the middle. What you can do: choose an element and compare the numbers in the sentence below. The sizes are not right: in reality the nucleus is tiny compared with the cloud.",
+                }
+              inhalt: { fluessig: 0.82, farbe: wasser }
+              stand: { lampe: true }
         nojs:
-          de: "Bild: Zwei Stäbe mit einer Lampe stecken in einem Becherglas. In trockenem Kochsalz bleibt die Lampe aus, in reinem Wasser auch. In Salzwasser leuchtet sie."
-          en: "Picture: two rods with a lamp are in a beaker. In dry table salt the lamp stays off, in pure water too. In salt water it lights up."
-      - type: text
-        text:
-          de: |
-            **So erklärst du es:** Strom fließt durch eine Flüssigkeit, wenn sich darin **geladene Teilchen** bewegen. Eine volle Kugel ohne Ladung kann das nicht erklären. Also muss im Atom etwas Geladenes stecken. Das Modell wächst: Ein Atom hat einen **Kern** und eine **Hülle**.
-
-            **Ebene: Teilchen.** **Das siehst du:** ein Atom mit seinem Kern in der Mitte. **Das bedienst du:** Wähle ein Element und vergleiche die Zahlen im Satz darunter. Die Größen stimmen nicht: In Wirklichkeit ist der Kern winzig gegen die Hülle.
-          en: |
-            **How to explain it:** current flows through a liquid when **charged particles** move in it. A solid ball without charge cannot explain that. So something charged must be inside the atom. The model grows: an atom has a **nucleus** and an **electron cloud** around it.
-
-            **Level: particles.** **What you see:** an atom with its nucleus in the middle. **What you can do:** choose an element and compare the numbers in the sentence below. The sizes are not right: in reality the nucleus is tiny compared with the cloud.
+          {
+            de: "Bild: Zwei Stäbe mit einer Lampe stecken in einem Becherglas. In trockenem Kochsalz bleibt die Lampe aus, in reinem Wasser auch. In Salzwasser leuchtet sie. So erklärst du es: Strom fließt durch eine Flüssigkeit, wenn sich darin geladene Teilchen bewegen. Eine volle Kugel ohne Ladung kann das nicht erklären. Also muss im Atom etwas Geladenes stecken. Das Modell wächst: Ein Atom hat einen Kern und eine Hülle. Ebene: Teilchen. Das siehst du: ein Atom mit seinem Kern in der Mitte. Das bedienst du: Wähle ein Element und vergleiche die Zahlen im Satz darunter. Die Größen stimmen nicht: In Wirklichkeit ist der Kern winzig gegen die Hülle.",
+            en: "Picture: two rods with a lamp are in a beaker. In dry table salt the lamp stays off, in pure water too. In salt water it lights up. How to explain it: current flows through a liquid when charged particles move in it. A solid ball without charge cannot explain that. So something charged must be inside the atom. The model grows: an atom has a nucleus and an electron cloud around it. Level: particles. What you see: an atom with its nucleus in the middle. What you can do: choose an element and compare the numbers in the sentence below. The sizes are not right: in reality the nucleus is tiny compared with the cloud.",
+          }
       - type: vue-component
         component: AtomLupe
         props:

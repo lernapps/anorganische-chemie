@@ -86,8 +86,8 @@ blocks:
                 en: Sodium burns skin and eyes
           schritte:
             - satz:
-                de: Am Boden liegt ein Stück Natrium, ein silbriges Metall. Darüber ist Chlor, ein gelbgrünes Gas.
-                en: A piece of sodium, a silvery metal, lies at the bottom. Above it is chlorine, a yellow-green gas.
+                de: Am Boden liegt ein Stück Natrium, ein silbriges Metall. Der Kolben ist mit Chlor gefüllt, einem gelbgrünen Gas (im Bild nicht gefärbt).
+                en: A piece of sodium, a silvery metal, lies at the bottom. The flask is filled with chlorine, a yellow-green gas (not coloured in the picture).
               inhalt:
                 feststoff: grau
               stand: {}
@@ -104,36 +104,19 @@ blocks:
               inhalt:
                 feststoff: weiss
               stand: {}
+            - satz:
+                {
+                  de: "So erklärst du es: Natrium-Atome haben ein Außenelektron, Chlor-Atome sieben. Jedes Natrium-Atom gibt sein Außenelektron an ein Chlor-Atom ab. Danach hat jedes Teilchen eine volle äußere Schale wie ein Edelgas. Ein Teilchen mit elektrischer Ladung heißt Ion: Es entstehen Na⁺ und Cl⁻. Die entgegengesetzten Ladungen ziehen sich an und bilden das Salz.",
+                  en: "How to explain it: sodium atoms have one outer electron, chlorine atoms seven. Each sodium atom hands its outer electron to a chlorine atom. Then each particle has a full outer shell like a noble gas. A particle with an electric charge is called an ion: Na⁺ and Cl⁻ form. The opposite charges attract and form the salt.",
+                }
+              inhalt:
+                feststoff: weiss
+              stand: {}
         nojs:
-          de: "Versuch (nur durch die Lehrkraft im Abzug): Erhitztes Natrium leuchtet in gelbgrünem Chlorgas hell orange
-            auf. Übrig bleibt weißes Natriumchlorid."
-          en: "Experiment (teacher only, in a fume cupboard): heated sodium flares up bright orange in yellow-green
-            chlorine gas. White sodium chloride is left."
-      - type: text
-        text:
-          de: "**So erklärst du es:** Natrium-Atome haben ein Außenelektron, Chlor-Atome sieben. Jedes Natrium-Atom
-            gibt sein Außenelektron an ein Chlor-Atom ab. Danach hat jedes Teilchen eine volle äußere Schale wie ein
-            Edelgas. Ein Teilchen mit elektrischer Ladung heißt **Ion**: Es entstehen Na⁺ und Cl⁻. Die entgegengesetzten
-            Ladungen ziehen sich an und bilden das Salz."
-          en: "**How to explain it:** sodium atoms have one outer electron, chlorine atoms seven. Each sodium atom hands
-            its outer electron to a chlorine atom. Then each particle has a full outer shell like a noble gas. A particle
-            with an electric charge is called an **ion**: Na⁺ and Cl⁻ form. The opposite charges attract and form the
-            salt."
-      - type: figure
-        image: images/erklaert-natrium-chlor.svg
-        source:
-          de: eigene Zeichnung
-          en: own drawing
-        licence: MIT
-        alt:
-          de: "Oben: ein Natrium-Atom mit den Schalen 2, 8, 1 und ein Chlor-Atom mit 2, 8, 7. Ein Elektron geht von
-            Natrium zu Chlor. Unten: das Natrium-Ion mit 2, 8 und das Chlorid-Ion mit 2, 8, 8."
-          en:
-            "Top: a sodium atom with the shells 2, 8, 1 and a chlorine atom with 2, 8, 7. One electron goes from sodium
-            to chlorine. Bottom: the sodium ion with 2, 8 and the chloride ion with 2, 8, 8."
-        caption:
-          de: "Ebene: Teilchen. Der weiße Punkt ist das Elektron, das vom Natrium kam."
-          en: "Level: particle. The white dot is the electron that came from sodium."
+          {
+            de: "Versuch (nur durch die Lehrkraft im Abzug): Erhitztes Natrium leuchtet in gelbgrünem Chlorgas hell orange auf. Übrig bleibt weißes Natriumchlorid. So erklärst du es: Natrium-Atome haben ein Außenelektron, Chlor-Atome sieben. Jedes Natrium-Atom gibt sein Außenelektron an ein Chlor-Atom ab. Danach hat jedes Teilchen eine volle äußere Schale wie ein Edelgas. Ein Teilchen mit elektrischer Ladung heißt Ion: Es entstehen Na⁺ und Cl⁻. Die entgegengesetzten Ladungen ziehen sich an und bilden das Salz.",
+            en: "Experiment (teacher only, in a fume cupboard): heated sodium flares up bright orange in yellow-green chlorine gas. White sodium chloride is left. How to explain it: sodium atoms have one outer electron, chlorine atoms seven. Each sodium atom hands its outer electron to a chlorine atom. Then each particle has a full outer shell like a noble gas. A particle with an electric charge is called an ion: Na⁺ and Cl⁻ form. The opposite charges attract and form the salt.",
+          }
   - type: section
     id: regel
     title:
@@ -182,6 +165,21 @@ blocks:
               en:
                 Calcium has 2 outer electrons. It gives both away and becomes Ca²⁺. A chlorine atom takes only 1 electron.
                 So **two** chlorine atoms are needed. Ca²⁺ and two Cl⁻ form, and the salt has the formula CaCl₂.
+      - type: figure
+        image: images/erklaert-natrium-chlor.svg
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: MIT
+        alt:
+          de: "Oben: ein Natrium-Atom mit den Schalen 2, 8, 1 und ein Chlor-Atom mit 2, 8, 7. Ein Elektron geht von
+            Natrium zu Chlor. Unten: das Natrium-Ion mit 2, 8 und das Chlorid-Ion mit 2, 8, 8."
+          en:
+            "Top: a sodium atom with the shells 2, 8, 1 and a chlorine atom with 2, 8, 7. One electron goes from sodium
+            to chlorine. Bottom: the sodium ion with 2, 8 and the chloride ion with 2, 8, 8."
+        caption:
+          de: "Ebene: Teilchen. Der weiße Punkt ist das Elektron, das vom Natrium kam."
+          en: "Level: particle. The white dot is the electron that came from sodium."
   - type: section
     id: uebung
     title:

@@ -36,7 +36,7 @@ blocks:
 
             **Das siehst du:** die Karte mit zwei Pfeilen. Ein Pfeil zeigt nach rechts, einer nach unten. Darüber steht, was sich in diese Richtung ändert.
 
-            **Das bedienst du:** Wähle eine Eigenschaft. Überlege zuerst selbst, was passiert, und lies dann nach.
+            **Das bedienst du:** Wähle eine Eigenschaft. Überlege zuerst selbst, was passiert, und tippe dann auf „Auflösen“.
           en: |-
             **Level: particle.**
 
@@ -116,6 +116,9 @@ blocks:
             unbekannt:
               de: nicht erforscht
               en: not researched
+            aufloesen:
+              de: Auflösen
+              en: Show the answer
             pfeilFrage:
               de: Eigenschaft
               en: Property

@@ -68,6 +68,8 @@ const props = defineProps<{
     enGross?: string;
     keinWert?: string;
     pfeilFrage?: string;
+    /** With it, the sentences of the trend show only after a press: the learner guesses first. */
+    aufloesen?: string;
   };
 }>();
 
@@ -76,6 +78,7 @@ const sicht = ref<Sicht>(props.sichten[0] ?? "art");
 const alle = ref(modus.value === "an");
 const gewaehlt = ref<string | undefined>(props.auswahl);
 const trend = ref(0);
+const aufgeloest = ref(false);
 const pfeil = computed(() => props.pfeile?.[trend.value]);
 const setzeTrend = (index: number) => (trend.value = index);
 const felder = new Map<string, HTMLButtonElement>();
@@ -201,8 +204,13 @@ const setzeGruppen = (index: number) => (alle.value = index === 1);
       </div>
     </div>
     <div v-if="pfeil" class="ps-pfeiltexte" aria-live="polite">
-      <p><span aria-hidden="true">→ </span>{{ pfeil.rechts }}</p>
-      <p><span aria-hidden="true">↓ </span>{{ pfeil.unten }}</p>
+      <button v-if="texte.aufloesen && !aufgeloest" type="button" class="ps-radio" @click="aufgeloest = true">
+        {{ texte.aufloesen }}
+      </button>
+      <template v-else>
+        <p><span aria-hidden="true">→ </span>{{ pfeil.rechts }}</p>
+        <p><span aria-hidden="true">↓ </span>{{ pfeil.unten }}</p>
+      </template>
     </div>
     <label v-if="alle" class="ps-liste">
       <span class="ps-frage">{{ texte.waehlen }}</span>

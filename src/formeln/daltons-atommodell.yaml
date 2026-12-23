@@ -77,15 +77,18 @@ blocks:
                 }
               inhalt: {}
               stand: { waage: 121.5, ballon: schlaff }
+            - satz:
+                {
+                  de: "So erklärst du es: Die Kohle ist nicht einfach weg. Aus Kohlenstoff und Sauerstoff ist ein neuer Stoff entstanden: das unsichtbare Gas Kohlenstoffdioxid. Weil nichts aus dem Kolben entweichen konnte, ist die Masse gleich geblieben. Aber wie kann aus schwarzer Kohle ein unsichtbares Gas werden? Dafür brauchst du ein Modell.",
+                  en: "How to explain it: the charcoal is not simply gone. A new substance has formed from carbon and oxygen: the invisible gas carbon dioxide. Because nothing could escape from the flask, the mass stayed the same. But how can black charcoal become an invisible gas? For this you need a model.",
+                }
+              inhalt: {}
+              stand: { waage: 121.5, ballon: schlaff }
         nojs:
-          de: "Bild: Ein Kolben mit Sauerstoff und Holzkohle steht auf einer Waage, ein Ballon verschließt ihn. Die Waage zeigt 121,5 g. Die Kohle glüht und verschwindet. Nach dem Abkühlen zeigt die Waage wieder 121,5 g."
-          en: "Picture: a flask with oxygen and charcoal stands on a balance, closed by a balloon. The balance shows 121.5 g. The charcoal glows and disappears. After cooling the balance shows 121.5 g again."
-      - type: text
-        text:
-          de: |
-            **So erklärst du es:** Die Kohle ist nicht einfach weg. Aus Kohlenstoff und Sauerstoff ist ein neuer Stoff entstanden: das unsichtbare Gas Kohlenstoffdioxid. Weil nichts aus dem Kolben entweichen konnte, ist die Masse gleich geblieben. Aber wie kann aus schwarzer Kohle ein unsichtbares Gas werden? Dafür brauchst du ein Modell.
-          en: |
-            **How to explain it:** the charcoal is not simply gone. A new substance has formed from carbon and oxygen: the invisible gas carbon dioxide. Because nothing could escape from the flask, the mass stayed the same. But how can black charcoal become an invisible gas? For this you need a model.
+          {
+            de: "Bild: Ein Kolben mit Sauerstoff und Holzkohle steht auf einer Waage, ein Ballon verschließt ihn. Die Waage zeigt 121,5 g. Die Kohle glüht und verschwindet. Nach dem Abkühlen zeigt die Waage wieder 121,5 g. So erklärst du es: Die Kohle ist nicht einfach weg. Aus Kohlenstoff und Sauerstoff ist ein neuer Stoff entstanden: das unsichtbare Gas Kohlenstoffdioxid. Weil nichts aus dem Kolben entweichen konnte, ist die Masse gleich geblieben. Aber wie kann aus schwarzer Kohle ein unsichtbares Gas werden? Dafür brauchst du ein Modell.",
+            en: "Picture: a flask with oxygen and charcoal stands on a balance, closed by a balloon. The balance shows 121.5 g. The charcoal glows and disappears. After cooling the balance shows 121.5 g again. How to explain it: the charcoal is not simply gone. A new substance has formed from carbon and oxygen: the invisible gas carbon dioxide. Because nothing could escape from the flask, the mass stayed the same. But how can black charcoal become an invisible gas? For this you need a model.",
+          }
   - type: section
     id: regel
     title: { de: Regel, en: Rule }

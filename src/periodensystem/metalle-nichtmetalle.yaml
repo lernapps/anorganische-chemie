@@ -59,6 +59,13 @@ blocks:
           schritte:
             - satz:
                 {
+                  de: "Gleich berühren die Stäbe nacheinander Kupfer, Eisen und Schwefel. Rate zuerst: Wann leuchtet die Lampe?",
+                  en: "The rods will touch copper, iron and sulfur one after the other. Guess first: when does the lamp light up?",
+                }
+              inhalt: {}
+              stand: { lampe: false }
+            - satz:
+                {
                   de: "Die Stäbe berühren ein rotbraunes Stück Kupfer. Die Lampe leuchtet.",
                   en: "The rods touch a red-brown piece of copper. The lamp lights up.",
                 }
@@ -78,17 +85,18 @@ blocks:
                 }
               inhalt: { feststoff: gelb }
               stand: { lampe: false }
+            - satz:
+                {
+                  de: "So erklärst du es: Kupfer und Eisen leiten Strom. Das ist typisch für Metalle. Schwefel leitet nicht. Er ist ein Nichtmetall. Die Eigenschaft gilt für den Stoff: Ein einzelnes Atom, also ein winziges Teilchen des Elements, leitet keinen Strom und glänzt nicht.",
+                  en: "How to explain it: copper and iron conduct electricity. That is typical of metals. Sulfur does not conduct. It is a non-metal. The property belongs to the substance: a single atom, a tiny particle of the element, does not conduct current and does not shine.",
+                }
+              inhalt: { feststoff: gelb }
+              stand: { lampe: false }
         nojs:
-          de: |
-            Versuch: Zwei Stäbe mit einer Lampe berühren nacheinander drei Stoffe in einem Becherglas. Bei Kupfer und bei Eisen leuchtet die Lampe, bei Schwefel bleibt sie aus.
-          en: |
-            Experiment: two rods connected to a lamp touch three substances in a beaker, one after the other. With copper and with iron the lamp lights up, with sulfur it stays off.
-      - type: text
-        text:
-          de: |
-            **So erklärst du es:** Kupfer und Eisen leiten Strom. Das ist typisch für **Metalle**. Schwefel leitet nicht. Er ist ein **Nichtmetall**. Die Eigenschaft gilt für den Stoff: Ein einzelnes Atom, also ein winziges Teilchen des Elements, leitet keinen Strom und glänzt nicht.
-          en: |
-            **How to explain it:** copper and iron conduct electricity. That is typical of **metals**. Sulfur does not conduct. It is a **non-metal**. The property belongs to the substance: a single atom, a tiny particle of the element, does not conduct current and does not shine.
+          {
+            de: "Versuch: Zwei Stäbe mit einer Lampe berühren nacheinander drei Stoffe in einem Becherglas. Bei Kupfer und bei Eisen leuchtet die Lampe, bei Schwefel bleibt sie aus. So erklärst du es: Kupfer und Eisen leiten Strom. Das ist typisch für Metalle. Schwefel leitet nicht. Er ist ein Nichtmetall. Die Eigenschaft gilt für den Stoff: Ein einzelnes Atom, also ein winziges Teilchen des Elements, leitet keinen Strom und glänzt nicht.",
+            en: "Experiment: two rods connected to a lamp touch three substances in a beaker, one after the other. With copper and with iron the lamp lights up, with sulfur it stays off. How to explain it: copper and iron conduct electricity. That is typical of metals. Sulfur does not conduct. It is a non-metal. The property belongs to the substance: a single atom, a tiny particle of the element, does not conduct current and does not shine.",
+          }
       - type: multiple-choice
         id: versuch-beobachtung
         text:
