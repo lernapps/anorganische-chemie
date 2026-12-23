@@ -13,7 +13,7 @@ Seiten: `src/periodensystem/hauptgruppen.yaml` (Slice 11, Adresse und IDs bleibe
 ## Wünsche an den Koordinator
 
 - `app.yaml`: Endreihenfolge; `app-content`: neue Kompetenzen, Übungs-IDs, Glossar „Edelgasregel“, `pfeile` bei C-03.
-- „Ion“ ist auf `reaktionen` im Text erklärt, ohne Glossareintrag: der gehört zu Kapitel 3. Der Inhaltsleitfaden sagt
+- „Ion“ ist auf `reaktionen` im Text erklärt; den Glossareintrag hat Kapitel 3. Der Inhaltsleitfaden sagt
   noch, „Ion“ zu vermeiden.
 
 ## Abweichungen
