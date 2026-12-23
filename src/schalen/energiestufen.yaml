@@ -1,0 +1,367 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Energiestufen", "en": "Energy levels" },
+  "description":
+    {
+      "de": "Manche Elektronen lassen sich leicht entfernen, andere kaum. Das zeigt das Modell der Energiestufen.",
+      "en": "Some electrons are easy to remove, others hardly at all. The model of energy levels shows why.",
+    },
+  "competencies": ["atommodell-mit-energiestufen"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "warum",
+        "title": { "de": "Warum", "en": "Why" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Man kann einem Atom Elektronen entreißen. Dafür braucht man Energie. Beim Natrium-Atom kostet das erste Elektron 5,1 eV. Das zweite kostet 47 eV, also neunmal so viel!\n\nDas Schalenbild zeigt, wo Elektronen sind. Wie fest sie sitzen, zeigt es nicht.\n\nDie Einheit eV (Elektronenvolt) misst sehr kleine Energien einzelner Teilchen.",
+                  "en": "You can tear electrons off an atom. That takes energy. In a sodium atom the first electron costs 5.1 eV. The second costs 47 eV, nine times as much!\n\nThe shell picture shows where electrons are. It does not show how firmly they are held.\n\nThe unit eV (electronvolt) measures the very small energies of single particles.",
+                },
+            },
+            { "type": "text", "text": { "de": "**Ebene: Teilchen.**", "en": "**Level: particle.**" } },
+            {
+              "type": "figure",
+              "image": "images/schalen-ionisierung-natrium.svg",
+              "source": { "de": "eigene Zeichnung", "en": "own drawing" },
+              "licence": "MIT",
+              "alt":
+                {
+                  "de": "Säulen für die 11 Elektronen eines Natrium-Atoms: 5, 47, 72, 99, 138, 172, 209, 264, 300, 1465 und 1649 eV. Die Beschriftung darunter ordnet Elektron 1 der Schale M, 2 bis 9 der Schale L, 10 und 11 der Schale K zu.",
+                  "en": "Bars for the 11 electrons of a sodium atom: 5, 47, 72, 99, 138, 172, 209, 264, 300, 1465 and 1649 eV. Below, electron 1 belongs to shell M, 2 to 9 to shell L, 10 and 11 to shell K.",
+                },
+              "caption":
+                {
+                  "de": "Energie, um bei Natrium nacheinander Elektron 1 bis 11 zu entfernen. Achtung: Jede Marke nach oben ist zehnmal so viel. Suche die zwei großen Sprünge.",
+                  "en": "Energy to remove electron 1 to 11 of sodium one after another. Note: each mark upwards is ten times as much. Find the two big jumps.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "entdecken",
+        "title": { "de": "Die Atom-Lupe", "en": "The atom magnifier" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Ebene: Teilchen.**\n\n**Das siehst du:** Die Schalen von innen als Linien übereinander. Je höher eine Linie, desto mehr Energie hat ein Elektron dort.\n\n**Das bedienst du:** Wähle Natrium und wechsle zwischen den Ansichten.",
+                  "en": "**Level: particle.**\n\n**What you see:** the shells from the inside as lines on top of each other. The higher a line, the more energy an electron there has.\n\n**What you can do:** choose sodium and switch between the views.",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "AtomLupe",
+              "props":
+                {
+                  "elemente": { "data": "atome" },
+                  "stufen": ["schalen", "energie"],
+                  "auswahl": "Na",
+                  "texte":
+                    {
+                      "ebene": { "de": "Teilchen", "en": "Particle" },
+                      "ansicht": { "de": "Ansicht", "en": "View" },
+                      "element": { "de": "Atom", "en": "Atom" },
+                      "kern": { "de": "Kern und Hülle", "en": "Nucleus and shell" },
+                      "schalen": { "de": "Schalen", "en": "Shells" },
+                      "energie": { "de": "Energiestufen", "en": "Energy levels" },
+                      "achse": { "de": "Energie", "en": "Energy" },
+                      "protonEins": { "de": "Proton", "en": "proton" },
+                      "protonViele": { "de": "Protonen", "en": "protons" },
+                      "neutronEins": { "de": "Neutron", "en": "neutron" },
+                      "neutronViele": { "de": "Neutronen", "en": "neutrons" },
+                      "elektronEins": { "de": "Elektron", "en": "electron" },
+                      "elektronViele": { "de": "Elektronen", "en": "electrons" },
+                      "schaleEins": { "de": "Schale", "en": "shell" },
+                      "schaleViele": { "de": "Schalen", "en": "shells" },
+                      "stufeEins": { "de": "Energiestufe", "en": "energy level" },
+                      "stufeViele": { "de": "Energiestufen", "en": "energy levels" },
+                      "satzKern":
+                        {
+                          "de": "{name}: {protonen}, {neutronen}, {elektronen}. Massenzahl {massenzahl}.",
+                          "en": "{name}: {protonen}, {neutronen}, {elektronen}. Mass number {massenzahl}.",
+                        },
+                      "satzSchalen":
+                        {
+                          "de": "{name}: {elektronen} auf {schalen} ({verteilung}). Außen: {aussen}.",
+                          "en": "{name}: {elektronen} on {schalen} ({verteilung}). Outside: {aussen}.",
+                        },
+                      "satzEnergie":
+                        {
+                          "de": "{name}: {elektronen} auf {stufen} ({verteilung}). Am höchsten liegt n = {hoechste}.",
+                          "en": "{name}: {elektronen} on {stufen} ({verteilung}). The highest one is n = {hoechste}.",
+                        },
+                    },
+                },
+              "nojs":
+                {
+                  "de": "Natrium hat 2 Elektronen auf der untersten Stufe n = 1, 8 auf n = 2 und 1 auf der höchsten Stufe n = 3. Die Stufen liegen nach oben enger beieinander.",
+                  "en": "Sodium has 2 electrons on the lowest level n = 1, 8 on n = 2 and 1 on the highest level n = 3. The levels are closer together further up.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "regel",
+        "title": { "de": "Regel", "en": "Rule" },
+        "blocks":
+          [
+            {
+              "type": "definition",
+              "term": { "de": "Ionisierungsenergie", "en": "Ionisation energy" },
+              "explanation":
+                {
+                  "de": "Die Ionisierungsenergie ist die Energie, die man braucht, um ein Elektron von einem Atom zu trennen.",
+                  "en": "The ionisation energy is the energy needed to separate an electron from an atom.",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "Energiestufe", "en": "Energy level" },
+              "explanation":
+                {
+                  "de": "Eine Energiestufe fasst die Elektronen zusammen, die ungefähr gleich viel Energie haben. Die Stufen n = 1, 2, 3, 4 entsprechen den Schalen K, L, M, N.",
+                  "en": "An energy level groups the electrons that have about the same energy. The levels n = 1, 2, 3, 4 match the shells K, L, M, N.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Je höher die Stufe, desto weiter außen ist das Elektron und desto leichter lässt es sich entfernen. Die Außenelektronen sitzen auf der höchsten Stufe.\n\nEin **großer Sprung** in den Ionisierungsenergien zeigt: Das nächste Elektron kommt von einer tieferen Stufe. Suche den Schritt, bei dem sich der Wert am stärksten vervielfacht. So viele Elektronen wie davor sind außen.",
+                  "en": "The higher the level, the further out the electron is and the easier it is to remove. The outer electrons sit on the highest level.\n\nA **big jump** in the ionisation energies shows: the next electron comes from a lower level. Look for the step where the value grows by the largest factor. The number of electrons before it is the number of outer electrons.",
+                },
+            },
+            {
+              "type": "figure",
+              "image": "images/schalen-erste-ionisierung.svg",
+              "source": { "de": "eigene Zeichnung", "en": "own drawing" },
+              "licence": "MIT",
+              "alt":
+                {
+                  "de": "Säulendiagramm der ersten Ionisierungsenergie der Elemente 1 bis 20. Am höchsten sind Helium, Neon und Argon, am niedrigsten Lithium, Natrium und Kalium.",
+                  "en": "Bar chart of the first ionisation energy of the elements 1 to 20. Helium, neon and argon are highest, lithium, sodium and potassium lowest.",
+                },
+              "caption":
+                {
+                  "de": "Das erste Elektron, Elemente 1 bis 20. Am leichtesten geht es bei Li, Na, K, am schwersten bei He, Ne, Ar.",
+                  "en": "The first electron, elements 1 to 20. It is easiest for Li, Na, K and hardest for He, Ne, Ar.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "beispiel",
+        "title": { "de": "Beispiel", "en": "Example" },
+        "blocks":
+          [
+            {
+              "type": "example",
+              "title": { "de": "Magnesium", "en": "Magnesium" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "Die ersten Werte in eV: 7,6 · 15 · 80 · 109.\n\nVon 7,6 auf 15 ist es das Doppelte. Von 15 auf 80 mehr als das Fünffache. Das ist der Sprung. Davor liegen zwei Werte: Magnesium hat **2 Außenelektronen**.",
+                        "en": "The first values in eV: 7.6 · 15 · 80 · 109.\n\nFrom 7.6 to 15 is double. From 15 to 80 is more than five times. That is the jump. There are two values before it: magnesium has **2 outer electrons**.",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung", "en": "Practice" },
+        "blocks":
+          [
+            {
+              "type": "generated",
+              "id": "sprung-lesen",
+              "practice":
+                {
+                  "de": "Lies die Außenelektronen aus den Energien, mit immer neuen Atomen:",
+                  "en": "Read the outer electrons from the energies, with new atoms every time:",
+                },
+              "given": { "e": { "pick": 1, "from": { "data": "ionisierung" } } },
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "Ein unbekanntes Atom: Die ersten acht Ionisierungsenergien in eV sind {{e.werte}}. Wie viele Außenelektronen hat es?",
+                      "en": "An unknown atom: its first eight ionisation energies in eV are {{e.werte}}. How many outer electrons does it have?",
+                    },
+                },
+              "answer": { "value": "e.aussen", "compare": "number" },
+              "mistakes":
+                [
+                  {
+                    "value": "8",
+                    "message":
+                      {
+                        "de": "Das sind alle Werte der Liste. Zähle nur die bis zum großen Sprung.",
+                        "en": "That is every value in the list. Count only the ones up to the big jump.",
+                      },
+                  },
+                  {
+                    "value": "e.aussen + 1",
+                    "message":
+                      {
+                        "de": "Du hast den ersten Wert nach dem Sprung mitgezählt. Er gehört zu einer tieferen Stufe.",
+                        "en": "You counted the first value after the jump. It belongs to a lower level.",
+                      },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Teile jeden Wert durch den davor. Wo kommt die größte Zahl heraus? Zähle die Werte davor.",
+                  "en": "Divide each value by the one before. Where is the result largest? Count the values before it.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "sprung-erklaeren",
+              "text":
+                {
+                  "de": "Warum kostet bei Natrium das zweite Elektron so viel mehr als das erste?",
+                  "en": "Why does the second electron of sodium cost so much more than the first?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Das zweite Elektron kommt von einer tieferen Stufe, näher am Kern.",
+                        "en": "The second electron comes from a lower level, closer to the nucleus.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Auf der Stufe n = 3 ist nur ein Elektron. Das nächste sitzt tiefer und fester.",
+                        "en": "There is only one electron on level n = 3. The next one sits lower and more firmly.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Nach dem ersten Elektron hat der Kern mehr Protonen.",
+                        "en": "After the first electron the nucleus has more protons.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Die Protonenzahl bleibt gleich. Nur Elektronen gehen weg.",
+                        "en": "The number of protons stays the same. Only electrons leave.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Das zweite Elektron ist schwerer als das erste.",
+                        "en": "The second electron is heavier than the first.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Alle Elektronen sind gleich. Es kommt darauf an, auf welcher Stufe sie sitzen.",
+                        "en": "All electrons are alike. What matters is the level they sit on.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Ein großer Sprung zeigt den Wechsel auf eine tiefere Stufe.",
+                  "en": "A big jump shows the change to a lower level.",
+                },
+              "links":
+                [
+                  {
+                    "title": { "de": "Ionisierungsenergie (Wikipedia)", "en": "Ionisation energy (Wikipedia)" },
+                    "url":
+                      {
+                        "de": "https://de.wikipedia.org/wiki/Ionisierungsenergie",
+                        "en": "https://en.wikipedia.org/wiki/Ionization_energy",
+                      },
+                  },
+                ],
+            },
+            {
+              "type": "single-choice",
+              "id": "am-leichtesten",
+              "text":
+                {
+                  "de": "Welches Atom gibt sein erstes Elektron am leichtesten ab?",
+                  "en": "Which atom gives away its first electron most easily?",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "Lithium", "en": "Lithium" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Sein Außenelektron sitzt auf n = 2, noch recht nah am Kern.",
+                        "en": "Its outer electron sits on n = 2, still fairly close to the nucleus.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Neon", "en": "Neon" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Neon hält seine Elektronen besonders fest. Schau auf das Bild der ersten Ionisierungsenergie.",
+                        "en": "Neon holds its electrons especially firmly. Look at the chart of the first ionisation energy.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Kalium", "en": "Potassium" },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Sein Außenelektron sitzt auf n = 4, am weitesten vom Kern.",
+                        "en": "Its outer electron sits on n = 4, furthest from the nucleus.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Natrium", "en": "Sodium" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Es geht leicht, aber ein anderes Atom hat sein Außenelektron noch eine Stufe höher.",
+                        "en": "It is easy, but another atom has its outer electron one level higher.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Je höher die Stufe des Außenelektrons, desto weniger Energie braucht man.",
+                  "en": "The higher the level of the outer electron, the less energy is needed.",
+                },
+              "links":
+                [
+                  {
+                    "title": { "de": "Ionisierungsenergie (Wikipedia)", "en": "Ionisation energy (Wikipedia)" },
+                    "url":
+                      {
+                        "de": "https://de.wikipedia.org/wiki/Ionisierungsenergie",
+                        "en": "https://en.wikipedia.org/wiki/Ionization_energy",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+    ],
+}

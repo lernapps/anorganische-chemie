@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v1.schema.json
+# Die ersten acht Ionisierungsenergien in eV, gerundet (unter 10 auf eine Stelle). Quelle: NIST Atomic Spectra Database,
+# Ionization Energies (https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html, am 2026-12-23 abgefragt).
+# aussen: Außenelektronen (siehe schalen.yaml).
+- {
+    symbol: Na,
+    name: { de: Natrium, en: Sodium },
+    ordnungszahl: 11,
+    aussen: 1,
+    werte: { de: "5,1 · 47 · 72 · 99 · 138 · 172 · 209 · 264", en: "5.1 · 47 · 72 · 99 · 138 · 172 · 209 · 264" },
+  }
+- {
+    symbol: Mg,
+    name: { de: Magnesium, en: Magnesium },
+    ordnungszahl: 12,
+    aussen: 2,
+    werte: { de: "7,6 · 15 · 80 · 109 · 141 · 187 · 225 · 266", en: "7.6 · 15 · 80 · 109 · 141 · 187 · 225 · 266" },
+  }
+- {
+    symbol: Al,
+    name: { de: Aluminium, en: Aluminium },
+    ordnungszahl: 13,
+    aussen: 3,
+    werte: { de: "6,0 · 19 · 28 · 120 · 154 · 190 · 242 · 285", en: "6.0 · 19 · 28 · 120 · 154 · 190 · 242 · 285" },
+  }
+- {
+    symbol: Si,
+    name: { de: Silicium, en: Silicon },
+    ordnungszahl: 14,
+    aussen: 4,
+    werte: { de: "8,2 · 16 · 33 · 45 · 167 · 205 · 247 · 304", en: "8.2 · 16 · 33 · 45 · 167 · 205 · 247 · 304" },
+  }
+- {
+    symbol: P,
+    name: { de: Phosphor, en: Phosphorus },
+    ordnungszahl: 15,
+    aussen: 5,
+    werte: { de: "10 · 20 · 30 · 51 · 65 · 220 · 264 · 310", en: "10 · 20 · 30 · 51 · 65 · 220 · 264 · 310" },
+  }
+- {
+    symbol: S,
+    name: { de: Schwefel, en: Sulfur },
+    ordnungszahl: 16,
+    aussen: 6,
+    werte: { de: "10 · 23 · 35 · 47 · 73 · 88 · 281 · 329", en: "10 · 23 · 35 · 47 · 73 · 88 · 281 · 329" },
+  }
+- {
+    symbol: Cl,
+    name: { de: Chlor, en: Chlorine },
+    ordnungszahl: 17,
+    aussen: 7,
+    werte: { de: "13 · 24 · 40 · 53 · 68 · 97 · 114 · 348", en: "13 · 24 · 40 · 53 · 68 · 97 · 114 · 348" },
+  }
+- {
+    symbol: K,
+    name: { de: Kalium, en: Potassium },
+    ordnungszahl: 19,
+    aussen: 1,
+    werte: { de: "4,3 · 32 · 46 · 61 · 83 · 99 · 118 · 155", en: "4.3 · 32 · 46 · 61 · 83 · 99 · 118 · 155" },
+  }
+- {
+    symbol: Ca,
+    name: { de: Calcium, en: Calcium },
+    ordnungszahl: 20,
+    aussen: 2,
+    werte: { de: "6,1 · 12 · 51 · 67 · 84 · 109 · 127 · 147", en: "6.1 · 12 · 51 · 67 · 84 · 109 · 127 · 147" },
+  }

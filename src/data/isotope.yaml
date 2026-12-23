@@ -1,0 +1,355 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v1.schema.json
+# Natürliche Isotope der Elemente 1 bis 20. Quelle: CIAAW, Isotopic Compositions of the Elements 2024
+# (https://www.ciaaw.org/isotopic-abundances.htm, am 2026-12-23 geöffnet). neutronen = massenzahl − ordnungszahl.
+# tabelle: Atommasse aus elemente.yaml, auf eine ganze Zahl gerundet (für den naiven Löser: Zahl aus der Karte).
+# symbol ist die Kurzschreibweise des Isotops (³⁷Cl), zeichen das Elementsymbol.
+- {
+    symbol: ¹H,
+    zeichen: H,
+    element: { de: Wasserstoff, en: Hydrogen },
+    name: { de: Wasserstoff-1, en: Hydrogen-1 },
+    ordnungszahl: 1,
+    massenzahl: 1,
+    neutronen: 0,
+    tabelle: 1,
+  }
+- {
+    symbol: ²H,
+    zeichen: H,
+    element: { de: Wasserstoff, en: Hydrogen },
+    name: { de: Wasserstoff-2, en: Hydrogen-2 },
+    ordnungszahl: 1,
+    massenzahl: 2,
+    neutronen: 1,
+    tabelle: 1,
+  }
+- {
+    symbol: ³He,
+    zeichen: He,
+    element: { de: Helium, en: Helium },
+    name: { de: Helium-3, en: Helium-3 },
+    ordnungszahl: 2,
+    massenzahl: 3,
+    neutronen: 1,
+    tabelle: 4,
+  }
+- {
+    symbol: ⁴He,
+    zeichen: He,
+    element: { de: Helium, en: Helium },
+    name: { de: Helium-4, en: Helium-4 },
+    ordnungszahl: 2,
+    massenzahl: 4,
+    neutronen: 2,
+    tabelle: 4,
+  }
+- {
+    symbol: ⁶Li,
+    zeichen: Li,
+    element: { de: Lithium, en: Lithium },
+    name: { de: Lithium-6, en: Lithium-6 },
+    ordnungszahl: 3,
+    massenzahl: 6,
+    neutronen: 3,
+    tabelle: 7,
+  }
+- {
+    symbol: ⁷Li,
+    zeichen: Li,
+    element: { de: Lithium, en: Lithium },
+    name: { de: Lithium-7, en: Lithium-7 },
+    ordnungszahl: 3,
+    massenzahl: 7,
+    neutronen: 4,
+    tabelle: 7,
+  }
+- {
+    symbol: ¹⁰B,
+    zeichen: B,
+    element: { de: Bor, en: Boron },
+    name: { de: Bor-10, en: Boron-10 },
+    ordnungszahl: 5,
+    massenzahl: 10,
+    neutronen: 5,
+    tabelle: 11,
+  }
+- {
+    symbol: ¹¹B,
+    zeichen: B,
+    element: { de: Bor, en: Boron },
+    name: { de: Bor-11, en: Boron-11 },
+    ordnungszahl: 5,
+    massenzahl: 11,
+    neutronen: 6,
+    tabelle: 11,
+  }
+- {
+    symbol: ¹²C,
+    zeichen: C,
+    element: { de: Kohlenstoff, en: Carbon },
+    name: { de: Kohlenstoff-12, en: Carbon-12 },
+    ordnungszahl: 6,
+    massenzahl: 12,
+    neutronen: 6,
+    tabelle: 12,
+  }
+- {
+    symbol: ¹³C,
+    zeichen: C,
+    element: { de: Kohlenstoff, en: Carbon },
+    name: { de: Kohlenstoff-13, en: Carbon-13 },
+    ordnungszahl: 6,
+    massenzahl: 13,
+    neutronen: 7,
+    tabelle: 12,
+  }
+- {
+    symbol: ¹⁴N,
+    zeichen: N,
+    element: { de: Stickstoff, en: Nitrogen },
+    name: { de: Stickstoff-14, en: Nitrogen-14 },
+    ordnungszahl: 7,
+    massenzahl: 14,
+    neutronen: 7,
+    tabelle: 14,
+  }
+- {
+    symbol: ¹⁵N,
+    zeichen: N,
+    element: { de: Stickstoff, en: Nitrogen },
+    name: { de: Stickstoff-15, en: Nitrogen-15 },
+    ordnungszahl: 7,
+    massenzahl: 15,
+    neutronen: 8,
+    tabelle: 14,
+  }
+- {
+    symbol: ¹⁶O,
+    zeichen: O,
+    element: { de: Sauerstoff, en: Oxygen },
+    name: { de: Sauerstoff-16, en: Oxygen-16 },
+    ordnungszahl: 8,
+    massenzahl: 16,
+    neutronen: 8,
+    tabelle: 16,
+  }
+- {
+    symbol: ¹⁷O,
+    zeichen: O,
+    element: { de: Sauerstoff, en: Oxygen },
+    name: { de: Sauerstoff-17, en: Oxygen-17 },
+    ordnungszahl: 8,
+    massenzahl: 17,
+    neutronen: 9,
+    tabelle: 16,
+  }
+- {
+    symbol: ¹⁸O,
+    zeichen: O,
+    element: { de: Sauerstoff, en: Oxygen },
+    name: { de: Sauerstoff-18, en: Oxygen-18 },
+    ordnungszahl: 8,
+    massenzahl: 18,
+    neutronen: 10,
+    tabelle: 16,
+  }
+- {
+    symbol: ²⁰Ne,
+    zeichen: Ne,
+    element: { de: Neon, en: Neon },
+    name: { de: Neon-20, en: Neon-20 },
+    ordnungszahl: 10,
+    massenzahl: 20,
+    neutronen: 10,
+    tabelle: 20,
+  }
+- {
+    symbol: ²²Ne,
+    zeichen: Ne,
+    element: { de: Neon, en: Neon },
+    name: { de: Neon-22, en: Neon-22 },
+    ordnungszahl: 10,
+    massenzahl: 22,
+    neutronen: 12,
+    tabelle: 20,
+  }
+- {
+    symbol: ²⁴Mg,
+    zeichen: Mg,
+    element: { de: Magnesium, en: Magnesium },
+    name: { de: Magnesium-24, en: Magnesium-24 },
+    ordnungszahl: 12,
+    massenzahl: 24,
+    neutronen: 12,
+    tabelle: 24,
+  }
+- {
+    symbol: ²⁵Mg,
+    zeichen: Mg,
+    element: { de: Magnesium, en: Magnesium },
+    name: { de: Magnesium-25, en: Magnesium-25 },
+    ordnungszahl: 12,
+    massenzahl: 25,
+    neutronen: 13,
+    tabelle: 24,
+  }
+- {
+    symbol: ²⁶Mg,
+    zeichen: Mg,
+    element: { de: Magnesium, en: Magnesium },
+    name: { de: Magnesium-26, en: Magnesium-26 },
+    ordnungszahl: 12,
+    massenzahl: 26,
+    neutronen: 14,
+    tabelle: 24,
+  }
+- {
+    symbol: ²⁸Si,
+    zeichen: Si,
+    element: { de: Silicium, en: Silicon },
+    name: { de: Silicium-28, en: Silicon-28 },
+    ordnungszahl: 14,
+    massenzahl: 28,
+    neutronen: 14,
+    tabelle: 28,
+  }
+- {
+    symbol: ²⁹Si,
+    zeichen: Si,
+    element: { de: Silicium, en: Silicon },
+    name: { de: Silicium-29, en: Silicon-29 },
+    ordnungszahl: 14,
+    massenzahl: 29,
+    neutronen: 15,
+    tabelle: 28,
+  }
+- {
+    symbol: ³⁰Si,
+    zeichen: Si,
+    element: { de: Silicium, en: Silicon },
+    name: { de: Silicium-30, en: Silicon-30 },
+    ordnungszahl: 14,
+    massenzahl: 30,
+    neutronen: 16,
+    tabelle: 28,
+  }
+- {
+    symbol: ³²S,
+    zeichen: S,
+    element: { de: Schwefel, en: Sulfur },
+    name: { de: Schwefel-32, en: Sulfur-32 },
+    ordnungszahl: 16,
+    massenzahl: 32,
+    neutronen: 16,
+    tabelle: 32,
+  }
+- {
+    symbol: ³⁴S,
+    zeichen: S,
+    element: { de: Schwefel, en: Sulfur },
+    name: { de: Schwefel-34, en: Sulfur-34 },
+    ordnungszahl: 16,
+    massenzahl: 34,
+    neutronen: 18,
+    tabelle: 32,
+  }
+- {
+    symbol: ³⁵Cl,
+    zeichen: Cl,
+    element: { de: Chlor, en: Chlorine },
+    name: { de: Chlor-35, en: Chlorine-35 },
+    ordnungszahl: 17,
+    massenzahl: 35,
+    neutronen: 18,
+    tabelle: 35,
+  }
+- {
+    symbol: ³⁷Cl,
+    zeichen: Cl,
+    element: { de: Chlor, en: Chlorine },
+    name: { de: Chlor-37, en: Chlorine-37 },
+    ordnungszahl: 17,
+    massenzahl: 37,
+    neutronen: 20,
+    tabelle: 35,
+  }
+- {
+    symbol: ³⁶Ar,
+    zeichen: Ar,
+    element: { de: Argon, en: Argon },
+    name: { de: Argon-36, en: Argon-36 },
+    ordnungszahl: 18,
+    massenzahl: 36,
+    neutronen: 18,
+    tabelle: 40,
+  }
+- {
+    symbol: ³⁸Ar,
+    zeichen: Ar,
+    element: { de: Argon, en: Argon },
+    name: { de: Argon-38, en: Argon-38 },
+    ordnungszahl: 18,
+    massenzahl: 38,
+    neutronen: 20,
+    tabelle: 40,
+  }
+- {
+    symbol: ⁴⁰Ar,
+    zeichen: Ar,
+    element: { de: Argon, en: Argon },
+    name: { de: Argon-40, en: Argon-40 },
+    ordnungszahl: 18,
+    massenzahl: 40,
+    neutronen: 22,
+    tabelle: 40,
+  }
+- {
+    symbol: ³⁹K,
+    zeichen: K,
+    element: { de: Kalium, en: Potassium },
+    name: { de: Kalium-39, en: Potassium-39 },
+    ordnungszahl: 19,
+    massenzahl: 39,
+    neutronen: 20,
+    tabelle: 39,
+  }
+- {
+    symbol: ⁴¹K,
+    zeichen: K,
+    element: { de: Kalium, en: Potassium },
+    name: { de: Kalium-41, en: Potassium-41 },
+    ordnungszahl: 19,
+    massenzahl: 41,
+    neutronen: 22,
+    tabelle: 39,
+  }
+- {
+    symbol: ⁴⁰Ca,
+    zeichen: Ca,
+    element: { de: Calcium, en: Calcium },
+    name: { de: Calcium-40, en: Calcium-40 },
+    ordnungszahl: 20,
+    massenzahl: 40,
+    neutronen: 20,
+    tabelle: 40,
+  }
+- {
+    symbol: ⁴²Ca,
+    zeichen: Ca,
+    element: { de: Calcium, en: Calcium },
+    name: { de: Calcium-42, en: Calcium-42 },
+    ordnungszahl: 20,
+    massenzahl: 42,
+    neutronen: 22,
+    tabelle: 40,
+  }
+- {
+    symbol: ⁴⁴Ca,
+    zeichen: Ca,
+    element: { de: Calcium, en: Calcium },
+    name: { de: Calcium-44, en: Calcium-44 },
+    ordnungszahl: 20,
+    massenzahl: 44,
+    neutronen: 24,
+    tabelle: 40,
+  }
