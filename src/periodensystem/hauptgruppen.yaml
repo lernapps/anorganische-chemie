@@ -594,7 +594,7 @@ blocks:
         task:
           text:
             de: "{{e.name}} steht in Gruppe {{e.group}}. Wie viele Außenelektronen hat ein Atom davon?"
-            en: "{{e.name}} is in group {{e.group}}. How many outer electrons does one of its atoms have?"
+            en: "The element {{e.name}} is in group {{e.group}}. How many outer electrons does one of its atoms have?"
         answer: { value: "e.outer", compare: number }
         mistakes:
           - value: "e.group"

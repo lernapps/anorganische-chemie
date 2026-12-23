@@ -356,7 +356,8 @@ blocks:
           text:
             de: Welche Ordnungszahl hat das Element mit gleich vielen Außenelektronen wie {{e.name}} und einer Schale
               mehr? Schau auf die Karte.
-            en: Which atomic number has the element with as many outer electrons as {{e.name}} and one shell more? Look
+            en:
+              Which atomic number has the element with as many outer electrons as the element {{e.name}} and one shell more? Look
               at the map.
         answer:
           value: e.ordnungszahl + 8

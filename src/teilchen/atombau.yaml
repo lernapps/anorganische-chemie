@@ -289,7 +289,7 @@ blocks:
         task:
           text:
             de: Wie viele Neutronen hat ein Atom {{e.name}} mit der Massenzahl {{e.massenzahl}} und der Ordnungszahl {{e.ordnungszahl}}?
-            en: How many neutrons does an atom of {{e.name}} have with mass number {{e.massenzahl}} and atomic number {{e.ordnungszahl}}?
+            en: How many neutrons does an atom of the element {{e.name}} have with mass number {{e.massenzahl}} and atomic number {{e.ordnungszahl}}?
         answer:
           value: e.massenzahl - e.ordnungszahl
           compare: number

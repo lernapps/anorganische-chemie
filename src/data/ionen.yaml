@@ -1,14 +1,14 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v1.schema.json
 # Übliche Ionen einiger Hauptgruppen-Elemente: Außenelektronen des Atoms und Ladung des Ions nach der Edelgasregel
 # (https://de.wikipedia.org/wiki/Edelgasregel, am 2026-12-23 geöffnet).
-- { name: { de: Magnesium, en: Magnesium }, ion: { de: Magnesium-Ionen, en: magnesium ions }, aussen: 2, ladung: 2 }
-- { name: { de: Calcium, en: Calcium }, ion: { de: Calcium-Ionen, en: calcium ions }, aussen: 2, ladung: 2 }
-- { name: { de: Aluminium, en: Aluminium }, ion: { de: Aluminium-Ionen, en: aluminium ions }, aussen: 3, ladung: 3 }
-- { name: { de: Stickstoff, en: Nitrogen }, ion: { de: Nitrid-Ionen, en: nitride ions }, aussen: 5, ladung: -3 }
-- { name: { de: Phosphor, en: Phosphorus }, ion: { de: Phosphid-Ionen, en: phosphide ions }, aussen: 5, ladung: -3 }
-- { name: { de: Sauerstoff, en: Oxygen }, ion: { de: Oxid-Ionen, en: oxide ions }, aussen: 6, ladung: -2 }
-- { name: { de: Schwefel, en: Sulfur }, ion: { de: Sulfid-Ionen, en: sulfide ions }, aussen: 6, ladung: -2 }
-- { name: { de: Selen, en: Selenium }, ion: { de: Selenid-Ionen, en: selenide ions }, aussen: 6, ladung: -2 }
-- { name: { de: Fluor, en: Fluorine }, ion: { de: Fluorid-Ionen, en: fluoride ions }, aussen: 7, ladung: -1 }
-- { name: { de: Chlor, en: Chlorine }, ion: { de: Chlorid-Ionen, en: chloride ions }, aussen: 7, ladung: -1 }
-- { name: { de: Brom, en: Bromine }, ion: { de: Bromid-Ionen, en: bromide ions }, aussen: 7, ladung: -1 }
+- { name: { de: Magnesium, en: magnesium }, ion: { de: Magnesium-Ionen, en: magnesium ions }, aussen: 2, ladung: 2 }
+- { name: { de: Calcium, en: calcium }, ion: { de: Calcium-Ionen, en: calcium ions }, aussen: 2, ladung: 2 }
+- { name: { de: Aluminium, en: aluminium }, ion: { de: Aluminium-Ionen, en: aluminium ions }, aussen: 3, ladung: 3 }
+- { name: { de: Stickstoff, en: nitrogen }, ion: { de: Nitrid-Ionen, en: nitride ions }, aussen: 5, ladung: -3 }
+- { name: { de: Phosphor, en: phosphorus }, ion: { de: Phosphid-Ionen, en: phosphide ions }, aussen: 5, ladung: -3 }
+- { name: { de: Sauerstoff, en: oxygen }, ion: { de: Oxid-Ionen, en: oxide ions }, aussen: 6, ladung: -2 }
+- { name: { de: Schwefel, en: sulfur }, ion: { de: Sulfid-Ionen, en: sulfide ions }, aussen: 6, ladung: -2 }
+- { name: { de: Selen, en: selenium }, ion: { de: Selenid-Ionen, en: selenide ions }, aussen: 6, ladung: -2 }
+- { name: { de: Fluor, en: fluorine }, ion: { de: Fluorid-Ionen, en: fluoride ions }, aussen: 7, ladung: -1 }
+- { name: { de: Chlor, en: chlorine }, ion: { de: Chlorid-Ionen, en: chloride ions }, aussen: 7, ladung: -1 }
+- { name: { de: Brom, en: bromine }, ion: { de: Bromid-Ionen, en: bromide ions }, aussen: 7, ladung: -1 }

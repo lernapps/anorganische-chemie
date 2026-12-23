@@ -223,7 +223,7 @@
                   "text":
                     {
                       "de": "Wie viele Außenelektronen hat ein Atom {{e.name}} ({{e.symbol}})?",
-                      "en": "How many outer electrons does an atom of {{e.name}} ({{e.symbol}}) have?",
+                      "en": "How many outer electrons does an atom of the element {{e.name}} ({{e.symbol}}) have?",
                     },
                 },
               "answer": { "value": "e.aussen", "compare": "number" },

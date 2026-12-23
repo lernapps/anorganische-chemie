@@ -208,7 +208,7 @@ blocks:
           text:
             de: Welche Ladung hat das Ion, das ein {{e.name}}-Atom nach der Edelgasregel bildet? Schreibe die Zahl mit
               + oder −.
-            en: Which charge has the ion that a {{e.name}} atom forms by the noble gas rule? Write the number with +
+            en: Which charge has the ion that an atom of {{e.name}} forms by the noble gas rule? Write the number with +
               or −.
         answer:
           value: e.ladung
@@ -318,7 +318,8 @@ blocks:
           text:
             de: "{{m.name}} reagiert mit {{n.name}} zu einem Salz. Wie viele {{n.ion}} kommen darin auf 6
               {{m.name}}-Ionen? Bestimme zuerst beide Ladungen."
-            en: "{{m.name}} reacts with {{n.name}} to a salt. In it, how many {{n.ion}} go with 6 {{m.name}} ions?
+            en:
+              "The metal {{m.name}} reacts with the non-metal {{n.name}} to form a salt. In it, how many {{n.ion}} go with 6 {{m.name}} ions?
               First find both charges."
         answer:
           value: 6 * m.ladung / (0 - n.ladung)

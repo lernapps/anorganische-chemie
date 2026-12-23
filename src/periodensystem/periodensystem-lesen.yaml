@@ -354,7 +354,7 @@ blocks:
         task:
           text:
             de: "Wie groß ist die Atommasse von {{e.name}} ({{e.symbol}})? Gib sie in u an, auf eine Stelle nach dem Komma gerundet."
-            en: "What is the atomic mass of {{e.name}} ({{e.symbol}})? Give it in u, rounded to one decimal place."
+            en: "What is the atomic mass of the element {{e.name}} ({{e.symbol}})? Give it in u, rounded to one decimal place."
         answer:
           value: "round(e.masse, 1)"
           compare: { number: { decimals: 1, tolerance: 0.01, unit: { de: u, en: u } } }
@@ -381,7 +381,7 @@ blocks:
         task:
           text:
             de: "In welcher Hauptgruppe steht {{e.name}} ({{e.symbol}})? Schreibe die römische Zahl als gewöhnliche Zahl (III = 3)."
-            en: "In which main group is {{e.name}} ({{e.symbol}})? Write the roman numeral as an ordinary number (III = 3)."
+            en: "In which main group is the element {{e.name}} ({{e.symbol}})? Write the roman numeral as an ordinary number (III = 3)."
         answer:
           value: "e.hauptgruppe"
           compare: number
