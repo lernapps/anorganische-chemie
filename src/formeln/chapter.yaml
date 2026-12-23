@@ -13,9 +13,6 @@ pages:
 selfAssessment:
   pages:
     - exercises:
-        - /formeln/daltons-atommodell/#waage-nach-verbrennen
-        - /formeln/daltons-atommodell/#sauerstoff-atome-vorher
-    - exercises:
         - /formeln/symbole-formeln/#symbol-zuordnen
         - /formeln/symbole-formeln/#elemente-zaehlen
     - exercises:

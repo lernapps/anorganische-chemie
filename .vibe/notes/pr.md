@@ -14,17 +14,20 @@
 - `stoffe/*`, `teilchen/teilchenmodell` bleiben, bis #418 online ist; `stoffe` steht vorn, weil das Teilchenmodell darauf
   aufbaut. Ein Hinweis `prerequisites-in-order` bleibt: Dalton setzt `teilchenmodell` voraus, das erst in Kapitel
   „Kern und Hülle“ liegt (Reihenfolge laut Issue; ein recap ist dafür nicht erlaubt).
-- Selbsteinschätzung: ohne `stoffe` und `teilchenmodell`; 2 Aufgaben je Seite, in der ganzen App 28 (Skill nennt
-  höchstens 15–20).
+- Selbsteinschätzung: ohne `stoffe` und `teilchenmodell`; 20 Aufgaben, ohne `daltons-atommodell`, `hauptgruppen`,
+  `energiestufen`, `trends`.
 - Kein eigener Teilchenkasten (Zuordnung mit C-01); `hauptgruppen` behält `PeriodicTable`.
 - `index.html` hat ein leeres Icon: volles Chromium fragte `/favicon.ico` an (404 in der Konsole, e2e unzuverlässig).
 
 ## Funde an Vorlage, Werkzeug, Komponenten
 - Eigene Änderungen an Kopiervorlagen: C-02 `feststoff: gelb`; C-03 Zeilennummern, `{g}` in `texte.hauptgruppe`,
-  Props `pfeile`/`texte.pfeilFrage`; C-02 Zeichen `ghs06`/`ghs09`, Pfadzahlen auf eine Stelle gerundet (Budget 20 kB).
+  Props `pfeile`/`texte.pfeilFrage`/`texte.aufloesen`; C-02 Zeichen `ghs06`/`ghs09`, Pfadzahlen auf eine Stelle
+  gerundet (Budget 20 kB); C-03 Spalte `minmax(0, 1fr)` (sonst schiebt „mit Nebengruppen“ die Seite auf 656 px; gilt für alle Nutzer
+  von C-03).
 - Playwright-Chromium der Umgebung (1243) passt nicht zum Projekt (1259): `LERNAPPS_CHROMIUM` setzen.
 - Ordnen-Liste bricht bei 320 px Namen mitten im Wort; Generated-Aufgaben ohne eigenen Text für „sonst falsch“.
 - Lernlandkarte: nichts geändert.
+- `src/main.ts` umgeht zwei Fehler der Vorlage: Ordnen-Liste bricht Wörter bei 320/360 px; Zahlenfeld liest „2+“ nicht.
 
 ## Fachprüfung (Chemie, Sicherheit, Bildrechte): behoben bis auf
 - Bismut: nur der Gruppentext ist angeglichen („Grenzfall“). `data/elemente.yaml` (geteilt, nicht von Hand ändern) führt Bi
@@ -36,3 +39,12 @@
   Kohlemenge 0,1–0,4 g ist überschlagen (ideales Gas), nicht erprobt.
 - Neu formuliert und nur an en.wikipedia bzw. de.wikipedia geprüft: Brechweinstein, Astat (Menge ist Schätzung), Radon,
   Radithor, Blei, Polonium (de „hochgiftig“).
+
+## Aus der Prüfung als Kind nicht behoben (kann)
+- 15/16: „Prüfen“ ohne Eingabe im Baukasten meldet nichts, „Bringe zuerst … in Reihenfolge“ klingt wie „falsch“: Texte und
+  Verhalten der Vorlage.
+- 20: Lea (Daltons Atome) bleibt ohne Alter und Fortsetzung: erzählerisch, kein Lernfehler.
+- 21: „Worum geht es?“ auf der ersten Seite zeigt die Einleitung der App: Verhalten der Vorlage.
+- 22: „Richtige Antwort: 3“ ohne „+“: die Vorlage formatiert Zahlen ohne Vorzeichen.
+- 23: Siedetemperaturen Eisen 3070 °C / Kupfer 2595 °C stehen so in de.wikipedia (Quelle im Kopf von `stoffe.yaml`);
+  Abgleich mit anderen Tabellen offen (Fachprüfung).

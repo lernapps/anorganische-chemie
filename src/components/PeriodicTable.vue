@@ -397,6 +397,17 @@ const label = (element: Profile) =>
   font-size: 0.9375rem;
   font-weight: 700;
 }
+/* narrow cells: the symbol sits below the number instead of running into it */
+@media (max-width: 24rem) {
+  .pt-number {
+    left: 1px;
+    font-size: 0.5rem;
+  }
+  .pt-symbol {
+    margin-top: 0.4rem;
+    font-size: 0.8125rem;
+  }
+}
 .pt-card {
   display: grid;
   gap: 0.75rem;

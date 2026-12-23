@@ -30,8 +30,9 @@ files in `src/<chapter>/`, then competency ids and exercise ids (never rename or
 
 `stoffe` (Stoffe und ihre Eigenschaften, moves to #418; first because `teilchenmodell` builds on it)
 - `stoffeigenschaften` (stoffeigenschaften-beschreiben, aggregatzustaende-beschreiben, schmelz-und-siedetemperatur,
-  stoffe-erkennen-und-verwenden): `zustand-bestimmen`, `siedetemperatur-ordnen`, `kupfer-kabel`.
-- `reinstoffe-gemische` (reinstoffe-und-gemische): `gemische-finden`, `salzwasser-reinstoff`.
+  stoffe-erkennen-und-verwenden): `zustand-bestimmen`, `siedetemperatur-ordnen`, `kupfer-kabel`,
+  `stoff-erkennen`, `thermometer-fluessigkeit`.
+- `reinstoffe-gemische` (reinstoffe-und-gemische): `gemische-finden`, `salzwasser-reinstoff`, `sand-salz-trennen`.
 
 `formeln` (Daltons Atome, Symbole und Formeln)
 - `wiederholung`: recap (elemente-und-verbindungen, massenerhaltung), no exercise. When `teilchenmodell` leaves for #418,
@@ -41,7 +42,7 @@ files in `src/<chapter>/`, then competency ids and exercise ids (never rename or
 - `symbole-formeln` (symbole-der-elemente, formeln-von-verbindungen): `symbol-zuordnen`, `atome-ammoniak`,
   `atome-methan`, `co-oder-co`, `elemente-zaehlen`.
 - `formeln-von-verbindungen` (formeln-von-verbindungen): `formel-bauen` (component `FormelBaukasten`),
-  `atome-in-ammoniak`, `schreibweisen-deuten`, `schwefeldioxid-schreiben`.
+  `atome-in-ammoniak`, `schreibweisen-deuten`, `schwefeldioxid-schreiben`, `sauerstoff-im-gemisch`.
 
 `periodensystem` (Das Periodensystem als Karte)
 - `periodensystem-lesen` (periodensystem-lesen): `element-finden`, `ordnungszahl-finden`, `periode-hauptgruppe-finden`,
@@ -49,14 +50,14 @@ files in `src/<chapter>/`, then competency ids and exercise ids (never rename or
 - `hauptgruppen` (hauptgruppen; `ahead: schalenmodell`): `hauptgruppe-finden`, `aussenelektronen-finden`,
   `platz-finden`, `hauptgruppe-brom`, `aussen-aus-gruppe`.
 - `metalle-nichtmetalle` (metalle-und-nichtmetalle): `versuch-beobachtung`, `art-finden`, `metalle-fest`,
-  `metall-eigenschaft`, `bor-halbmetall`, `metall-ordnungszahl`.
+  `metall-eigenschaft`, `bor-halbmetall`, `metall-ordnungszahl`, `unbekanntes-metall`.
 
 `teilchen` (Kern und Hülle: Atome, Ionen und Moleküle)
 - `teilchenmodell` (teilchenmodell, aggregatzustaende-mit-teilchenmodell; moves to #418): `zustand-beschreibung`,
   `wasser-fliesst`, `teilchen-groesser`.
 - `atombau` (atombau-bausteine): `leitfaehigkeit-beobachtung`, `atom-bauen` (`AtomBuilder`), `neutronen-berechnen`.
 - `atome-ionen-molekuele` (atome-ionen-und-molekuele-unterscheiden): `teilchenarten-zuordnen`, `ladung-bestimmen`,
-  `kochsalz-teilchen`, `trockenes-salz`.
+  `kochsalz-teilchen`, `trockenes-salz`, `wann-leuchtet`.
 
 `schalen` (Schalen und Energiestufen)
 - `ordnungszahl-massenzahl` (ordnungszahl-und-massenzahl): `isotop-neutronen`, `isotop-elektronen`, `isotop-erkennen`,
@@ -69,7 +70,7 @@ files in `src/<chapter>/`, then competency ids and exercise ids (never rename or
 - `periodensystem-und-atombau` (periodensystem-und-atombau): `gruppe-aus-schalen`, `naechstes-in-gruppe`,
   `helium-platz`, `rubidium-vorhersage`, `strontium-platz`.
 - `trends` (eigenschaften-im-periodensystem): `groesse-ordnen`, `ionisierung-gruppe`, `halogen-heftig`,
-  `caesium-vorhersage`.
+  `metall-staerkste`, `caesium-vorhersage`.
 - `reaktionen` (reaktionen-mit-atommodell-vorhersagen): `ionenladung`, `kalium-brom`, `edelgas-traege`,
   `salz-verhaeltnis`, `oxid-begruenden`.
 
@@ -88,9 +89,10 @@ files in `src/<chapter>/`, then competency ids and exercise ids (never rename or
 ## Self-assessment
 
 `selfAssessment` in each `chapter.yaml` (not `stoffe`: it moves to #418, and `teilchen/teilchenmodell` is left out for the
-same reason), one step per page, two exercises each. Each task must work without its page: an exercise that says "Schau auf
-die Karte" or needs the map above it (`naechstes-in-gruppe`, `atommasse-ablesen`, `hauptgruppe-ablesen`) is not asked;
-`ElementFinder` brings its own map.
+same reason). 20 exercises in the whole app, the skill's upper limit: per chapter two steps of two exercises, each step
+one page. Not asked: `daltons-atommodell`, `hauptgruppen`, `energiestufen`, `trends` (result "Nicht abgefragt"). Each
+task must work without its page: an exercise that says "Schau auf die Karte" or needs the map above it
+(`naechstes-in-gruppe`, `atommasse-ablesen`, `hauptgruppe-ablesen`) is not asked; `ElementFinder` brings its own map.
 
 ## Languages
 
@@ -177,6 +179,12 @@ die Karte" or needs the map above it (`naechstes-in-gruppe`, `atommasse-ablesen`
   heavier elements). Same fields in every record, but `note`. Every value was checked against an opened source (named in the file's
   comment); new values need the same check.
 
+- Experiments (`VersuchAnzeige`): the learner guesses before each step, so nothing above or directly below gives the
+  result away; the explanation ("So erklärst du es: …") is the last step's sentence (and the end of `nojs`). Trend arrows
+  show their sentences after "Auflösen" (`texte.aufloesen`, own extension of C-03).
+- Tasks use other substances, numbers and elements than the rule, the example and the captions on the same page.
+- `src/main.ts` holds two fixes for the template: narrow ordering lists and a charge typed as "2+".
+
 ## Pattern page (rebuild)
 
 `periodensystem/periodensystem-lesen`: conventions in plan 05 ("Konventionen der Musterseite"): short story in `warum`,
@@ -227,7 +235,8 @@ credit, `generated` tasks with `mistakes` that never name the result, naive solv
 1. Write the competencies ("Ich kann …") for the chapter into "Competencies" above.
 2. Create `src/<chapter>/chapter.yaml` and list the folder in `chapters` of `src/app.yaml`.
 3. One page file per competency group with the sections of "Content structure"; list the pages in `chapter.yaml` in
-   reading order. 2 of its exercises into `selfAssessment` (skill `lernapps-explainer-self-assessment`).
+   reading order. 2 of its exercises into `selfAssessment` only while the app stays at 20 or fewer (else swap); skill
+   `lernapps-explainer-self-assessment`.
 4. New facts into `src/data/*.yaml` once, with the source checked; exercises from the patterns above.
 5. Add `topics` (page path, section id) to the catalog entry; add the page/exercise ids to "Competencies".
 6. `npx lernapps check`, then commit.
