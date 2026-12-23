@@ -124,6 +124,11 @@ blocks:
     blocks:
       - type: matching
         id: zustand-beschreibung
+        hint:
+          {
+            de: "Vergleiche Abstand und Bewegung der Teilchen in den drei Zuständen.",
+            en: "Compare the distance and motion of the particles in the three states.",
+          }
         text:
           de: Ordne jedem Zustand die passende Beschreibung im Teilchenmodell zu.
           en: Match each state with the fitting description in the particle model.
@@ -168,15 +173,15 @@ blocks:
               de: In einer Flüssigkeit berühren sich die Teilchen, können aber aneinander vorbeigleiten. Darum fließt sie.
               en: In a liquid the particles touch but can slide past each other. That is why it flows.
           - text:
-              de: Die Teilchen sitzen fest an einem Platz.
-              en: The particles sit fixed in one place.
+              de: "Die Teilchen sitzen dicht und bleiben an ihren Plätzen."
+              en: "The particles are close together and keep their places."
             correct: false
             info:
               de: Feste Plätze haben die Teilchen in einem festen Stoff, zum Beispiel in Eis. Darum behält Eis seine Form.
               en: Particles have fixed places in a solid, for example in ice. That is why ice keeps its shape.
           - text:
-              de: Die Teilchen sind weit auseinander.
-              en: The particles are far apart.
+              de: "Die Teilchen sind weit auseinander und fliegen durcheinander."
+              en: "The particles are far apart and fly around freely."
             correct: false
             info:
               de: Weit auseinander sind die Teilchen in einem Gas, zum Beispiel in Wasserdampf.
@@ -187,6 +192,11 @@ blocks:
         links: *a1
       - type: true-false
         id: teilchen-groesser
+        hint:
+          {
+            de: "Überlege, was sich beim Erwärmen ändert: die Teilchen selbst oder ihre Bewegung?",
+            en: "Think about what changes on heating: the particles themselves or their motion?",
+          }
         text:
           de: Wenn ein Stoff erhitzt wird, werden seine Teilchen größer.
           en: When a substance is heated, its particles get bigger.

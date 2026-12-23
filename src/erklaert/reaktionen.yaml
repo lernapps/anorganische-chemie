@@ -258,8 +258,8 @@ blocks:
           en: Why does argon practically never react?
         options:
           - text:
-              de: Es hat keine Elektronen auf der äußeren Schale.
-              en: It has no electrons on the outer shell.
+              de: "Seine äußere Schale hat gar keine Elektronen mehr."
+              en: "Its outer shell holds no electrons at all."
             correct: false
             info:
               de: Argon hat 8 Außenelektronen.
@@ -272,8 +272,8 @@ blocks:
               de: Mit dieser Anordnung muss Argon nichts abgeben oder aufnehmen.
               en: With this arrangement argon does not need to give or take anything.
           - text:
-              de: Sein Kern hat keine Ladung.
-              en: Its nucleus has no charge.
+              de: "Sein Kern hat keine Ladung und zieht darum nichts an."
+              en: "Its nucleus has no charge, so it attracts nothing."
             correct: false
             info:
               de: Der Kern hat 18 Protonen und ist positiv geladen.
@@ -335,8 +335,8 @@ blocks:
           en: Magnesium and oxygen give MgO, sodium and oxygen give Na₂O. Which reason is right?
         options:
           - text:
-              de: Natrium-Atome sind größer, darum braucht man zwei davon.
-              en: Sodium atoms are bigger, so two of them are needed.
+              de: "Sauerstoff braucht 2 Elektronen. Natrium ist größer, darum nimmt man 2 davon."
+              en: "Oxygen needs 2 electrons. Sodium is bigger, so two of them are needed."
             correct: false
             info:
               de: Die Größe entscheidet nicht über die Zahl. Es geht um Elektronen.
@@ -349,8 +349,8 @@ blocks:
               de: Darum reicht ein Magnesium-Atom, aber es braucht zwei Natrium-Atome.
               en: So one magnesium atom is enough but two sodium atoms are needed.
           - text:
-              de: Sauerstoff nimmt von Natrium 2 und von Magnesium 1 Elektron.
-              en: Oxygen takes 2 electrons from sodium and 1 from magnesium.
+              de: "Sauerstoff braucht 2 Elektronen. Natrium gibt 2 ab, ein Magnesium-Atom nur 1."
+              en: "Oxygen needs 2 electrons. Sodium gives 2, a magnesium atom only 1."
             correct: false
             info:
               de: "Die Außenelektronen sagen es andersherum: Natrium hat 1, Magnesium 2."

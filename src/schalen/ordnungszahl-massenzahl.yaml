@@ -370,8 +370,8 @@
                   {
                     "text":
                       {
-                        "de": "Ein Magnesium-Atom hat ein Drittel eines Neutrons mehr.",
-                        "en": "A magnesium atom has a third of a neutron extra.",
+                        "de": "Jedes Magnesium-Atom trägt ein Drittel eines Neutrons mehr, als seine Zahl sagt.",
+                        "en": "Every magnesium atom carries a third of a neutron more than its number says.",
                       },
                     "correct": false,
                     "info":
@@ -396,8 +396,8 @@
                   {
                     "text":
                       {
-                        "de": "Die Elektronen machen den Rest der Masse aus.",
-                        "en": "The electrons make up the rest of the mass.",
+                        "de": "Die Elektronen aller Schalen machen zusammen den Rest hinter dem Komma aus.",
+                        "en": "The electrons of all the shells together make up the digits after the point.",
                       },
                     "correct": false,
                     "info":

@@ -172,6 +172,11 @@ blocks:
     blocks:
       - type: matching
         id: teilchenarten-zuordnen
+        hint:
+          {
+            de: "Achte zuerst auf eine Ladung, dann zähle die Atome.",
+            en: "Look for a charge first, then count the atoms.",
+          }
         text:
           de: Welches Teilchen ist was?
           en: Which particle is which?
@@ -236,7 +241,7 @@ blocks:
           de: Aus welchen Teilchen besteht festes Kochsalz (NaCl)?
           en: Which particles make up solid table salt (NaCl)?
         options:
-          - text: { de: Aus NaCl-Molekülen, en: NaCl molecules }
+          - text: { de: "Aus Molekülen, jedes aus Na und Cl gebaut", en: "Molecules, each made of Na and Cl" }
             correct: false
             info:
               de: Die Formel gibt hier nur das Verhältnis an. Sieh dir das Bild vom Kochsalz an.
@@ -246,7 +251,7 @@ blocks:
             info:
               de: Auf ein positives Ion kommt ein negatives. Darum ist das Salz im Ganzen ungeladen.
               en: There is one negative ion for each positive one. So the salt as a whole has no charge.
-          - text: { de: "Aus ungeladenen Atomen", en: Uncharged atoms }
+          - text: { de: "Aus Atomen, abwechselnd Na und Cl", en: "Atoms, sodium and chlorine in turn" }
             correct: false
             info:
               de: Dann gäbe es auch gelöst keine geladenen Teilchen, und die Lampe bliebe aus.
@@ -261,7 +266,11 @@ blocks:
           de: Kochsalz enthält Ionen. Warum leuchtet die Lampe bei trockenem Salz trotzdem nicht?
           en: Table salt contains ions. Why does the lamp still stay off with dry salt?
         options:
-          - text: { de: Die Ionen entstehen erst im Wasser., en: The ions are only made in water. }
+          - text:
+              {
+                de: "Die Ionen entstehen erst, wenn Wasser dazukommt.",
+                en: "The ions only form once water is added to it.",
+              }
             correct: false
             info:
               de: Die Ionen sind schon im festen Salz. Vergleiche die Szenen Kochsalz und Salzwasser.
@@ -275,7 +284,11 @@ blocks:
             info:
               de: Strom braucht geladene Teilchen, die sich bewegen können.
               en: Current needs charged particles that can move.
-          - text: { de: "Trockene Ionen haben keine Ladung.", en: Dry ions have no charge. }
+          - text:
+              {
+                de: "Trockene Ionen haben ihre Ladung ganz verloren.",
+                en: "Dry ions have lost their charge completely.",
+              }
             correct: false
             info:
               de: Ein Ion ist immer geladen. Überlege, was die Teilchen zum Leiten außer der Ladung brauchen.

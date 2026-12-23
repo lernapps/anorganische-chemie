@@ -357,7 +357,7 @@ blocks:
             en: "What is the atomic mass of {{e.name}} ({{e.symbol}})? Give it in u, rounded to one decimal place."
         answer:
           value: "round(e.masse, 1)"
-          compare: { number: { decimals: 1, tolerance: 0.05, unit: { de: u, en: u } } }
+          compare: { number: { decimals: 1, tolerance: 0.01, unit: { de: u, en: u } } }
         mistakes:
           - value: "e.nummer"
             message:

@@ -256,8 +256,8 @@
                   {
                     "text":
                       {
-                        "de": "Nach dem ersten Elektron hat der Kern mehr Protonen.",
-                        "en": "After the first electron the nucleus has more protons.",
+                        "de": "Nach dem ersten Elektron bekommt der Kern weitere Protonen und zieht stärker.",
+                        "en": "After the first electron the nucleus gains more protons and pulls harder.",
                       },
                     "correct": false,
                     "info":
@@ -269,8 +269,8 @@
                   {
                     "text":
                       {
-                        "de": "Das zweite Elektron ist schwerer als das erste.",
-                        "en": "The second electron is heavier than the first.",
+                        "de": "Das zweite Elektron ist viel schwerer als das erste und bewegt sich träger.",
+                        "en": "The second electron is much heavier than the first and moves more slowly.",
                       },
                     "correct": false,
                     "info":

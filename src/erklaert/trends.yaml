@@ -236,8 +236,8 @@ blocks:
           en: Barium stands far below magnesium in group 2. Which atom gives away an outer electron more easily?
         options:
           - text:
-              de: Magnesium, weil es kleiner ist.
-              en: Magnesium, because it is smaller.
+              de: "Magnesium, weil sein Außenelektron näher am Kern sitzt."
+              en: "Magnesium, because its outer electron is closer to the nucleus."
             correct: false
             info:
               de: Ein kleines Atom hält sein Außenelektron fester, weil es näher am Kern ist.
@@ -250,8 +250,8 @@ blocks:
               de: "Mehr Schalen: größeres Atom, schwächere Anziehung außen."
               en: "More shells: bigger atom, weaker pull outside."
           - text:
-              de: Beide gleich, weil beide zwei Außenelektronen haben.
-              en: Both alike, because both have two outer electrons.
+              de: "Beide gleich, weil beide zwei Außenelektronen nach außen geben."
+              en: "Both alike, because both have two electrons on the outer shell."
             correct: false
             info:
               de: Die Zahl der Außenelektronen ist gleich, der Abstand zum Kern aber nicht.
@@ -273,8 +273,8 @@ blocks:
           en: "Fluorine, chlorine, bromine, iodine: which one reacts least violently with sodium?"
         options:
           - text:
-              de: Fluor, weil es oben steht.
-              en: Fluorine, because it is at the top.
+              de: "Fluor, weil ein neues Elektron dort nah am Kern ankommt."
+              en: "Fluorine, because an extra electron arrives near the nucleus there."
             correct: false
             info:
               de: "Bei den Halogenen ist es umgekehrt wie bei den Alkalimetallen: Oben reagieren sie am heftigsten."
@@ -287,8 +287,8 @@ blocks:
               de: Iod hat die meisten Schalen. Der Kern zieht ein zusätzliches Elektron schwächer an.
               en: Iodine has the most shells. The nucleus pulls an extra electron more weakly.
           - text:
-              de: Alle gleich, weil alle 7 Außenelektronen haben.
-              en: All alike, because all have 7 outer electrons.
+              de: "Alle gleich, weil ihnen allen ein Elektron außen fehlt."
+              en: "All alike, because each of them lacks exactly one outer electron."
             correct: false
             info:
               de: Die Außenelektronen sind gleich viele, die Zahl der Schalen aber nicht.

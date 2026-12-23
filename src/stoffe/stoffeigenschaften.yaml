@@ -37,12 +37,12 @@ blocks:
             Drei Eigenschaften helfen beim Ordnen:
             - Der **Aggregatzustand** bei Zimmertemperatur (20 °C): fest, flüssig oder gasförmig.
             - Die **Schmelztemperatur**: Ab dieser Temperatur wird ein fester Stoff flüssig.
-            - Die **Siedetemperatur**: Ab dieser Temperatur wird ein flüssiger Stoff gasförmig.
+            - Die **Siedetemperatur**: Ab dieser Temperatur siedet ein flüssiger Stoff und wird gasförmig.
           en: |
             Three properties help to sort substances:
             - The **state of matter** at room temperature (20 °C): solid, liquid or gaseous.
             - The **melting point**: from this temperature a solid becomes liquid.
-            - The **boiling point**: from this temperature a liquid becomes gaseous.
+            - The **boiling point**: from this temperature a liquid boils and becomes a gas.
       - type: definition
         term:
           de: Schmelztemperatur

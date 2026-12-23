@@ -367,6 +367,11 @@ blocks:
                 - Li
       - type: true-false
         id: metalle-fest
+        hint:
+          {
+            de: "Gibt es unter den Metallen eine Ausnahme beim Zustand? Sieh in den Regeln nach.",
+            en: "Is there a metal with an unusual state? Check the rules.",
+          }
         text:
           de: Ein Stoff, der bei Zimmertemperatur flüssig ist, kann kein Metall sein.
           en: A substance that is liquid at room temperature cannot be a metal.
@@ -412,6 +417,11 @@ blocks:
             url: { de: "https://de.wikipedia.org/wiki/Metalle", en: "https://en.wikipedia.org/wiki/Metal" }
       - type: true-false
         id: bor-halbmetall
+        hint:
+          {
+            de: "Suche Bor auf der Karte und lies die Art im Satz darunter.",
+            en: "Find boron on the map and read its kind in the sentence below.",
+          }
         text:
           de: Silicium glänzt wie ein Metall. Deshalb ist es auf der Karte als Metall gefärbt.
           en: Silicon shines like a metal. That is why the map colours it as a metal.

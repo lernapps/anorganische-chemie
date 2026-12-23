@@ -6,6 +6,9 @@ description:
   de: Zwei Dinge aus früheren Themen, die du in diesem Kapitel brauchst.
   en: Two things from earlier topics that you need in this chapter.
 recap: [chemie/elemente-und-verbindungen, chemie/massenerhaltung]
+recapTitles:
+  chemie/elemente-und-verbindungen: { de: Elemente und Verbindungen, en: Elements and compounds }
+  chemie/massenerhaltung: { de: Gesetz der Massenerhaltung, en: Law of conservation of mass }
 blocks:
   - type: text
     text:

@@ -275,7 +275,7 @@ blocks:
 
             Bei den Gruppen 1 und 2 ist die Gruppennummer gleich der Zahl der Außenelektronen. Bei den Gruppen 13 bis 18 ziehst du 10 ab. Ausnahme: **Helium** steht in Gruppe 18, hat aber nur 2 Außenelektronen. Seine einzige Schale ist damit voll, wie bei den anderen Edelgasen die äußere Schale.
           en: |-
-            - **Column = main group:** the atoms have the same number of **outer electrons**. Outer electrons are the electrons on the outermost shell.
+            - **Column = main group:** the atoms have the same number of **outer electrons**. "Electrons are tiny, negatively charged particles around the middle of every atom. They are arranged in shells, like layers. Outer electrons are the electrons on the outermost shell."
             - **Row = period:** the atoms have the same number of **shells**.
 
             For groups 1 and 2 the group number equals the number of outer electrons. For groups 13 to 18 you subtract 10. Exception: **helium** stands in group 18 but has only 2 outer electrons. Its only shell is full with them, like the outer shell of the other noble gases.
@@ -377,8 +377,8 @@ blocks:
           en: Helium has 2 outer electrons. Why is it still with the noble gases in group 18 and not in group 2?
         options:
           - text:
-              de: Es hat zwei Schalen wie die Edelgase.
-              en: It has two shells like the noble gases.
+              de: "Es hat zwei Elektronen, und die Edelgase haben gerade Zahlen."
+              en: "It has two electrons, and noble gases have even numbers."
             correct: false
             info:
               de: Helium hat nur eine Schale, die K-Schale.
@@ -391,8 +391,8 @@ blocks:
               de: Die K-Schale fasst nur 2 Elektronen. Eine volle äußere Schale macht Atome träge.
               en: The K shell holds only 2 electrons. A full outer shell makes atoms unreactive.
           - text:
-              de: Es ist schwerer als Beryllium.
-              en: It is heavier than beryllium.
+              de: "Seine Masse ist kleiner, darum verhält es sich wie ein Gas."
+              en: "Its mass is smaller, so it behaves like a gas does."
             correct: false
             info:
               de: Helium ist leichter als Beryllium. Die Masse bestimmt die Gruppe nicht.
@@ -416,8 +416,8 @@ blocks:
           en: Rubidium stands below potassium in the column. What do you predict when it is put into water?
         options:
           - text:
-              de: Es reagiert gar nicht.
-              en: It does not react at all.
+              de: "Es reagiert überhaupt nicht mit Wasser."
+              en: "It does not react with water at all, ever."
             correct: false
             info:
               de: Rubidium hat wie Lithium bis Kalium ein Außenelektron. Es reagiert also auch.
@@ -430,8 +430,8 @@ blocks:
               de: Es hat eine Schale mehr. Sein Außenelektron geht noch leichter weg.
               en: It has one more shell. Its outer electron leaves even more easily.
           - text:
-              de: Es reagiert ruhiger als Lithium.
-              en: It reacts more calmly than lithium.
+              de: "Es reagiert viel ruhiger als Lithium."
+              en: "It reacts much more calmly than lithium."
             correct: false
             info:
               de: In der Spalte wird es nach unten heftiger, nicht ruhiger.

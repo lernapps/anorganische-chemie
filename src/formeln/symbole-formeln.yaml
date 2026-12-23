@@ -212,23 +212,28 @@ blocks:
             en: Every element has exactly one symbol.
       - type: number
         id: atome-ammoniak
+        hint:
+          {
+            de: "Ein Index gilt nur für das Symbol direkt davor.",
+            en: "An index applies only to the symbol right before it.",
+          }
         text:
-          de: Wie viele Wasserstoffatome hat ein Teilchen Ammoniak mit der Formel NH₃?
-          en: How many hydrogen atoms does one particle of ammonia with the formula NH₃ have?
-        answer: 3
+          de: "Wie viele Wasserstoffatome hat ein Teilchen Ethanol mit der Formel C₂H₆O?"
+          en: "How many hydrogen atoms does one particle of ethanol with the formula C₂H₆O have?"
+        answer: 6
         tolerance: 0
         mistakes:
           - answer: 1
             message:
-              de: Das N steht für Stickstoff. Der Index 3 hinter dem H sagt, dass es 3 Wasserstoffatome sind.
-              en: The N stands for nitrogen. The index 3 after the H says there are 3 hydrogen atoms.
-          - answer: 4
+              de: "Das ist die Zahl der O-Atome. Gefragt ist der Index hinter dem H."
+              en: "That is the number of O atoms. The question asks for the index after the H."
+          - answer: 9
             message:
-              de: Du hast alle Atome gezählt. Gefragt sind nur die Wasserstoffatome.
+              de: "Du hast alle Atome gezählt. Gefragt sind nur die Wasserstoffatome."
               en: You counted all atoms. The question asks only for the hydrogen atoms.
         explanation:
-          de: Der Index 3 steht hinter dem H. Er gilt nur für das H, also sind es 3 Wasserstoffatome und 1 Stickstoffatom.
-          en: The index 3 is after the H. It applies only to the H, so there are 3 hydrogen atoms and 1 nitrogen atom.
+          de: "Der Index 6 steht hinter dem H. Er gilt nur für das H, also sind es 6 Wasserstoffatome."
+          en: "The index 6 is after the H. It applies only to the H, so there are 6 hydrogen atoms."
         links:
           - title:
               de: Chemisches Element (Wikipedia)
@@ -236,19 +241,24 @@ blocks:
             url: https://de.wikipedia.org/wiki/Chemisches_Element
       - type: number
         id: atome-methan
+        hint:
+          {
+            de: "Zähle jedes Symbol so oft, wie sein Index sagt. Ohne Index zählt es einmal.",
+            en: "Count each symbol as often as its index says. Without an index it counts once.",
+          }
         text:
-          de: Wie viele Atome hat ein Methanmolekül CH₄ insgesamt?
-          en: How many atoms does a methane molecule CH₄ have in total?
-        answer: 5
+          de: "Wie viele Atome hat ein Molekül Schwefelsäure H₂SO₄ insgesamt?"
+          en: "How many atoms does one molecule of sulfuric acid H₂SO₄ have in total?"
+        answer: 7
         tolerance: 0
         mistakes:
-          - answer: 4
+          - answer: 6
             message:
-              de: Du hast das Kohlenstoffatom vergessen. Das C ohne Index zählt als 1 Atom.
-              en: You forgot the carbon atom. The C without an index counts as 1 atom.
+              de: "Du hast das S vergessen. Ein Symbol ohne Index zählt als 1 Atom."
+              en: "You forgot the S. A symbol without an index counts as 1 atom."
         explanation:
-          de: 1 Kohlenstoffatom und 4 Wasserstoffatome sind zusammen 5 Atome.
-          en: 1 carbon atom and 4 hydrogen atoms make 5 atoms together.
+          de: "2 H-Atome, 1 S-Atom und 4 O-Atome sind zusammen 7 Atome."
+          en: "2 H atoms, 1 S atom and 4 O atoms make 7 atoms together."
         links:
           - title:
               de: Chemisches Element (Wikipedia)
@@ -257,10 +267,10 @@ blocks:
       - type: single-choice
         id: co-oder-co
         text:
-          de: Was bedeutet die Schreibweise Co?
-          en: What does the notation Co mean?
+          de: "Was bedeutet die Schreibweise Cs?"
+          en: "What does the notation Cs mean?"
         options:
-          - text: { de: "Ein Atom des Elements Cobalt.", en: "An atom of the element cobalt." }
+          - text: { de: "Ein Atom des Elements Caesium.", en: "An atom of the element caesium." }
             correct: true
             info:
               de: Ein großer und ein kleiner Buchstabe bilden ein einziges Symbol.
@@ -280,14 +290,19 @@ blocks:
               de: Eine Zahl für die Anzahl steht als kleine Zahl hinter dem Symbol, nicht als Buchstabe.
               en: A number for the count is written as a small number after the symbol, not as a letter.
         explanation:
-          de: Co ist ein Symbol, CO sind zwei.
-          en: Co is one symbol, CO is two.
+          de: "Cs ist ein Symbol, CS wären zwei."
+          en: "Cs is one symbol, CS would be two."
         links:
           - title: { de: Elementsymbol (Wikipedia), en: Chemical symbol (Wikipedia) }
             url:
               { de: "https://de.wikipedia.org/wiki/Elementsymbol", en: "https://en.wikipedia.org/wiki/Chemical_symbol" }
       - type: number
         id: elemente-zaehlen
+        hint:
+          {
+            de: "Jeder Großbuchstabe beginnt ein neues Symbol. Zähle die Sorten, nicht die Atome.",
+            en: "Every capital letter starts a new symbol. Count the kinds, not the atoms.",
+          }
         text:
           de: Natron hat die Formel NaHCO₃. Wie viele verschiedene Elemente stecken darin?
           en: Baking soda has the formula NaHCO₃. How many different elements are in it?

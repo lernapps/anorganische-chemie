@@ -17,9 +17,9 @@ blocks:
       - type: text
         text:
           de: |
-            Elemente in derselben Spalte verhalten sich ähnlich. Der Grund liegt in ihren Atomen: Sie haben gleich viele **Außenelektronen**. Außenelektronen sind die Elektronen auf der äußersten Schale. Natrium hat die Schalen 2, 8, 1, also genau ein Außenelektron.
+            Elemente in derselben Spalte verhalten sich ähnlich. Der Grund liegt in ihren Atomen: Sie haben gleich viele **Außenelektronen**. Elektronen sind winzige, negativ geladene Teilchen in der Hülle jedes Atoms. Sie sind auf Schalen verteilt, wie Lagen um die Mitte. Außenelektronen sind die Elektronen auf der äußersten Schale. Natrium hat die Schalen 2, 8, 1, also genau ein Außenelektron.
           en: |
-            Elements in the same column behave alike. The reason lies in their atoms: they have the same number of **outer electrons**. Outer electrons are the electrons on the outermost shell. Sodium has the shells 2, 8, 1, so exactly one outer electron.
+            Elements in the same column behave alike. The reason lies in their atoms: they have the same number of **outer electrons**. Electrons are tiny, negatively charged particles around the middle of every atom. They are arranged in shells, like layers. Outer electrons are the electrons on the outermost shell. Sodium has the shells 2, 8, 1, so exactly one outer electron.
   - type: section
     id: entdecken
     title:
@@ -320,15 +320,15 @@ blocks:
     blocks:
       - type: example
         title:
-          de: Chlor
-          en: Chlorine
+          de: Aluminium
+          en: Aluminium
         blocks:
           - type: text
             text:
               de: |
-                Chlor steht in Gruppe 17, also in Hauptgruppe VII. Seine Elektronen sitzen auf den Schalen 2, 8 und 7: Außen sind es 7, genau die Nummer der Hauptgruppe.
+                Aluminium steht in Gruppe 13, also in Hauptgruppe III. Seine Elektronen sitzen auf den Schalen 2, 8 und 3: Außen sind es 3, genau die Nummer der Hauptgruppe.
               en: |
-                Chlorine is in group 17, so in main group VII. Its electrons sit on shells 2, 8 and 7: on the outside there are 7, exactly the number of the main group.
+                Aluminium is in group 13, so in main group III. Its electrons sit on shells 2, 8 and 3: on the outside there are 3, exactly the number of the main group.
   - type: section
     id: uebung
     title:

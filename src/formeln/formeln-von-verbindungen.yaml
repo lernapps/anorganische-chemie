@@ -173,6 +173,11 @@ blocks:
           en: First count the atoms in one NH₃ particle. How many such particles are there?
       - type: matching
         id: schreibweisen-deuten
+        hint:
+          {
+            de: "Eine Zahl vorne zählt Teilchen, eine kleine Zahl unten zählt Atome in einem Teilchen.",
+            en: "A number in front counts particles, a small number below counts atoms in one particle.",
+          }
         text:
           de: Ordne jeder Schreibweise zu, was sie bedeutet.
           en: Match each notation with its meaning.

@@ -69,7 +69,7 @@ blocks:
                   en: "The charcoal is heated from outside and glows. The balloon blows up.",
                 }
               inhalt: { feststoff: schwarz, glut: true }
-              stand: { ballon: prall }
+              stand: { waage: 121.5, ballon: prall }
             - satz:
                 {
                   de: "Nach dem Abkühlen: Die Kohle ist verschwunden. Der Ballon ist wieder schlaff. Die Waage zeigt 121,5 g.",
@@ -101,14 +101,14 @@ blocks:
       - type: text
         text:
           de: |
-            John Dalton beschrieb um 1808 ein Atommodell. Es macht aus den Teilchen des [Teilchenmodells](/teilchen/teilchenmodell/) Atome:
+            John Dalton beschrieb um 1808 ein Atommodell. Es macht aus den Teilchen des [Teilchenmodells](/teilchen/teilchenmodell/), also aus den winzigen Teilchen, aus denen jeder Stoff besteht, Atome:
 
             1. Jeder Stoff besteht aus kleinsten Kugeln, den **Atomen**.
             2. Alle Atome eines Elements sind gleich. Atome verschiedener Elemente sind verschieden, zum Beispiel verschieden schwer.
             3. Atome werden bei Reaktionen nicht erzeugt und nicht vernichtet.
             4. Bei einer Reaktion werden die Atome nur neu gruppiert.
           en: |
-            John Dalton described an atomic model around 1808. It turns the particles of the [particle model](/teilchen/teilchenmodell/) into atoms:
+            John Dalton described an atomic model around 1808. It turns the particles of the [particle model](/teilchen/teilchenmodell/), the tiny particles every substance consists of, into atoms:
 
             1. Every substance consists of tiny balls, the **atoms**.
             2. All atoms of one element are alike. Atoms of different elements differ, for example in mass.
@@ -294,6 +294,11 @@ blocks:
           en: Can anything get out of the flask or into it?
       - type: true-false
         id: neue-atome
+        hint:
+          {
+            de: "Lies, was nach Daltons Modell bei einer Reaktion mit den Atomen passiert.",
+            en: "Read what happens to atoms in a reaction according to Dalton's model.",
+          }
         text:
           de: "Nach Dalton entstehen bei der Reaktion von Kohle mit Sauerstoff neue Atome, die es vorher nicht gab."
           en: "According to Dalton new atoms that did not exist before are formed when charcoal reacts with oxygen."
