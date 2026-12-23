@@ -1,0 +1,369 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Reaktionen vorhersagen
+  en: Predicting reactions
+description:
+  de: Die Außenelektronen verraten, welche Ionen ein Atom bildet.
+  en: The outer electrons tell which ions an atom forms.
+competencies:
+  - reaktionen-mit-atommodell-vorhersagen
+blocks:
+  - type: section
+    id: warum
+    title:
+      de: Warum
+      en: Why
+    blocks:
+      - type: text
+        text:
+          de:
+            Die Edelgase Neon und Argon reagieren fast nie. Natrium und Chlor reagieren dagegen heftig. Was unterscheidet
+            sie? Schau zuerst, was passiert.
+          en: The noble gases neon and argon almost never react. Sodium and chlorine, however, react violently. What
+            is the difference? First look at what happens.
+  - type: section
+    id: versuch
+    title:
+      de: Versuch
+      en: Experiment
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Ebene: Stoff.**
+
+            **Das siehst du:** Eine Lehrkraft bringt Natrium und Chlor zusammen. Das geht nur im Abzug. Du machst den Versuch nicht selbst.
+
+            **Das bedienst du:** Tippe auf „Nächster Schritt“. Überlege vorher: Was wird aus dem silbrigen Metall und dem gelbgrünen Gas?
+          en: |-
+            **Level: substance.**
+
+            **What you see:** a teacher brings sodium and chlorine together. This works only in a fume cupboard. You do not do it yourself.
+
+            **What you can do:** tap “Next step”. Think first: what becomes of the silvery metal and the yellow-green gas?
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: erlenmeyerkolben
+          geraete: []
+          sicherheit:
+            - schutzbrille
+            - abzug
+            - ghs02
+            - ghs03
+            - ghs05
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+              abzug:
+                de: "Abzug: Chlor kann beim Einatmen töten"
+                en: "Fume cupboard: chlorine can kill if breathed in"
+              ghs02:
+                de: Natrium bildet mit Wasser brennbare Gase
+                en: Sodium forms flammable gases with water
+              ghs03:
+                de: Chlor kann Brände verstärken
+                en: Chlorine can intensify fire
+              ghs05:
+                de: Natrium verätzt Haut und Augen
+                en: Sodium burns skin and eyes
+          schritte:
+            - satz:
+                de: Am Boden liegt ein Stück Natrium, ein silbriges Metall. Darüber ist Chlor, ein gelbgrünes Gas.
+                en: A piece of sodium, a silvery metal, lies at the bottom. Above it is chlorine, a yellow-green gas.
+              inhalt:
+                feststoff: grau
+              stand: {}
+            - satz:
+                de: Das erhitzte Natrium leuchtet hell orange auf.
+                en: The heated sodium flares up bright orange.
+              inhalt:
+                feststoff: grau
+                glut: true
+              stand: {}
+            - satz:
+                de: "Es bleibt ein weißer Feststoff zurück: Natriumchlorid, das ist Kochsalz."
+                en: "A white solid is left: sodium chloride, which is table salt."
+              inhalt:
+                feststoff: weiss
+              stand: {}
+        nojs:
+          de: "Versuch (nur durch die Lehrkraft im Abzug): Erhitztes Natrium leuchtet in gelbgrünem Chlorgas hell orange
+            auf. Übrig bleibt weißes Natriumchlorid."
+          en: "Experiment (teacher only, in a fume cupboard): heated sodium flares up bright orange in yellow-green
+            chlorine gas. White sodium chloride is left."
+      - type: text
+        text:
+          de: "**So erklärst du es:** Natrium-Atome haben ein Außenelektron, Chlor-Atome sieben. Jedes Natrium-Atom
+            gibt sein Außenelektron an ein Chlor-Atom ab. Danach hat jedes Teilchen eine volle äußere Schale wie ein
+            Edelgas. Ein Teilchen mit elektrischer Ladung heißt **Ion**: Es entstehen Na⁺ und Cl⁻. Die entgegengesetzten
+            Ladungen ziehen sich an und bilden das Salz."
+          en: "**How to explain it:** sodium atoms have one outer electron, chlorine atoms seven. Each sodium atom hands
+            its outer electron to a chlorine atom. Then each particle has a full outer shell like a noble gas. A particle
+            with an electric charge is called an **ion**: Na⁺ and Cl⁻ form. The opposite charges attract and form the
+            salt."
+      - type: figure
+        image: images/erklaert-natrium-chlor.svg
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: MIT
+        alt:
+          de: "Oben: ein Natrium-Atom mit den Schalen 2, 8, 1 und ein Chlor-Atom mit 2, 8, 7. Ein Elektron geht von
+            Natrium zu Chlor. Unten: das Natrium-Ion mit 2, 8 und das Chlorid-Ion mit 2, 8, 8."
+          en:
+            "Top: a sodium atom with the shells 2, 8, 1 and a chlorine atom with 2, 8, 7. One electron goes from sodium
+            to chlorine. Bottom: the sodium ion with 2, 8 and the chloride ion with 2, 8, 8."
+        caption:
+          de: "Ebene: Teilchen. Der weiße Punkt ist das Elektron, das vom Natrium kam."
+          en: "Level: particle. The white dot is the electron that came from sodium."
+  - type: section
+    id: regel
+    title:
+      de: Regel
+      en: Rule
+    blocks:
+      - type: definition
+        term:
+          de: Edelgasregel
+          en: Noble gas rule
+        explanation:
+          de:
+            Atome der Hauptgruppen werden in Verbindungen oft zu Teilchen mit so vielen Außenelektronen wie ein Edelgas,
+            meist 8, bei Helium 2.
+          en: Atoms of the main groups often become particles in compounds with as many outer electrons as a noble gas,
+            mostly 8, for helium 2.
+      - type: text
+        text:
+          de: |-
+            - Atome mit **1 bis 3** Außenelektronen (Metalle) geben diese meist **ab**. Sie werden positiv: Die Zahl der abgegebenen Elektronen ist die Ladung.
+            - Atome mit **5 bis 7** Außenelektronen (Nichtmetalle) nehmen meist welche **auf**, bis 8 erreicht sind. Sie werden negativ.
+            - Edelgase haben schon eine volle äußere Schale. Sie reagieren kaum.
+
+            Die Regel ist eine Faustregel. Bei 4 Außenelektronen, etwa bei Kohlenstoff, teilen Atome Elektronen meist.
+          en: |-
+            - Atoms with **1 to 3** outer electrons (metals) usually **give them away**. They become positive: the number of electrons given is the charge.
+            - Atoms with **5 to 7** outer electrons (non-metals) usually **take** some until there are 8. They become negative.
+            - Noble gases already have a full outer shell. They hardly react.
+
+            The rule is a rule of thumb. With 4 outer electrons, as in carbon, atoms usually share electrons.
+  - type: section
+    id: beispiel
+    title:
+      de: Beispiel
+      en: Example
+    blocks:
+      - type: example
+        title:
+          de: Calcium und Chlor
+          en: Calcium and chlorine
+        blocks:
+          - type: text
+            text:
+              de: Calcium hat 2 Außenelektronen. Es gibt beide ab und wird zu Ca²⁺. Ein Chlor-Atom nimmt nur 1 Elektron
+                auf. Also braucht es **zwei** Chlor-Atome. Es entstehen Ca²⁺ und zwei Cl⁻, das Salz hat die Formel CaCl₂.
+              en:
+                Calcium has 2 outer electrons. It gives both away and becomes Ca²⁺. A chlorine atom takes only 1 electron.
+                So **two** chlorine atoms are needed. Ca²⁺ and two Cl⁻ form, and the salt has the formula CaCl₂.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: ionenladung
+        practice:
+          de: "Sage die Ladung des Ions voraus, mit immer neuen Atomen:"
+          en: "Predict the charge of the ion, with new atoms every time:"
+        given:
+          e:
+            pick: 1
+            from:
+              data: ionen
+        task:
+          text:
+            de: Welche Ladung hat das Ion, das ein {{e.name}}-Atom nach der Edelgasregel bildet? Schreibe die Zahl mit
+              + oder −.
+            en: Which charge has the ion that a {{e.name}} atom forms by the noble gas rule? Write the number with +
+              or −.
+        answer:
+          value: e.ladung
+          compare: number
+        mistakes:
+          - value: 0 - e.ladung
+            message:
+              de: "Das Vorzeichen stimmt nicht. Elektronen sind negativ: Abgeben macht positiv, Aufnehmen macht negativ."
+              en: "The sign is wrong. Electrons are negative: giving makes positive, taking makes negative."
+        hint:
+          de: "Überlege zuerst: Wie viele Außenelektronen hat das Atom? Ist es kürzer, sie abzugeben oder bis 8 aufzufüllen?"
+          en: "First think: how many outer electrons does the atom have? Is it shorter to give them away or to fill
+            up to 8?"
+      - type: single-choice
+        id: kalium-brom
+        text:
+          de: Kalium steht in Gruppe 1, Brom in Gruppe 17. Was sagst du voraus, wenn beide reagieren?
+          en: Potassium is in group 1, bromine in group 17. What do you predict when they react?
+        options:
+          - text:
+              de: Ein Salz aus zwei K⁺ und einem Br⁻, Formel K₂Br.
+              en: A salt of two K⁺ and one Br⁻, formula K₂Br.
+            correct: false
+            info:
+              de: Ein Brom-Atom nimmt nur ein Elektron auf, und Kalium gibt nur eins ab.
+              en: A bromine atom takes only one electron, and potassium gives away only one.
+          - text:
+              de: Ein Salz aus K⁺ und Br⁻, Formel KBr.
+              en: A salt of K⁺ and Br⁻, formula KBr.
+            correct: true
+            info:
+              de: Ein Elektron wechselt von Kalium zu Brom. Beide haben dann 8 außen.
+              en: One electron moves from potassium to bromine. Both then have 8 outside.
+          - text:
+              de: Gar nichts, beide sind wie Edelgase.
+              en: Nothing at all, both are like noble gases.
+            correct: false
+            info:
+              de: Kalium hat 1 Außenelektron, Brom 7. Keine der äußeren Schalen ist voll.
+              en: Potassium has 1 outer electron, bromine 7. Neither outer shell is full.
+        explanation:
+          de: Metall gibt ab, Nichtmetall nimmt auf, bis beide wie ein Edelgas gebaut sind.
+          en: The metal gives, the non-metal takes, until both are built like a noble gas.
+        links:
+          - title:
+              de: Edelgasregel (Wikipedia)
+              en: Octet rule (Wikipedia)
+            url:
+              de: https://de.wikipedia.org/wiki/Edelgasregel
+              en: https://en.wikipedia.org/wiki/Octet_rule
+      - type: single-choice
+        id: edelgas-traege
+        text:
+          de: Warum reagiert Argon so gut wie nie?
+          en: Why does argon practically never react?
+        options:
+          - text:
+              de: Es hat keine Elektronen auf der äußeren Schale.
+              en: It has no electrons on the outer shell.
+            correct: false
+            info:
+              de: Argon hat 8 Außenelektronen.
+              en: Argon has 8 outer electrons.
+          - text:
+              de: Seine äußere Schale ist schon mit 8 Elektronen besetzt.
+              en: Its outer shell already holds 8 electrons.
+            correct: true
+            info:
+              de: Mit dieser Anordnung muss Argon nichts abgeben oder aufnehmen.
+              en: With this arrangement argon does not need to give or take anything.
+          - text:
+              de: Sein Kern hat keine Ladung.
+              en: Its nucleus has no charge.
+            correct: false
+            info:
+              de: Der Kern hat 18 Protonen und ist positiv geladen.
+              en: The nucleus has 18 protons and is positively charged.
+        explanation:
+          de: Edelgase haben schon die Anordnung, die andere Atome durch Reaktionen erreichen.
+          en: Noble gases already have the arrangement that other atoms reach by reacting.
+        links:
+          - title:
+              de: Edelgasregel (Wikipedia)
+              en: Octet rule (Wikipedia)
+            url:
+              de: https://de.wikipedia.org/wiki/Edelgasregel
+              en: https://en.wikipedia.org/wiki/Octet_rule
+      - type: generated
+        id: salz-verhaeltnis
+        practice:
+          de: "Sage die Zusammensetzung eines Salzes voraus, mit immer neuen Stoffpaaren:"
+          en: "Predict the make-up of a salt, with new pairs of substances every time:"
+        given:
+          m:
+            pick: 1
+            from:
+              data: metallionen
+          n:
+            pick: 1
+            from:
+              data: ionen
+        where:
+          - n.ladung < 0
+          - m.ladung != 0 - n.ladung
+        task:
+          text:
+            de: "{{m.name}} reagiert mit {{n.name}} zu einem Salz. Wie viele Ionen von {{n.name}} kommen darin auf 6
+              Ionen von {{m.name}}? Bestimme zuerst beide Ladungen."
+            en: "{{m.name}} reacts with {{n.name}} to a salt. In it, how many {{n.name}} ions go with 6 {{m.name}} ions?
+              First find both charges."
+        answer:
+          value: 6 * m.ladung / (0 - n.ladung)
+          compare: number
+        mistakes:
+          - value: 6 * (0 - n.ladung) / m.ladung
+            message:
+              de: "Du hast die Ladungen vertauscht. Prüfe: Die positiven Ladungen müssen zusammen so groß sein wie die
+                negativen."
+              en:
+                "You swapped the charges. Check: all the positive charges together must be as large as all the negative
+                ones."
+        hint:
+          de: Rechne aus, wie viel positive Ladung 6 Metall-Ionen zusammen haben. Wie viele Nichtmetall-Ionen braucht
+            man, um sie auszugleichen?
+          en:
+            Work out how much positive charge 6 metal ions have together. How many non-metal ions are needed to balance
+            it?
+      - type: single-choice
+        id: oxid-begruenden
+        text:
+          de: Aus Magnesium und Sauerstoff entsteht MgO, aus Natrium und Sauerstoff Na₂O. Welche Begründung stimmt?
+          en: Magnesium and oxygen give MgO, sodium and oxygen give Na₂O. Which reason is right?
+        options:
+          - text:
+              de: Natrium-Atome sind größer, darum braucht man zwei davon.
+              en: Sodium atoms are bigger, so two of them are needed.
+            correct: false
+            info:
+              de: Die Größe entscheidet nicht über die Zahl. Es geht um Elektronen.
+              en: Size does not decide the number. Electrons do.
+          - text:
+              de: Sauerstoff braucht 2 Elektronen. Magnesium gibt 2 ab, ein Natrium-Atom nur 1.
+              en: Oxygen needs 2 electrons. Magnesium gives 2, a sodium atom only 1.
+            correct: true
+            info:
+              de: Darum reicht ein Magnesium-Atom, aber es braucht zwei Natrium-Atome.
+              en: So one magnesium atom is enough but two sodium atoms are needed.
+          - text:
+              de: Sauerstoff nimmt von Natrium 2 und von Magnesium 1 Elektron.
+              en: Oxygen takes 2 electrons from sodium and 1 from magnesium.
+            correct: false
+            info:
+              de: "Die Außenelektronen sagen es andersherum: Natrium hat 1, Magnesium 2."
+              en: "The outer electrons say the opposite: sodium has 1, magnesium 2."
+        explanation:
+          de: Abgegebene und aufgenommene Elektronen müssen gleich viele sein.
+          en: The electrons given and the electrons taken must be equal in number.
+        links:
+          - title:
+              de: Edelgasregel (Wikipedia)
+              en: Octet rule (Wikipedia)
+            url:
+              de: https://de.wikipedia.org/wiki/Edelgasregel
+              en: https://en.wikipedia.org/wiki/Octet_rule

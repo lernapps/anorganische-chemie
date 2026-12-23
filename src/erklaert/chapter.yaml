@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Periodensystem erklärt
+  en: The periodic table explained
+summary:
+  de: Du erklärst Zeilen und Spalten mit dem Atombau und sagst voraus, wie sich Elemente verhalten.
+  en: You explain rows and columns with the structure of atoms and predict how elements behave.
+pages:
+  - periodensystem-und-atombau
+  - trends
+  - reaktionen

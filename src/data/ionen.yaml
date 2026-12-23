@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v1.schema.json
+# Übliche Ionen einiger Hauptgruppen-Elemente: Außenelektronen des Atoms und Ladung des Ions nach der Edelgasregel
+# (https://de.wikipedia.org/wiki/Edelgasregel, am 2026-12-23 geöffnet).
+- { name: { de: Magnesium, en: Magnesium }, aussen: 2, ladung: 2 }
+- { name: { de: Calcium, en: Calcium }, aussen: 2, ladung: 2 }
+- { name: { de: Aluminium, en: Aluminium }, aussen: 3, ladung: 3 }
+- { name: { de: Stickstoff, en: Nitrogen }, aussen: 5, ladung: -3 }
+- { name: { de: Phosphor, en: Phosphorus }, aussen: 5, ladung: -3 }
+- { name: { de: Sauerstoff, en: Oxygen }, aussen: 6, ladung: -2 }
+- { name: { de: Schwefel, en: Sulfur }, aussen: 6, ladung: -2 }
+- { name: { de: Selen, en: Selenium }, aussen: 6, ladung: -2 }
+- { name: { de: Fluor, en: Fluorine }, aussen: 7, ladung: -1 }
+- { name: { de: Chlor, en: Chlorine }, aussen: 7, ladung: -1 }
+- { name: { de: Brom, en: Bromine }, aussen: 7, ladung: -1 }

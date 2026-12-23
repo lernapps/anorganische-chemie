@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v1.schema.json
+# Perioden 2 und 3 ohne Edelgase (deren Atomradius wird anders bestimmt und ist nicht vergleichbar). Ordnungszahl und
+# Zahl der Schalen wie in schalen.yaml. Trend „Atomradius nimmt in einer Periode nach rechts ab“:
+# https://en.wikipedia.org/wiki/Periodic_trends (am 2026-12-23 geöffnet).
+- { name: { de: Lithium, en: Lithium }, ordnungszahl: 3, schalen: 2 }
+- { name: { de: Beryllium, en: Beryllium }, ordnungszahl: 4, schalen: 2 }
+- { name: { de: Bor, en: Boron }, ordnungszahl: 5, schalen: 2 }
+- { name: { de: Kohlenstoff, en: Carbon }, ordnungszahl: 6, schalen: 2 }
+- { name: { de: Stickstoff, en: Nitrogen }, ordnungszahl: 7, schalen: 2 }
+- { name: { de: Sauerstoff, en: Oxygen }, ordnungszahl: 8, schalen: 2 }
+- { name: { de: Fluor, en: Fluorine }, ordnungszahl: 9, schalen: 2 }
+- { name: { de: Natrium, en: Sodium }, ordnungszahl: 11, schalen: 3 }
+- { name: { de: Magnesium, en: Magnesium }, ordnungszahl: 12, schalen: 3 }
+- { name: { de: Aluminium, en: Aluminium }, ordnungszahl: 13, schalen: 3 }
+- { name: { de: Silicium, en: Silicon }, ordnungszahl: 14, schalen: 3 }
+- { name: { de: Phosphor, en: Phosphorus }, ordnungszahl: 15, schalen: 3 }
+- { name: { de: Schwefel, en: Sulfur }, ordnungszahl: 16, schalen: 3 }
+- { name: { de: Chlor, en: Chlorine }, ordnungszahl: 17, schalen: 3 }

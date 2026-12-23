@@ -1,0 +1,353 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Trends im Periodensystem
+  en: Trends in the periodic table
+description:
+  de: Größe, Ionisierungsenergie und Metalleigenschaften ändern sich in Zeilen und Spalten.
+  en: Size, ionisation energy and metal properties change along rows and columns.
+competencies:
+  - eigenschaften-im-periodensystem
+blocks:
+  - type: section
+    id: warum
+    title:
+      de: Warum
+      en: Why
+    blocks:
+      - type: text
+        text:
+          de:
+            Lithium, Natrium und Kalium haben alle ein Außenelektron. Trotzdem reagiert Kalium viel heftiger als Lithium.
+            Also muss sich noch etwas ändern. Wer diese Änderungen kennt, kann auch Elemente einschätzen, die nie gezeigt
+            wurden.
+          en: Lithium, sodium and potassium all have one outer electron. Still, potassium reacts much more violently
+            than lithium. So something else must change. If you know these changes, you can judge elements that were
+            never shown to you.
+  - type: section
+    id: entdecken
+    title:
+      de: Pfeile auf der Karte
+      en: Arrows on the map
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Ebene: Teilchen.**
+
+            **Das siehst du:** die Karte mit zwei Pfeilen. Ein Pfeil zeigt nach rechts, einer nach unten. Darüber steht, was sich in diese Richtung ändert.
+
+            **Das bedienst du:** Wähle eine Eigenschaft. Überlege zuerst selbst, was passiert, und lies dann nach.
+          en: |-
+            **Level: particle.**
+
+            **What you see:** the map with two arrows. One arrow points to the right, one downwards. Above it says what changes in that direction.
+
+            **What you can do:** choose a property. First think yourself what happens, then read.
+      - type: vue-component
+        component: PeriodensystemAnzeige
+        props:
+          elemente:
+            data: elemente
+          sichten:
+            - art
+          nebengruppen: aus
+          pfeile:
+            - name:
+                de: Größe des Atoms
+                en: Size of the atom
+              rechts:
+                de: "Nach rechts: Die Atome werden kleiner."
+                en: "To the right: the atoms get smaller."
+              unten:
+                de: "Nach unten: Die Atome werden größer."
+                en: "Downwards: the atoms get bigger."
+            - name:
+                de: Ionisierungsenergie
+                en: Ionisation energy
+              rechts:
+                de: "Nach rechts: Es kostet meist mehr Energie, ein Elektron zu entfernen."
+                en: "To the right: removing an electron mostly takes more energy."
+              unten:
+                de: "Nach unten: Es kostet weniger Energie."
+                en: "Downwards: it takes less energy."
+            - name:
+                de: Metalleigenschaften
+                en: Metal properties
+              rechts:
+                de: "Nach rechts: Die Metalleigenschaften nehmen ab."
+                en: "To the right: the metal properties decrease."
+              unten:
+                de: "Nach unten: Die Metalleigenschaften nehmen zu."
+                en: "Downwards: the metal properties increase."
+          texte:
+            tafel:
+              de: Periodensystem der Hauptgruppen. Wähle ein Element.
+              en: Periodic table of the main groups. Choose an element.
+            hinweis:
+              de: Tippe auf ein Element.
+              en: Tap an element.
+            nummer:
+              de: Ordnungszahl
+              en: atomic number
+            periode:
+              de: "{n}. Periode"
+              en: period {n}
+            hauptgruppe:
+              de: "{n}. Hauptgruppe (Gruppe {g})"
+              en: main group {n} (group {g})
+            nebengruppe:
+              de: Nebengruppe
+              en: transition group
+            ohne:
+              de: nicht angegeben
+              en: not given
+            komma:
+              de: ","
+              en: .
+            metall:
+              de: Metall
+              en: metal
+            nichtmetall:
+              de: Nichtmetall
+              en: non-metal
+            grenzfall:
+              de: Grenzfall
+              en: borderline case
+            unbekannt:
+              de: nicht erforscht
+              en: not researched
+            pfeilFrage:
+              de: Eigenschaft
+              en: Property
+        nojs:
+          de:
+            "Nach rechts in einer Periode: Die Atome werden kleiner, die Ionisierungsenergie steigt meist, die Metalleigenschaften
+            nehmen ab. Nach unten in einer Gruppe: Die Atome werden größer, die Ionisierungsenergie sinkt, die Metalleigenschaften
+            nehmen zu."
+          en: "To the right in a period: the atoms get smaller, the ionisation energy mostly rises, the metal properties
+            decrease. Downwards in a group: the atoms get bigger, the ionisation energy falls, the metal properties
+            increase."
+  - type: section
+    id: regel
+    title:
+      de: Regel
+      en: Rule
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Nach rechts** bleibt die Zahl der Schalen gleich. Der Kern hat aber mehr Protonen und zieht die Elektronen stärker an. Darum wird das Atom kleiner und hält seine Elektronen fester.
+
+            **Nach unten** kommt eine Schale dazu. Das Außenelektron ist weiter vom Kern entfernt. Die inneren Elektronen schirmen den Kern ab. Darum wird das Atom größer und gibt das Außenelektron leichter ab.
+          en: |-
+            **To the right** the number of shells stays the same. But the nucleus has more protons and pulls the electrons more strongly. So the atom gets smaller and holds its electrons more firmly.
+
+            **Downwards** a shell is added. The outer electron is further from the nucleus. The inner electrons shield the nucleus. So the atom gets bigger and gives away the outer electron more easily.
+      - type: figure
+        image: images/schalen-erste-ionisierung.svg
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: MIT
+        alt:
+          de: Säulendiagramm der ersten Ionisierungsenergie der Elemente 1 bis 20. Am höchsten sind Helium, Neon und
+            Argon, am niedrigsten Lithium, Natrium und Kalium.
+          en: Bar chart of the first ionisation energy of the elements 1 to 20. Helium, neon and argon are highest,
+            lithium, sodium and potassium lowest.
+        caption:
+          de: "Prüfe deine Vorhersage: In einer Zeile steigen die Säulen meist an. Es gibt kleine Ausnahmen. Von Li
+            zu Na zu K sinken sie."
+          en: "Check your prediction: within a row the bars mostly rise. There are small exceptions. From Li to Na to
+            K they fall."
+      - type: text
+        text:
+          de: "Metalle geben Elektronen ab, Nichtmetalle nehmen welche auf. Darum reagieren die Alkalimetalle nach unten
+            **heftiger**. Die Halogene, also die Elemente in Gruppe 17, sind Nichtmetalle: Sie reagieren nach unten
+            **weniger heftig**, weil ein weiteres Elektron weiter vom Kern entfernt ankommt."
+          en: "Metals give electrons away, non-metals take them. So the alkali metals react **more violently** going
+            down. The halogens, the elements in group 17, are non-metals: they react **less violently** going down,
+            because an extra electron arrives further from the nucleus."
+  - type: section
+    id: beispiel
+    title:
+      de: Beispiel
+      en: Example
+    blocks:
+      - type: example
+        title:
+          de: Magnesium und Calcium vergleichen
+          en: Compare magnesium and calcium
+        blocks:
+          - type: text
+            text:
+              de: "Beide stehen in Gruppe 2. Calcium steht eine Zeile tiefer. Also hat Calcium eine Schale mehr: Sein
+                Atom ist größer, und die Außenelektronen lassen sich leichter entfernen. **Vorhersage:** Calcium reagiert
+                mit Wasser heftiger als Magnesium."
+              en:
+                "Both are in group 2. Calcium is one row further down. So calcium has one more shell: its atom is bigger
+                and its outer electrons are easier to remove. **Prediction:** calcium reacts more violently with water
+                than magnesium."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: groesse-ordnen
+        practice:
+          de: "Ordne Atome nach ihrer Größe, mit immer neuen Atomen:"
+          en: "Order atoms by size, with new atoms every time:"
+        given:
+          a:
+            pick: 1
+            from:
+              data: trendreihe
+          b:
+            pick: 1
+            from:
+              data: trendreihe
+          c:
+            pick: 1
+            from:
+              data: trendreihe
+        where:
+          - a.schalen == b.schalen and b.schalen == c.schalen
+          - a.ordnungszahl != b.ordnungszahl and a.ordnungszahl != c.ordnungszahl and b.ordnungszahl != c.ordnungszahl
+        task:
+          text:
+            de: "Diese drei Atome stehen in derselben Periode: {{a.name}}, {{b.name}}, {{c.name}}. Ordne sie nach der
+              Größe, das kleinste zuerst."
+            en: "These three atoms are in the same period: {{a.name}}, {{b.name}}, {{c.name}}. Order them by size, the
+              smallest first."
+        answer:
+          value: reverse(map(sortBy([a, b, c], ordnungszahl), name))
+          compare: order
+        hint:
+          de: Suche die drei auf der Karte. In welche Richtung werden die Atome kleiner?
+          en: Find the three on the map. In which direction do atoms get smaller?
+      - type: single-choice
+        id: ionisierung-gruppe
+        text:
+          de: Barium steht in Gruppe 2 weit unter Magnesium. Welches Atom gibt ein Außenelektron leichter ab?
+          en: Barium stands far below magnesium in group 2. Which atom gives away an outer electron more easily?
+        options:
+          - text:
+              de: Magnesium, weil es kleiner ist.
+              en: Magnesium, because it is smaller.
+            correct: false
+            info:
+              de: Ein kleines Atom hält sein Außenelektron fester, weil es näher am Kern ist.
+              en: A small atom holds its outer electron more firmly because it is closer to the nucleus.
+          - text:
+              de: Barium, weil sein Außenelektron weiter vom Kern entfernt ist.
+              en: Barium, because its outer electron is further from the nucleus.
+            correct: true
+            info:
+              de: "Mehr Schalen: größeres Atom, schwächere Anziehung außen."
+              en: "More shells: bigger atom, weaker pull outside."
+          - text:
+              de: Beide gleich, weil beide zwei Außenelektronen haben.
+              en: Both alike, because both have two outer electrons.
+            correct: false
+            info:
+              de: Die Zahl der Außenelektronen ist gleich, der Abstand zum Kern aber nicht.
+              en: The number of outer electrons is the same, the distance to the nucleus is not.
+        explanation:
+          de: In einer Gruppe sinkt die Ionisierungsenergie nach unten.
+          en: Within a group the ionisation energy falls going down.
+        links:
+          - title:
+              de: Atomradius (Wikipedia)
+              en: Periodic trends (Wikipedia)
+            url:
+              de: https://de.wikipedia.org/wiki/Atomradius
+              en: https://en.wikipedia.org/wiki/Periodic_trends
+      - type: single-choice
+        id: halogen-heftig
+        text:
+          de: "Fluor, Chlor, Brom, Iod: Welches reagiert mit Natrium am wenigsten heftig?"
+          en: "Fluorine, chlorine, bromine, iodine: which one reacts least violently with sodium?"
+        options:
+          - text:
+              de: Fluor, weil es oben steht.
+              en: Fluorine, because it is at the top.
+            correct: false
+            info:
+              de: "Bei den Halogenen ist es umgekehrt wie bei den Alkalimetallen: Oben reagieren sie am heftigsten."
+              en: "Halogens are the other way round from alkali metals: at the top they react most violently."
+          - text:
+              de: Iod, weil ein neues Elektron dort weit vom Kern ankommt.
+              en: Iodine, because an extra electron arrives far from the nucleus there.
+            correct: true
+            info:
+              de: Iod hat die meisten Schalen. Der Kern zieht ein zusätzliches Elektron schwächer an.
+              en: Iodine has the most shells. The nucleus pulls an extra electron more weakly.
+          - text:
+              de: Alle gleich, weil alle 7 Außenelektronen haben.
+              en: All alike, because all have 7 outer electrons.
+            correct: false
+            info:
+              de: Die Außenelektronen sind gleich viele, die Zahl der Schalen aber nicht.
+              en: The number of outer electrons is the same, the number of shells is not.
+        explanation:
+          de: Bei den Halogenen nimmt die Heftigkeit nach unten ab.
+          en: With the halogens the violence of the reaction decreases going down.
+        links:
+          - title:
+              de: Halogene (Wikipedia)
+              en: Halogens (Wikipedia)
+            url:
+              de: https://de.wikipedia.org/wiki/Halogene
+              en: https://en.wikipedia.org/wiki/Halogen
+      - type: multiple-choice
+        id: caesium-vorhersage
+        text:
+          de: Caesium steht in Gruppe 1, in Periode 6. Vergleiche es mit Kalium in Periode 4. Was sagst du voraus?
+          en: Caesium is in group 1, period 6. Compare it with potassium in period 4. What do you predict?
+        options:
+          - text:
+              de: Das Caesium-Atom ist größer als das Kalium-Atom.
+              en: The caesium atom is bigger than the potassium atom.
+            correct: true
+            info:
+              de: Caesium hat zwei Schalen mehr.
+              en: Caesium has two shells more.
+          - text:
+              de: Ein Außenelektron lässt sich bei Caesium leichter entfernen.
+              en: An outer electron is easier to remove from caesium.
+            correct: true
+            info:
+              de: Es ist weiter vom Kern entfernt.
+              en: It is further from the nucleus.
+          - text:
+              de: Caesium reagiert heftiger mit Wasser.
+              en: Caesium reacts more violently with water.
+            correct: true
+            info:
+              de: Metalle der Gruppe 1 reagieren nach unten heftiger.
+              en: Metals of group 1 react more violently going down.
+          - text:
+              de: Caesium hat mehr Außenelektronen als Kalium.
+              en: Caesium has more outer electrons than potassium.
+            correct: false
+            info:
+              de: Beide stehen in Gruppe 1 und haben ein Außenelektron.
+              en: Both are in group 1 and have one outer electron.
+          - text:
+              de: Caesium nimmt leichter Elektronen auf als Kalium.
+              en: Caesium takes electrons more easily than potassium.
+            correct: false
+            info:
+              de: Caesium ist ein Metall. Es gibt Elektronen ab.
+              en: Caesium is a metal. It gives electrons away.
+        explanation:
+          de: "Mehr Schalen: größeres Atom, Außenelektron lockerer gebunden, Metall reagiert heftiger."
+          en: "More shells: bigger atom, outer electron held more loosely, the metal reacts more violently."
+        links:
+          - title:
+              de: Alkalimetalle (Wikipedia)
+              en: Alkali metals (Wikipedia)
+            url:
+              de: https://de.wikipedia.org/wiki/Alkalimetalle
+              en: https://en.wikipedia.org/wiki/Alkali_metal

@@ -5,7 +5,8 @@ title:
 description:
   de: Alle acht Hauptgruppen mit allen ihren Elementen. Die Hauptgruppe sagt, wie viele Elektronen außen sitzen.
   en: All eight main groups with all their elements. The main group tells how many electrons are in the outer shell.
-competencies: [hauptgruppen, schalenmodell]
+competencies: [hauptgruppen]
+ahead: [schalenmodell]
 blocks:
   - type: section
     id: warum
@@ -16,9 +17,9 @@ blocks:
       - type: text
         text:
           de: |
-            Elemente in einer Gruppe verhalten sich ähnlich. Wer die Hauptgruppe kennt, kann vorhersagen, wie ein Element sich verhält.
+            Elemente in derselben Spalte verhalten sich ähnlich. Der Grund liegt in ihren Atomen: Sie haben gleich viele **Außenelektronen**. Außenelektronen sind die Elektronen auf der äußersten Schale. Natrium hat die Schalen 2, 8, 1, also genau ein Außenelektron.
           en: |
-            Elements in one group behave in a similar way. If you know the main group, you can predict how an element behaves.
+            Elements in the same column behave alike. The reason lies in their atoms: they have the same number of **outer electrons**. Outer electrons are the electrons on the outermost shell. Sodium has the shells 2, 8, 1, so exactly one outer electron.
   - type: section
     id: entdecken
     title:
@@ -28,9 +29,17 @@ blocks:
       - type: text
         text:
           de: |
-            Jede Farbe ist eine Hauptgruppe. Tippe auf ein Element und erfahre, wie seine Atome gebaut sind, welche Verbindungen es bildet und wozu man es nutzt.
+            **Ebene: Teilchen.**
+
+            **Das siehst du:** die Karte der Hauptgruppen. Jede Farbe ist eine Hauptgruppe.
+
+            **Das bedienst du:** Tippe auf ein Element. Du siehst seine Schalen, übliche Verbindungen und wozu man es nutzt.
           en: |
-            Every colour is a main group. Tap an element to find out how its atoms are built, which compounds it forms and what it is used for.
+            **Level: particle.**
+
+            **What you see:** the map of the main groups. Every colour is one main group.
+
+            **What you can do:** tap an element. You see its shells, common compounds and what it is used for.
       - type: vue-component
         component: PeriodicTable
         props:
@@ -571,3 +580,27 @@ blocks:
               de: Hauptgruppe (Wikipedia)
               en: Main group (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Hauptgruppe
+      - type: text
+        text:
+          de: "**Nach der Zahl:** Du rechnest von der Gruppennummer zu den Außenelektronen."
+          en: "**By number:** you get from the group number to the outer electrons."
+      - type: generated
+        id: aussen-aus-gruppe
+        practice:
+          de: "Rechne von der Gruppe zu den Außenelektronen, mit immer neuen Elementen:"
+          en: "Get from the group to the outer electrons, with new elements every time:"
+        given: { e: { pick: 1, from: { data: elementprofile } } }
+        where: ["e.group >= 13"]
+        task:
+          text:
+            de: "{{e.name}} steht in Gruppe {{e.group}}. Wie viele Außenelektronen hat ein Atom davon?"
+            en: "{{e.name}} is in group {{e.group}}. How many outer electrons does one of its atoms have?"
+        answer: { value: "e.outer", compare: number }
+        mistakes:
+          - value: "e.group"
+            message:
+              de: "Das ist die Gruppennummer. Vor den Gruppen 13 bis 18 liegen die zehn Spalten der Nebengruppen."
+              en: "That is the group number. The ten columns of the transition groups come before groups 13 to 18."
+        hint:
+          de: "Ziehe von der Gruppennummer 10 ab. Ausnahme: Helium hat nur eine Schale mit 2 Elektronen."
+          en: "Subtract 10 from the group number. Exception: helium has only one shell with 2 electrons."

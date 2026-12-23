@@ -1,6 +1,7 @@
 <script setup lang="ts">
 // C-03 Periodensystem. Herkunft: lernapps/anorganische-chemie (PeriodicTable.vue), Spezifikation C-03.
 // Zeigt nur (kein `answer`). Schnittstelle: Props unten; Texte je Sprache; `nojs` am Block beschreibt das Bild.
+// `pfeile` (optional): Trends als Pfeile an der Karte, je Trend ein Name und ein Satz nach rechts und nach unten.
 import { computed, ref } from "vue";
 import {
   ARTFARBEN,
@@ -38,6 +39,8 @@ const props = defineProps<{
   nebengruppen?: "aus" | "zuschaltbar" | "an";
   /** @verbatim the symbol of the element chosen first */
   auswahl?: string;
+  /** Trends drawn as arrows along the map; with several, the learner chooses one (`texte.pfeilFrage`). */
+  pfeile?: { name: string; rechts: string; unten: string }[];
   texte: {
     tafel: string;
     hinweis: string;
@@ -64,6 +67,7 @@ const props = defineProps<{
     enKlein?: string;
     enGross?: string;
     keinWert?: string;
+    pfeilFrage?: string;
   };
 }>();
 
@@ -71,6 +75,9 @@ const modus = computed(() => props.nebengruppen ?? "zuschaltbar");
 const sicht = ref<Sicht>(props.sichten[0] ?? "art");
 const alle = ref(modus.value === "an");
 const gewaehlt = ref<string | undefined>(props.auswahl);
+const trend = ref(0);
+const pfeil = computed(() => props.pfeile?.[trend.value]);
+const setzeTrend = (index: number) => (trend.value = index);
 const felder = new Map<string, HTMLButtonElement>();
 
 const gruppen = computed(() => spalten(alle.value));
@@ -175,6 +182,28 @@ const setzeGruppen = (index: number) => (alle.value = index === 1);
         </button>
       </div>
     </div>
+    <div v-if="pfeile && pfeile.length > 1" class="ps-block">
+      <span class="ps-frage">{{ texte.pfeilFrage }}</span>
+      <div class="ps-wahl" role="radiogroup" :aria-label="texte.pfeilFrage">
+        <button
+          v-for="(wahl, index) in pfeile"
+          :key="index"
+          type="button"
+          role="radio"
+          class="ps-radio"
+          :aria-checked="trend === index"
+          :tabindex="trend === index ? 0 : -1"
+          @click="trend = index"
+          @keydown="radioTaste($event, index, pfeile.length, setzeTrend)"
+        >
+          {{ wahl.name }}
+        </button>
+      </div>
+    </div>
+    <div v-if="pfeil" class="ps-pfeiltexte" aria-live="polite">
+      <p><span aria-hidden="true">→ </span>{{ pfeil.rechts }}</p>
+      <p><span aria-hidden="true">↓ </span>{{ pfeil.unten }}</p>
+    </div>
     <label v-if="alle" class="ps-liste">
       <span class="ps-frage">{{ texte.waehlen }}</span>
       <select :value="gewaehlt ?? ''" @change="gewaehlt = ($event.target as HTMLSelectElement).value || undefined">
@@ -182,48 +211,56 @@ const setzeGruppen = (index: number) => (alle.value = index === 1);
         <option v-for="e in alleElemente" :key="e.symbol" :value="e.symbol">{{ e.name }} ({{ e.symbol }})</option>
       </select>
     </label>
-    <div
-      class="ps-tafel"
-      :class="{ 'ps-alle': alle }"
-      role="group"
-      :aria-label="texte.tafel"
-      :tabindex="alle ? 0 : undefined"
-      :style="{ gridTemplateColumns: `1.1rem repeat(${gruppen.length}, minmax(var(--ps-spalte, 0px), 1fr))` }"
-    >
+    <div :class="{ 'ps-rahmen': pfeil }">
+      <span v-if="pfeil" class="ps-pfeil ps-pfeil-rechts" aria-hidden="true"></span>
+      <span v-if="pfeil" class="ps-pfeil ps-pfeil-unten" aria-hidden="true"></span>
       <div
-        v-for="(gruppe, index) in gruppen"
-        :key="gruppe"
-        class="ps-kopf"
-        aria-hidden="true"
-        :style="{ gridArea: `1 / ${index + 2}` }"
+        class="ps-tafel"
+        :class="{ 'ps-alle': alle }"
+        role="group"
+        :aria-label="texte.tafel"
+        :tabindex="alle ? 0 : undefined"
+        :style="{ gridTemplateColumns: `1.1rem repeat(${gruppen.length}, minmax(var(--ps-spalte, 0px), 1fr))` }"
       >
-        <b v-if="HAUPTGRUPPEN[gruppe]">{{ HAUPTGRUPPEN[gruppe] }}</b>
-        <span>{{ gruppe }}</span>
+        <div
+          v-for="(gruppe, index) in gruppen"
+          :key="gruppe"
+          class="ps-kopf"
+          aria-hidden="true"
+          :style="{ gridArea: `1 / ${index + 2}` }"
+        >
+          <b v-if="HAUPTGRUPPEN[gruppe]">{{ HAUPTGRUPPEN[gruppe] }}</b>
+          <span>{{ gruppe }}</span>
+        </div>
+        <span
+          v-for="periode in perioden"
+          :key="periode"
+          class="ps-zeile"
+          aria-hidden="true"
+          :style="{ gridArea: `${periode + 1} / 1` }"
+          >{{ periode }}</span
+        >
+        <button
+          v-for="e in gezeigt"
+          :key="e.symbol"
+          :ref="(knopf) => merke(e.symbol, knopf)"
+          type="button"
+          class="ps-feld"
+          :class="sicht === 'en' ? '' : `ps-${e.art}`"
+          :style="{
+            gridArea: `${e.periode + 1} / ${gruppen.indexOf(e.gruppe) + 2}`,
+            background: farbe(e),
+            color: TEXT,
+          }"
+          :aria-pressed="gewaehlt === e.symbol"
+          :tabindex="tabZiel === e.symbol ? 0 : -1"
+          @click="gewaehlt = e.symbol"
+          @keydown="taste($event, e)"
+        >
+          {{ e.symbol }} <small>{{ feldwert(e, sicht, texte.komma) }}</small>
+          <span class="ps-versteckt">, {{ name(e) }}</span>
+        </button>
       </div>
-      <span
-        v-for="periode in perioden"
-        :key="periode"
-        class="ps-zeile"
-        aria-hidden="true"
-        :style="{ gridArea: `${periode + 1} / 1` }"
-        >{{ periode }}</span
-      >
-      <button
-        v-for="e in gezeigt"
-        :key="e.symbol"
-        :ref="(knopf) => merke(e.symbol, knopf)"
-        type="button"
-        class="ps-feld"
-        :class="sicht === 'en' ? '' : `ps-${e.art}`"
-        :style="{ gridArea: `${e.periode + 1} / ${gruppen.indexOf(e.gruppe) + 2}`, background: farbe(e), color: TEXT }"
-        :aria-pressed="gewaehlt === e.symbol"
-        :tabindex="tabZiel === e.symbol ? 0 : -1"
-        @click="gewaehlt = e.symbol"
-        @keydown="taste($event, e)"
-      >
-        {{ e.symbol }} <small>{{ feldwert(e, sicht, texte.komma) }}</small>
-        <span class="ps-versteckt">, {{ name(e) }}</span>
-      </button>
     </div>
     <ul class="ps-legende">
       <li
@@ -294,6 +331,52 @@ const setzeGruppen = (index: number) => (alle.value = index === 1);
 .ps-tafel {
   display: grid;
   gap: 2px;
+  min-width: 0;
+}
+.ps-pfeiltexte p {
+  margin: 0;
+  font-weight: 700;
+}
+.ps-rahmen {
+  display: grid;
+  grid-template-columns: 0.75rem minmax(0, 1fr);
+  grid-template-rows: 0.75rem auto;
+  gap: 4px;
+}
+.ps-rahmen > .ps-tafel {
+  grid-area: 2 / 2;
+}
+.ps-pfeil {
+  position: relative;
+  display: block;
+  background: var(--page-text);
+}
+.ps-pfeil::after {
+  position: absolute;
+  content: "";
+  border: 6px solid transparent;
+}
+.ps-pfeil-rechts {
+  grid-area: 1 / 2;
+  align-self: center;
+  height: 3px;
+  margin-right: 10px;
+}
+.ps-pfeil-rechts::after {
+  top: -4.5px;
+  right: -12px;
+  border-left-color: var(--page-text);
+}
+.ps-pfeil-unten {
+  grid-area: 2 / 1;
+  justify-self: center;
+  width: 3px;
+  margin-bottom: 10px;
+}
+.ps-pfeil-unten::after {
+  bottom: -12px;
+  left: -4.5px;
+  border-top-color: var(--page-text);
 }
 .ps-versteckt {
   position: absolute;
