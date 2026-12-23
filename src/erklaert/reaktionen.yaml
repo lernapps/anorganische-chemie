@@ -52,6 +52,8 @@ blocks:
             - ghs02
             - ghs03
             - ghs05
+            - ghs06
+            - ghs09
           texte:
             bild:
               de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
@@ -73,8 +75,8 @@ blocks:
                 de: Schutzbrille tragen
                 en: Wear safety goggles
               abzug:
-                de: "Abzug: Chlor kann beim Einatmen töten"
-                en: "Fume cupboard: chlorine can kill if breathed in"
+                de: Nur im Abzug
+                en: Only in a fume cupboard
               ghs02:
                 de: Natrium bildet mit Wasser brennbare Gase
                 en: Sodium forms flammable gases with water
@@ -84,6 +86,12 @@ blocks:
               ghs05:
                 de: Natrium verätzt Haut und Augen
                 en: Sodium burns skin and eyes
+              ghs06:
+                de: Chlor ist beim Einatmen lebensgefährlich
+                en: Chlorine is deadly if breathed in
+              ghs09:
+                de: Chlor ist sehr giftig für Lebewesen im Wasser
+                en: Chlorine is very toxic to life in water
           schritte:
             - satz:
                 de: Am Boden liegt ein Stück Natrium, ein silbriges Metall. Der Kolben ist mit Chlor gefüllt, einem gelbgrünen Gas (im Bild nicht gefärbt).
@@ -106,16 +114,16 @@ blocks:
               stand: {}
             - satz:
                 {
-                  de: "So erklärst du es: Natrium-Atome haben ein Außenelektron, Chlor-Atome sieben. Jedes Natrium-Atom gibt sein Außenelektron an ein Chlor-Atom ab. Danach hat jedes Teilchen eine volle äußere Schale wie ein Edelgas. Ein Teilchen mit elektrischer Ladung heißt Ion: Es entstehen Na⁺ und Cl⁻. Die entgegengesetzten Ladungen ziehen sich an und bilden das Salz.",
-                  en: "How to explain it: sodium atoms have one outer electron, chlorine atoms seven. Each sodium atom hands its outer electron to a chlorine atom. Then each particle has a full outer shell like a noble gas. A particle with an electric charge is called an ion: Na⁺ and Cl⁻ form. The opposite charges attract and form the salt.",
+                  de: "So erklärst du es: Chlorgas besteht aus Molekülen mit je zwei Atomen (Cl₂). Hier betrachten wir die einzelnen Atome. Natrium-Atome haben ein Außenelektron, Chlor-Atome sieben. Jedes Natrium-Atom gibt sein Außenelektron an ein Chlor-Atom ab. Danach hat jedes Teilchen eine volle äußere Schale wie ein Edelgas. Ein Teilchen mit elektrischer Ladung heißt Ion: Es entstehen Na⁺ und Cl⁻. Die entgegengesetzten Ladungen ziehen sich an und bilden das Salz.",
+                  en: "How to explain it: chlorine gas consists of molecules of two atoms each (Cl₂). Here we look at the single atoms. Sodium atoms have one outer electron, chlorine atoms seven. Each sodium atom hands its outer electron to a chlorine atom. Then each particle has a full outer shell like a noble gas. A particle with an electric charge is called an ion: Na⁺ and Cl⁻ form. The opposite charges attract and form the salt.",
                 }
               inhalt:
                 feststoff: weiss
               stand: {}
         nojs:
           {
-            de: "Versuch (nur durch die Lehrkraft im Abzug): Erhitztes Natrium leuchtet in gelbgrünem Chlorgas hell orange auf. Übrig bleibt weißes Natriumchlorid. So erklärst du es: Natrium-Atome haben ein Außenelektron, Chlor-Atome sieben. Jedes Natrium-Atom gibt sein Außenelektron an ein Chlor-Atom ab. Danach hat jedes Teilchen eine volle äußere Schale wie ein Edelgas. Ein Teilchen mit elektrischer Ladung heißt Ion: Es entstehen Na⁺ und Cl⁻. Die entgegengesetzten Ladungen ziehen sich an und bilden das Salz.",
-            en: "Experiment (teacher only, in a fume cupboard): heated sodium flares up bright orange in yellow-green chlorine gas. White sodium chloride is left. How to explain it: sodium atoms have one outer electron, chlorine atoms seven. Each sodium atom hands its outer electron to a chlorine atom. Then each particle has a full outer shell like a noble gas. A particle with an electric charge is called an ion: Na⁺ and Cl⁻ form. The opposite charges attract and form the salt.",
+            de: "Versuch (nur durch die Lehrkraft im Abzug): Erhitztes Natrium leuchtet in gelbgrünem Chlorgas hell orange auf. Übrig bleibt weißes Natriumchlorid. So erklärst du es: Chlorgas besteht aus Molekülen mit je zwei Atomen (Cl₂). Hier betrachten wir die einzelnen Atome. Natrium-Atome haben ein Außenelektron, Chlor-Atome sieben. Jedes Natrium-Atom gibt sein Außenelektron an ein Chlor-Atom ab. Danach hat jedes Teilchen eine volle äußere Schale wie ein Edelgas. Ein Teilchen mit elektrischer Ladung heißt Ion: Es entstehen Na⁺ und Cl⁻. Die entgegengesetzten Ladungen ziehen sich an und bilden das Salz.",
+            en: "Experiment (teacher only, in a fume cupboard): heated sodium flares up bright orange in yellow-green chlorine gas. White sodium chloride is left. How to explain it: chlorine gas consists of molecules of two atoms each (Cl₂). Here we look at the single atoms. Sodium atoms have one outer electron, chlorine atoms seven. Each sodium atom hands its outer electron to a chlorine atom. Then each particle has a full outer shell like a noble gas. A particle with an electric charge is called an ion: Na⁺ and Cl⁻ form. The opposite charges attract and form the salt.",
           }
   - type: section
     id: regel
@@ -136,14 +144,14 @@ blocks:
       - type: text
         text:
           de: |-
-            - Atome mit **1 bis 3** Außenelektronen (Metalle) geben diese meist **ab**. Sie werden positiv: Die Zahl der abgegebenen Elektronen ist die Ladung.
-            - Atome mit **5 bis 7** Außenelektronen (Nichtmetalle) nehmen meist welche **auf**, bis 8 erreicht sind. Sie werden negativ.
+            - Atome mit **1 bis 3** Außenelektronen (meist Metalle, nicht Wasserstoff, Bor und das Edelgas Helium) geben diese meist **ab**. Sie werden positiv: Die Zahl der abgegebenen Elektronen ist die Ladung.
+            - Atome mit **5 bis 7** Außenelektronen (meist Nichtmetalle; Bismut und Antimon sind Grenzfälle) nehmen meist welche **auf**, bis 8 erreicht sind. Sie werden negativ.
             - Edelgase haben schon eine volle äußere Schale. Sie reagieren kaum.
 
             Die Regel ist eine Faustregel. Bei 4 Außenelektronen, etwa bei Kohlenstoff, teilen Atome Elektronen meist.
           en: |-
-            - Atoms with **1 to 3** outer electrons (metals) usually **give them away**. They become positive: the number of electrons given is the charge.
-            - Atoms with **5 to 7** outer electrons (non-metals) usually **take** some until there are 8. They become negative.
+            - Atoms with **1 to 3** outer electrons (mostly metals, not hydrogen, boron and the noble gas helium) usually **give them away**. They become positive: the number of electrons given is the charge.
+            - Atoms with **5 to 7** outer electrons (mostly non-metals; bismuth and antimony are borderline cases) usually **take** some until there are 8. They become negative.
             - Noble gases already have a full outer shell. They hardly react.
 
             The rule is a rule of thumb. With 4 outer electrons, as in carbon, atoms usually share electrons.
@@ -305,11 +313,12 @@ blocks:
         where:
           - n.ladung < 0
           - m.ladung != 0 - n.ladung
+          - m.name != "Aluminium" or n.name == "Sauerstoff" or n.name == "Fluor"
         task:
           text:
-            de: "{{m.name}} reagiert mit {{n.name}} zu einem Salz. Wie viele Ionen von {{n.name}} kommen darin auf 6
-              Ionen von {{m.name}}? Bestimme zuerst beide Ladungen."
-            en: "{{m.name}} reacts with {{n.name}} to a salt. In it, how many {{n.name}} ions go with 6 {{m.name}} ions?
+            de: "{{m.name}} reagiert mit {{n.name}} zu einem Salz. Wie viele {{n.ion}} kommen darin auf 6
+              {{m.name}}-Ionen? Bestimme zuerst beide Ladungen."
+            en: "{{m.name}} reacts with {{n.name}} to a salt. In it, how many {{n.ion}} go with 6 {{m.name}} ions?
               First find both charges."
         answer:
           value: 6 * m.ladung / (0 - n.ladung)
@@ -331,8 +340,8 @@ blocks:
       - type: single-choice
         id: oxid-begruenden
         text:
-          de: Aus Magnesium und Sauerstoff entsteht MgO, aus Natrium und Sauerstoff Na₂O. Welche Begründung stimmt?
-          en: Magnesium and oxygen give MgO, sodium and oxygen give Na₂O. Which reason is right?
+          de: Natriumoxid hat die Formel Na₂O, Magnesiumoxid MgO. Welche Begründung stimmt?
+          en: Sodium oxide has the formula Na₂O, magnesium oxide MgO. Which reason is right?
         options:
           - text:
               de: "Sauerstoff braucht 2 Elektronen. Natrium ist größer, darum nimmt man 2 davon."

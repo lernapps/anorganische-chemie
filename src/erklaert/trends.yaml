@@ -56,8 +56,8 @@ blocks:
                 de: Größe des Atoms
                 en: Size of the atom
               rechts:
-                de: "Nach rechts: Die Atome werden kleiner."
-                en: "To the right: the atoms get smaller."
+                de: "Nach rechts: Die Atome werden kleiner (ohne die Edelgase)."
+                en: "To the right: the atoms get smaller (noble gases left out)."
               unten:
                 de: "Nach unten: Die Atome werden größer."
                 en: "Downwards: the atoms get bigger."
@@ -124,10 +124,11 @@ blocks:
               en: Property
         nojs:
           de:
-            "Nach rechts in einer Periode: Die Atome werden kleiner, die Ionisierungsenergie steigt meist, die Metalleigenschaften
+            "Nach rechts in einer Periode: Die Atome werden kleiner (ohne die Edelgase), die Ionisierungsenergie steigt meist, die Metalleigenschaften
             nehmen ab. Nach unten in einer Gruppe: Die Atome werden größer, die Ionisierungsenergie sinkt, die Metalleigenschaften
             nehmen zu."
-          en: "To the right in a period: the atoms get smaller, the ionisation energy mostly rises, the metal properties
+          en:
+            "To the right in a period: the atoms get smaller (noble gases left out), the ionisation energy mostly rises, the metal properties
             decrease. Downwards in a group: the atoms get bigger, the ionisation energy falls, the metal properties
             increase."
   - type: section
@@ -139,11 +140,11 @@ blocks:
       - type: text
         text:
           de: |-
-            **Nach rechts** bleibt die Zahl der Schalen gleich. Der Kern hat aber mehr Protonen und zieht die Elektronen stärker an. Darum wird das Atom kleiner und hält seine Elektronen fester.
+            **Nach rechts** bleibt die Zahl der Schalen gleich. Der Kern hat aber mehr Protonen und zieht die Elektronen stärker an. Darum wird das Atom kleiner und hält seine Elektronen fester. Für die Größe zählen die Edelgase nicht mit.
 
             **Nach unten** kommt eine Schale dazu. Das Außenelektron ist weiter vom Kern entfernt. Die inneren Elektronen schirmen den Kern ab. Darum wird das Atom größer und gibt das Außenelektron leichter ab.
           en: |-
-            **To the right** the number of shells stays the same. But the nucleus has more protons and pulls the electrons more strongly. So the atom gets smaller and holds its electrons more firmly.
+            **To the right** the number of shells stays the same. But the nucleus has more protons and pulls the electrons more strongly. So the atom gets smaller and holds its electrons more firmly. For size, the noble gases are left out.
 
             **Downwards** a shell is added. The outer electron is further from the nucleus. The inner electrons shield the nucleus. So the atom gets bigger and gives away the outer electron more easily.
       - type: figure

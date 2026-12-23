@@ -2,6 +2,6 @@
 // number in the text.
 export const naiv = {
   "sauerstoff-atome-vorher": (n: number) => n,
-  "waage-nach-verbrennen": (m: number, k: number) => m - k,
+  "waage-nach-verbrennen": (m: number, k: number) => m - k / 10,
   "atome-in-ammoniak": (_k: number) => 4,
 };

@@ -96,7 +96,7 @@ blocks:
           de: Molekül
           en: Molecule
         explanation:
-          de: Ein Molekül ist ein kleines Teilchen aus mehreren verbundenen Atomen, zum Beispiel ein Wassermolekül.
+          de: Ein Molekül ist ein kleines Teilchen aus mehreren verbundenen Atomen, zum Beispiel ein Wasser-Molekül.
           en: A molecule is a small particle made of several joined atoms, for example a water molecule.
       - type: definition
         term:

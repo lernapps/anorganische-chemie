@@ -24,7 +24,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Ebene: Teilchen.** **Das siehst du:** die Teilchen von Helium, Wasser, festem Kochsalz und Salzwasser. Jede Kugel ist ein Atom oder ein Ion und trägt sein Symbol. Berühren sich Kugeln zu einem festen Grüppchen, ist es ein Molekül. Ein + oder − zeigt eine Ladung.
+            **Ebene: Teilchen.** **Das siehst du:** die Teilchen von Helium, Wasser, festem Kochsalz und Salzwasser. Jede Kugel ist ein Atom oder ein Ion und trägt sein Symbol. Berühren sich Kugeln ohne + oder − zu einem festen Grüppchen, ist es ein Molekül. Ein + oder − zeigt eine Ladung.
 
             **Das bedienst du:** Wähle einen Stoff. Mit „Pause“ hältst du das Bild an. Die Bilder haben nicht den richtigen Maßstab.
           en: |

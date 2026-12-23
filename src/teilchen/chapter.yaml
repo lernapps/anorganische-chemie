@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
   de: "Kern und Hülle: Atome, Ionen und Moleküle"
-  en: "Nucleus and shell: atoms, ions and molecules"
+  en: "Nucleus and electron cloud: atoms, ions and molecules"
 summary:
   de: Du erklärst mit dem Teilchenmodell die Zustände der Stoffe, baust Atome und unterscheidest Atome, Ionen und Moleküle.
   en: You use the particle model to explain the states of substances, build atoms and tell apart atoms, ions and molecules.

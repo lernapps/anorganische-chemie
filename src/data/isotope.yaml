@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v1.schema.json
-# Natürliche Isotope der Elemente 1 bis 20. Quelle: CIAAW, Isotopic Compositions of the Elements 2024
+# Häufige natürliche Isotope der Elemente 1 bis 20. Quelle: CIAAW, Isotopic Compositions of the Elements 2024
 # (https://www.ciaaw.org/isotopic-abundances.htm, am 2026-12-23 geöffnet). neutronen = massenzahl − ordnungszahl.
 # tabelle: Atommasse aus elemente.yaml, auf eine ganze Zahl gerundet (für den naiven Löser: Zahl aus der Karte).
 # symbol ist die Kurzschreibweise des Isotops (³⁷Cl), zeichen das Elementsymbol.

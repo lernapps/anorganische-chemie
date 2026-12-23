@@ -82,7 +82,9 @@ describe("naive solvers", () => {
   it("fail on the ratio of the ions of a salt", () => {
     // The same conditions as `where` in the page.
     const paare = lies(metallDaten, ["ladung"]).flatMap((m) =>
-      ionen.filter((n) => n.ladung < 0 && m.ladung !== -n.ladung).map((n) => ({ m: m.ladung, n: n.ladung })),
+      ionen
+        .filter((n) => n.ladung < 0 && m.ladung !== -n.ladung && (m.ladung !== 3 || n.ladung === -2 || n.ladung === -1))
+        .map((n) => ({ m: m.ladung, n: n.ladung })),
     );
     pruefe(paare, (e) => (6 * e.m) / -e.n, naivVerhaeltnis);
   });

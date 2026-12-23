@@ -69,7 +69,7 @@
                       "ebene": { "de": "Teilchen", "en": "Particle" },
                       "ansicht": { "de": "Ansicht", "en": "View" },
                       "element": { "de": "Atom", "en": "Atom" },
-                      "kern": { "de": "Kern und Hülle", "en": "Nucleus and shell" },
+                      "kern": { "de": "Kern und Hülle", "en": "Nucleus and electron cloud" },
                       "schalen": { "de": "Schalen", "en": "Shells" },
                       "energie": { "de": "Energiestufen", "en": "Energy levels" },
                       "achse": { "de": "Energie", "en": "Energy" },

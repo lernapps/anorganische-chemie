@@ -21,7 +21,18 @@ import { zeichen } from "./VersuchZeichen.ts";
 const props = defineProps<{
   gefaess: "becherglas" | "reagenzglas" | "erlenmeyerkolben";
   geraete: ("brenner" | "thermometer" | "leitfaehigkeit" | "glimmspan" | "kalkwasser" | "knallgas" | "waage")[];
-  sicherheit: ("schutzbrille" | "handschuhe" | "abzug" | "ghs02" | "ghs03" | "ghs05" | "ghs07" | "ghs08")[];
+  sicherheit: (
+    | "schutzbrille"
+    | "handschuhe"
+    | "abzug"
+    | "ghs02"
+    | "ghs03"
+    | "ghs05"
+    | "ghs06"
+    | "ghs07"
+    | "ghs08"
+    | "ghs09"
+  )[];
   schritte: {
     satz: string;
     inhalt: {
@@ -61,8 +72,10 @@ const props = defineProps<{
       ghs02?: string;
       ghs03?: string;
       ghs05?: string;
+      ghs06?: string;
       ghs07?: string;
       ghs08?: string;
+      ghs09?: string;
     };
     thermometer?: string;
     brennerAn?: string;
@@ -208,6 +221,8 @@ const eiswuerfel = computed(() => {
             :fill="p.fill"
             :fill-rule="p.rule"
             :transform="p.transform"
+            :stroke="p.stroke"
+            :stroke-width="p.strokeWidth"
           />
         </svg>
         <svg v-else viewBox="0 0 44 44" width="44" height="44" aria-hidden="true" class="versuch-abzug">

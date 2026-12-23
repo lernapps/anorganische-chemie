@@ -183,8 +183,8 @@
     - de: Fenster in Röntgenröhren, weil es Röntgenstrahlen durchlässt
       en: Windows in X-ray tubes, since X-rays pass through it
   fact:
-    de: Von allen Elementen, die leichter sind als Eisen, ist Beryllium das seltenste.
-    en: Of all elements lighter than iron, beryllium is the rarest.
+    de: Von allen Elementen, die leichter sind als Eisen, ist Beryllium im Weltall das seltenste.
+    en: Of all elements lighter than iron, beryllium is the rarest in the universe.
   note:
     de: Beryllium und seine Verbindungen sind giftig und werden nur in wenigen Anwendungen genutzt.
     en: Beryllium and its compounds are toxic and are used in only a few applications.
@@ -284,8 +284,8 @@
     - de: Aktivkohle wirkt wie ein Filter für gelöste Stoffe
       en: Activated carbon filters dissolved substances out of liquids
   fact:
-    de: "Diamant und Graphit bestehen aus demselben Stoff: reinem Kohlenstoff."
-    en: "Diamond and graphite are made of the same thing: pure carbon."
+    de: "Diamant und Graphit bestehen aus demselben Element: Kohlenstoff."
+    en: "Diamond and graphite are made of the same element: carbon."
 - symbol:
     de: N
     en: N
@@ -505,7 +505,7 @@
         en: NaHCO3
       text:
         de: "Natron: steckt im Backpulver"
-        en: "Baking soda: used as baking powder"
+        en: "Baking soda: an ingredient of baking powder"
   uses:
     - de: Kühlung von Ventilen in Verbrennungsmotoren
       en: Cooling the valves of combustion engines
@@ -639,8 +639,8 @@
         de: SiO2
         en: SiO2
       text:
-        de: "Siliciumdioxid: Hauptbestandteil von Sand; Quarz ist reines SiO2"
-        en: "Silicon dioxide: the main part of sand; quartz is pure SiO2"
+        de: "Siliciumdioxid: Hauptbestandteil von Sand; Quarz ist reines SiO₂"
+        en: "Silicon dioxide: the main part of sand; quartz is pure SiO₂"
     - formula:
         de: SiO
         en: SiO
@@ -892,7 +892,7 @@
     de: Kalium wurde sogar in der Atmosphäre ferner Planeten entdeckt.
     en: Potassium has even been detected in the atmospheres of distant planets.
   note:
-    de: Das Metall Kalium hat kaum technische Bedeutung, daher gibt der Artikel nur zwei Verwendungen an.
+    de: Das Metall Kalium hat kaum technische Bedeutung, daher stehen hier nur zwei Verwendungen.
     en: The metal potassium has little technical importance, so only two uses are listed.
 - symbol:
     de: Ca
@@ -942,7 +942,7 @@
     de: "Calcium steckt nicht nur in Knochen: Es hilft auch Nerven und Muskeln, Signale weiterzugeben."
     en: "Calcium is not only in bones: it also helps nerves and muscles pass on signals."
   note:
-    de: Das Metall Calcium wird meist in Verbindungen genutzt, daher gibt der Artikel nur zwei Verwendungen des Elements an.
+    de: Das Metall Calcium wird meist in Verbindungen genutzt, daher stehen hier nur zwei Verwendungen des Elements.
     en: The metal calcium is mostly used in its compounds, so only two uses of the element are listed.
 - symbol:
     de: Ga
@@ -1083,8 +1083,8 @@
     - de: Sehr reines Arsen wird für Halbleiter in der Elektronik gebraucht
       en: Very pure arsenic is needed for semiconductors in electronics
   fact:
-    de: Im Haar von Ötzi fand man viel Arsen – wahrscheinlich, weil er mit Kupfer arbeitete.
-    en: Large amounts of arsenic were found in the hair of Ötzi the Iceman, probably because he worked with copper.
+    de: Im Haar von Ötzi fand man viel Arsen. Man vermutet, dass er mit Kupfer arbeitete.
+    en: A lot of arsenic was found in the hair of Ötzi the Iceman. It is thought that he worked with copper.
 - symbol:
     de: Se
     en: Se
@@ -1446,8 +1446,8 @@
     - de: Dotierstoff für Halbleiter, z. B. in Silicium
       en: Used to dope semiconductors such as silicon
   fact:
-    de: Antimon dehnt sich beim Abkühlen aus, deshalb füllt Guss auch feinste Ecken.
-    en: Antimony expands as it cools, so cast alloys with it fill even the finest corners.
+    de: Früher gab man eine Antimonverbindung, den Brechweinstein, als Arznei, die starkes Erbrechen auslöst.
+    en: A compound of antimony, tartar emetic, was once given as a medicine that makes you vomit violently.
 - symbol:
     de: Te
     en: Te
@@ -1522,8 +1522,8 @@
         de: KI
         en: KI
       text:
-        de: "Kaliumiodid: bekanntes Iodsalz, in dem sich Iod gut löst"
-        en: "Potassium iodide: a well-known iodide in which iodine dissolves well"
+        de: "Kaliumiodid: ein Salz des Iods; in seiner Lösung löst sich Iod gut"
+        en: "Potassium iodide: a salt of iodine; iodine dissolves well in its solution"
     - formula:
         de: CaI2
         en: CaI2
@@ -1537,8 +1537,8 @@
         de: "Silberiodid: Silbersalz, das bei Licht dunkel wird"
         en: "Silver iodide: a silver salt that darkens in light"
   uses:
-    - de: "Iodsalz: Speisesalz mit Iod, weil der Körper Iod braucht"
-      en: "Iodised salt: table salt with added iodine, because the body needs iodine"
+    - de: "Iodsalz: Speisesalz mit einer Iodverbindung, weil der Körper Iod braucht"
+      en: "Iodised salt: table salt with an added iodine compound, because the body needs iodine"
     - de: Iodtinktur wirkt als Desinfektionsmittel bei Wunden
       en: Tincture of iodine works as an antiseptic for wounds
     - de: Desinfiziert zum Teil das Wasser in Schwimmbädern
@@ -1783,8 +1783,8 @@
     - de: Schwere Gewichte beim Tauchen
       en: Heavy weights for scuba diving
   fact:
-    de: In der römischen Porta Nigra stecken geschätzt sieben Tonnen Blei.
-    en: About seven tonnes of lead went into building the Roman gate Porta Nigra.
+    de: Blei ist giftig. Trotzdem stecken in der römischen Porta Nigra geschätzt sieben Tonnen davon.
+    en: Lead is toxic. Still, about seven tonnes of it went into the Roman gate Porta Nigra.
 - symbol:
     de: Bi
     en: Bi
@@ -1881,8 +1881,8 @@
     - de: Mit Beryllium als tragbare Neutronenquelle
       en: Together with beryllium as a portable neutron source
   fact:
-    de: Das Ehepaar Curie entdeckte Polonium 1898; der Name erinnert an Polen, Maries Heimat.
-    en: Marie and Pierre Curie found polonium in 1898 and named it after Poland, Marie's homeland.
+    de: Die Curies entdeckten 1898 Polonium und benannten es nach Polen. Es strahlt und ist sehr giftig.
+    en: The Curies found polonium in 1898 and named it after Poland. It is radioactive and very toxic.
 - symbol:
     de: At
     en: At
@@ -1911,16 +1911,14 @@
         de: "Astatwasserstoff: eine Verbindung aus Astat und Wasserstoff, nur in Spuren nachgewiesen"
         en: "Hydrogen astatide: a compound of astatine and hydrogen, detected only in traces"
   uses:
-    - de: In der Kernmedizin werden Astat-Verbindungen zur Bestrahlung von Tumoren genutzt
-      en: Organic astatine compounds are used in nuclear medicine to irradiate tumours
-    - de: Astat-Isotope können die Schilddrüse für Untersuchungen markieren
-      en: Astatine isotopes can label the thyroid gland for examinations
+    - de: Es wird erforscht, ob sich Tumore mit Astat bestrahlen lassen
+      en: Researchers are studying whether astatine can be used to irradiate tumours
   fact:
-    de: Auf der ganzen Erde gibt es von Astat nur etwa 100 bis 130 Milligramm.
-    en: There are only about 100 to 130 milligrams of astatine on all of Earth.
+    de: Nach Schätzungen gibt es auf der ganzen Erde nie mehr als etwa 28 Gramm Astat, vielleicht unter 1 Gramm.
+    en: Estimates say there are never more than about 28 grams of astatine on Earth, maybe under 1 gram.
   note:
-    de: Astat ist so selten und kurzlebig, dass der Artikel nur eine Verbindung nennt.
-    en: Astatine is so rare and short-lived that only one compound is listed.
+    de: Astat ist so selten und kurzlebig, deshalb stehen hier nur eine Verbindung und eine Verwendung.
+    en: Astatine is so rare and short-lived that only one compound and one use are listed.
 - symbol:
     de: Rn
     en: Rn
@@ -1956,10 +1954,10 @@
     - de: Beim Vorhersagen von Erdbeben misst man manchmal das Radon im Boden
       en: In some countries, earthquake forecasting also relies on radon measurements
   fact:
-    de: Unter den Elementgasen ist Radon besonders dicht, also sehr schwer.
-    en: Radon is by far the densest elemental gas, apart from astatine and hot iodine vapour.
+    de: Radon ist ein sehr schweres, radioaktives Gas. Viel davon einzuatmen kann Lungenkrebs verursachen.
+    en: Radon is a very heavy, radioactive gas. Breathing a lot of it can cause lung cancer.
   note:
-    de: Radon ist radioaktiv, deshalb nennt der Artikel nur eine Verbindung.
+    de: Radon ist radioaktiv, hier steht nur eine Verbindung.
     en: Radon is radioactive, so only one compound is listed.
 - symbol:
     de: Fr
@@ -1986,10 +1984,10 @@
     - de: Wird in der Grundlagenforschung genutzt, um den Aufbau von Atomen zu untersuchen
       en: Used in basic research to study the structure of atoms
   fact:
-    de: In der ganzen Erdkruste steckt nur etwa 28 Gramm Francium.
+    de: In der ganzen Erdkruste stecken nur etwa 28 Gramm Francium.
     en: The whole Earth's crust contains only about 28 grams of francium.
   note:
-    de: Francium ist extrem selten und zerfällt in Minuten, daher nennt der Artikel keine Verbindungen und nur eine Nutzung.
+    de: Francium ist extrem selten und zerfällt in Minuten, daher stehen hier keine Verbindungen und nur eine Nutzung.
     en: Francium is extremely rare and decays within minutes, so no compounds and only one use are listed.
 - symbol:
     de: Ra
@@ -2032,5 +2030,5 @@
     - de: Mit Beryllium gemischt eine Quelle für Neutronen
       en: Mixed with beryllium, a source of neutrons
   fact:
-    de: Bis 1931 wurde Wasser mit Radium namens Radithor als Getränk verkauft.
-    en: Until 1931, radium water called Radithor was sold as a drink.
+    de: Bis 1931 wurde Radium-Wasser namens Radithor als Getränk verkauft. Es schadete schwer, ein Trinker starb.
+    en: Until 1931, radium water called Radithor was sold as a drink. It did severe harm; one drinker died.

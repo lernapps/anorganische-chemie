@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { accessible: 1, checks-pass: 8 }
+failedChecks: { accessible: 1, checks-pass: 10 }
 ---
 
 # Increment: Atome und Periodensystem (Issue lernapps/apps#420)

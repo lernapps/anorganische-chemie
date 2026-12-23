@@ -159,8 +159,9 @@ die Karte" or needs the map above it (`naechstes-in-gruppe`, `atommasse-ablesen`
   block needs a `nojs` text. On `metalle-nichtmetalle` and `periodensystem-lesen` it stands in place of `PeriodicTable`; `hauptgruppen` keeps `PeriodicTable` (profiles with shells and group names). Own extensions: row numbers, `{g}` in
   `texte.hauptgruppe`, `pfeile`.
 - Versuch: component `VersuchAnzeige` (C-02, copied from lernapps/apps branch `vorgaben`, `konzepte/komponenten/C-02`,
-  four files `VersuchAnzeige.{vue,ts,test.ts}` and `VersuchZeichen.ts`). One own change to keep after each new copy:
-  `feststoff: gelb` (sulfur) in `VersuchAnzeige.ts` and `.vue`.
+  four files `VersuchAnzeige.{vue,ts,test.ts}` and `VersuchZeichen.ts`). Own changes to keep after each new copy:
+  `feststoff: gelb` (sulfur) in `VersuchAnzeige.ts` and `.vue`; signs `ghs06` and `ghs09` in `.ts`, `.vue` and
+  `VersuchZeichen.ts` (with `stroke`/`strokeWidth` per path); path numbers rounded to one decimal (size budget 20 kB).
 - Teilchenbild: `TeilchenAnzeige` (C-01; models `kugel`, `atom`, `ion`; `komponenten/teilchen-anzeige/README.md`).
 - Atom-Lupe: component `AtomLupe` (not an exercise; nucleus, shells, energy levels; elements 1–20 and isotopes).
 - Own exercise components: `FormelBaukasten` (atoms to formulas; the formula shows after "Prüfen"), `SchalenBaukasten`

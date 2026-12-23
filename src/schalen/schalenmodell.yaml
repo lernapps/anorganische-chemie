@@ -20,7 +20,7 @@
               "text":
                 {
                   "de": "Lithium, Natrium und Kalium sind weiche Metalle. Alle drei reagieren mit Wasser und bilden dabei eine alkalische Lösung. Natrium und Kalium reagieren dabei heftig, darum macht solche Versuche nur die Lehrkraft.\n\nIhre Atome haben aber 3, 11 und 19 Elektronen. Warum verhalten sie sich so ähnlich? Das Modell mit Kern und Hülle sagt dazu nichts. Es braucht Ordnung in der Hülle.",
-                  "en": "Lithium, sodium and potassium are soft metals. All three react with water and form an alkaline solution. Sodium and potassium react violently, so only the teacher does such experiments.\n\nBut their atoms have 3, 11 and 19 electrons. Why do they behave so alike? The model with nucleus and shell says nothing about it. The shell needs some order.",
+                  "en": "Lithium, sodium and potassium are soft metals. All three react with water and form an alkaline solution. Sodium and potassium react violently, so only the teacher does such experiments.\n\nBut their atoms have 3, 11 and 19 electrons. Why do they behave so alike? The model with nucleus and electron cloud says nothing about it. The electron cloud needs some order.",
                 },
             },
           ],
@@ -52,7 +52,7 @@
                       "ebene": { "de": "Teilchen", "en": "Particle" },
                       "ansicht": { "de": "Ansicht", "en": "View" },
                       "element": { "de": "Atom", "en": "Atom" },
-                      "kern": { "de": "Kern und Hülle", "en": "Nucleus and shell" },
+                      "kern": { "de": "Kern und Hülle", "en": "Nucleus and electron cloud" },
                       "schalen": { "de": "Schalen", "en": "Shells" },
                       "energie": { "de": "Energiestufen", "en": "Energy levels" },
                       "achse": { "de": "Energie", "en": "Energy" },

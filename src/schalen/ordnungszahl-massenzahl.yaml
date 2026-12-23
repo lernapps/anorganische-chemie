@@ -53,7 +53,7 @@
               "text":
                 {
                   "de": "**Ebene: Teilchen.**\n\n**Das siehst du:** den Kern eines Atoms mit Protonen (+) und Neutronen und die Hülle mit Elektronen (−). Der Satz darunter zählt alle.\n\n**Das bedienst du:** Wähle ein Atom. Vergleiche Chlor-35 mit Chlor-37: Was bleibt gleich, was ändert sich? Die Zahl hinter dem Namen ist die Massenzahl.",
-                  "en": "**Level: particle.**\n\n**What you see:** the nucleus of an atom with protons (+) and neutrons, and the shell with electrons (−). The sentence below counts them all.\n\n**What you can do:** choose an atom. Compare chlorine-35 with chlorine-37: what stays the same, what changes? The number behind the name is the mass number.",
+                  "en": "**Level: particle.**\n\n**What you see:** the nucleus of an atom with protons (+) and neutrons, and the electron cloud with electrons (−). The sentence below counts them all.\n\n**What you can do:** choose an atom. Compare chlorine-35 with chlorine-37: what stays the same, what changes? The number behind the name is the mass number.",
                 },
             },
             {
@@ -69,7 +69,7 @@
                       "ebene": { "de": "Teilchen", "en": "Particle" },
                       "ansicht": { "de": "Ansicht", "en": "View" },
                       "element": { "de": "Atom", "en": "Atom" },
-                      "kern": { "de": "Kern und Hülle", "en": "Nucleus and shell" },
+                      "kern": { "de": "Kern und Hülle", "en": "Nucleus and electron cloud" },
                       "schalen": { "de": "Schalen", "en": "Shells" },
                       "energie": { "de": "Energiestufen", "en": "Energy levels" },
                       "achse": { "de": "Energie", "en": "Energy" },

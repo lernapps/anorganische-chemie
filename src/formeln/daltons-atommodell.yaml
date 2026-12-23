@@ -104,14 +104,14 @@ blocks:
             John Dalton beschrieb um 1808 ein Atommodell. Es macht aus den Teilchen des [Teilchenmodells](/teilchen/teilchenmodell/), also aus den winzigen Teilchen, aus denen jeder Stoff besteht, Atome:
 
             1. Jeder Stoff besteht aus kleinsten Kugeln, den **Atomen**.
-            2. Alle Atome eines Elements sind gleich. Atome verschiedener Elemente sind verschieden, zum Beispiel verschieden schwer.
+            2. Alle Atome eines Elements sind gleich. Atome verschiedener Elemente sind verschieden, zum Beispiel verschieden schwer. (Heute weiß man: Auch Atome eines Elements können verschieden schwer sein.)
             3. Atome werden bei Reaktionen nicht erzeugt und nicht vernichtet.
             4. Bei einer Reaktion werden die Atome nur neu gruppiert.
           en: |
             John Dalton described an atomic model around 1808. It turns the particles of the [particle model](/teilchen/teilchenmodell/), the tiny particles every substance consists of, into atoms:
 
             1. Every substance consists of tiny balls, the **atoms**.
-            2. All atoms of one element are alike. Atoms of different elements differ, for example in mass.
+            2. All atoms of one element are alike. Atoms of different elements differ, for example in mass. (Today we know that atoms of one element can differ in mass too.)
             3. Atoms are neither created nor destroyed in reactions.
             4. In a reaction the atoms are only regrouped.
   - type: section
@@ -269,20 +269,20 @@ blocks:
         id: waage-nach-verbrennen
         given:
           m: { int: [110, 190] }
-          k: { int: [2, 6] }
+          k: { int: [1, 4] }
         task:
           text:
-            de: "Vor dem Versuch zeigt die Waage {{m}} g. Im Kolben liegen {{k}} g Holzkohle, ein Ballon verschließt ihn. Die Kohle verbrennt vollständig, dann kühlt alles ab. Was zeigt die Waage jetzt?"
-            en: "Before the experiment the balance shows {{m}} g. The flask holds {{k}} g of charcoal and a balloon closes it. The charcoal burns completely, then everything cools down. What does the balance show now?"
+            de: "Vor dem Versuch zeigt die Waage {{m}} g. Im Kolben liegen 0,{{k}} g Holzkohle, ein Ballon verschließt ihn. Die Kohle verbrennt vollständig, dann kühlt alles ab. Was zeigt die Waage jetzt?"
+            en: "Before the experiment the balance shows {{m}} g. The flask holds 0.{{k}} g of charcoal and a balloon closes it. The charcoal burns completely, then everything cools down. What does the balance show now?"
         answer:
           value: "m"
           compare: { number: { unit: { de: g, en: g } } }
         mistakes:
-          - value: "m - k"
+          - value: "m - k / 10"
             message:
               de: Du hast die Kohle abgezogen. Ihre Atome sind nicht weg, sie sitzen jetzt im Gas.
               en: You have subtracted the charcoal. Its atoms are not gone, they are now in the gas.
-          - value: "m + k"
+          - value: "m + k / 10"
             message:
               de: Du hast die Kohle noch einmal dazugezählt. Die Waage hatte sie vorher schon mitgewogen.
               en: You have added the charcoal once more. The balance had already weighed it before.
