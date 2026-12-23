@@ -19,8 +19,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Atome sind sehr kleine Teilchen. Darin stecken noch kleinere, negativ geladene Elektronen.\n\nMan kann sie herausreißen. Das kostet Energie. Sitzen alle gleich fest?",
-                  "en": "Atoms are very small particles. Inside them are even smaller, negatively charged electrons.\n\nYou can tear them off. That takes energy. Are they all held equally firmly?",
+                  "de": "Auf den Schalen eines Atoms sitzen Elektronen. Mit Energie reißt man eines nach dem anderen heraus. Sitzen alle gleich fest?",
+                  "en": "Electrons sit on the shells of an atom. With energy you can tear them out one after another. Are they all held equally firmly?",
                 },
             },
             { "type": "text", "text": { "de": "**Ebene: Teilchen.**", "en": "**Level: particle.**" } },

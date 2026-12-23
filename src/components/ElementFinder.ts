@@ -272,11 +272,17 @@ export function taskText(task: Task, props: TextProps): string {
 export function reason(task: Task, answer: readonly string[], props: TextProps, _lang?: string): string | undefined {
   if (check(task, answer)) return undefined;
   const { labels, elements, groups } = props;
+  // a sentence that would only count zero is left out
+  const withoutZeros = (text: string, counts: Record<string, number>) =>
+    text
+      .split(/(?<=\.)\s+/)
+      .filter((sentence) => !Object.entries(counts).some(([name, n]) => n === 0 && sentence.includes(`{${name}}`)))
+      .join(" ");
   // only how many are wrong or missing: the names would be the result
   const several = (extra: readonly string[], missing: readonly string[]) =>
     labels.reasonGroup === undefined
       ? undefined
-      : fill(labels.reasonGroup, {
+      : fill(withoutZeros(labels.reasonGroup, { extra: extra.length, missing: missing.length }), {
           extra: extra.length,
           missing: missing.length,
         });

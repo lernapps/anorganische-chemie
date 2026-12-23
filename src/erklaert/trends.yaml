@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Eine Lehrkraft lässt drei Metalle mit Wasser reagieren. Kalium reagiert viel heftiger als Lithium.\n\nIhre kleinsten Teilchen heißen Atome. Darin stecken noch kleinere Teilchen, die Elektronen. Außen haben alle drei Atome gleich viele, nämlich eines. Was ist dann verschieden?"
-          en: "A teacher lets three metals react with water. Potassium reacts much more violently than lithium.\n\nTheir smallest particles are called atoms. Inside them are even smaller particles, the electrons. On the outside all three atoms have the same number of them, namely one. So what is different?"
+          de: "Lithium, Natrium und Kalium reagieren mit Wasser, Kalium am heftigsten. Alle drei bestehen aus Atomen. Jedes Atom hat außen genau ein Elektron. Warum reagieren die Metalle trotzdem verschieden stark?"
+          en: "Lithium, sodium and potassium react with water, potassium most violently. All three consist of atoms. Each atom has exactly one electron on the outside. So why do the metals react with different strength?"
   - type: section
     id: entdecken
     title:

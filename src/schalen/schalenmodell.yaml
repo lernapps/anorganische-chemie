@@ -19,8 +19,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Drei weiche Metalle reagieren ähnlich mit Wasser: Lithium, Natrium und Kalium.\n\nSie bestehen aus sehr kleinen Teilchen, den Atomen. Darin stecken noch kleinere Teilchen. Sie heißen Elektronen. Es sind 3, 11 und 19. Warum verhalten sich die Metalle trotzdem so ähnlich?",
-                  "en": "Three soft metals react with water in a similar way: lithium, sodium and potassium.\n\nThey consist of very small particles, atoms. Inside them are even smaller particles. They are called electrons. There are 3, 11 and 19 of them. Why do the metals still behave so alike?",
+                  "de": "Drei weiche Metalle reagieren ähnlich mit Wasser: Lithium, Natrium und Kalium.\n\nSie bestehen aus sehr kleinen Teilchen, den Atomen. In jedem Atom stecken Elektronen: beim Lithium 3, beim Natrium 11, beim Kalium 19. Warum verhalten sich die Metalle trotzdem ähnlich?",
+                  "en": "Three soft metals react with water in a similar way: lithium, sodium and potassium.\n\nThey consist of very small particles, atoms. Every atom contains electrons: 3 in lithium, 11 in sodium, 19 in potassium. So why do the metals behave alike?",
                 },
             },
           ],

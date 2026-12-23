@@ -102,7 +102,7 @@ const labels: Labels = {
   reasonOuter: "Zahl der Außenelektronen bei {name}: {outer}. Gesucht ist {wantedN}.",
   reasonPeriod: "{name} steht in Periode {period}. Gesucht ist Periode {wantedPeriod}.",
   reasonKind: "{name} ist ein {kind}. Gesucht ist ein {wantedKind}.",
-  reasonGroup: "Nicht dazu gehören: {extra}. Noch fehlen: {missing}.",
+  reasonGroup: "Zu viel markiert: {extra}. Noch fehlen: {missing}.",
   solutionOne: "Richtig ist: {names}.",
   solutionSome: "Richtig sind zum Beispiel: {names}.",
   solutionAll: "Richtig sind: {names}.",
@@ -201,13 +201,13 @@ describe("prompt, reason and describe", () => {
   it("needs only the texts of its own type", () => {
     const own: Labels = {
       promptGroup: "Tippe auf alle Elemente dieser Gruppe: {groupName}.",
-      reasonGroup: "Nicht dazu gehören: {extra}. Noch fehlen: {missing}.",
+      reasonGroup: "Zu viel markiert: {extra}. Noch fehlen: {missing}.",
       solutionAll: "Richtig sind: {names}.",
     };
     const props: Props = { ...propsOf("group"), labels: own };
     const task = generate(1, props);
     expect(describeTask(task, props, "de").task).toContain("Gruppe 1");
-    expect(reason(task, [task.wrongSymbol], props, "de")).toContain("Nicht dazu gehören");
+    expect(reason(task, [task.wrongSymbol], props, "de")).toContain("Zu viel markiert");
     expect(() => template({ labels: own, types: ["name"] }, "de")).toThrow("promptName");
   });
 
@@ -244,7 +244,9 @@ describe("prompt, reason and describe", () => {
     const props = propsOf("group");
     const task = generate(4, props);
     const why = reason(task, [task.wrongSymbol], props, "de");
-    expect(why).toBe(`Nicht dazu gehören: 1. Noch fehlen: ${task.target.length}.`);
+    expect(why).toBe(`Zu viel markiert: 1. Noch fehlen: ${task.target.length}.`);
+    // a count of zero is left out
+    expect(reason(task, task.target.slice(1), props, "de")).toBe("Noch fehlen: 1.");
   });
 
   it("asks for the alkali metals without hydrogen", () => {

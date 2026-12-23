@@ -19,6 +19,8 @@ blocks:
           de: "Das Periodensystem ist eine Karte aller Grundstoffe. Darauf stehen Lithium, Natrium und Kalium untereinander.\n\nDie Karte zeigt nur Zahlen und Zeichen. Warum sollten sich diese drei Metalle ähnlich verhalten? Schau zuerst zu, was die Stoffe tun."
           en: "The periodic table is a map of all basic substances. On it, lithium, sodium and potassium stand one below the other.\n\nThe map shows only numbers and symbols. Why should these three metals behave alike? First watch what the substances do."
   - type: section
+    # Beleg zum Verbot: KMK, RiSU, Stand 21.09.2023, I – 3.6, Anmerkung 2 (am 2026-12-23 geöffnet):
+    # https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/1994/1994_09_09-Sicherheit-im-Unterricht.pdf
     id: versuch
     title:
       de: Versuch

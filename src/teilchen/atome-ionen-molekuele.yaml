@@ -307,8 +307,8 @@ blocks:
         id: wann-leuchtet
         text:
           {
-            de: "Du tauchst die Stäbe des Leitfähigkeitsprüfers nacheinander in vier Dinge. Wobei leuchtet die Lampe?",
-            en: "You dip the rods of the conductivity tester into four things, one after the other. When does the lamp light up?",
+            de: "Eine Lehrkraft taucht die Stäbe des Leitfähigkeitsprüfers nacheinander in vier Dinge. Wobei leuchtet die Lampe?",
+            en: "A teacher dips the rods of the conductivity tester into four things, one after the other. When does the lamp light up?",
           }
         options:
           - text: { de: "in geschmolzenes Kaliumbromid (ein Salz)", en: "into molten potassium bromide (a salt)" }

@@ -204,6 +204,9 @@ task must work without its page: an exercise that says "Schau auf die Karte" or 
 - Experiments (`VersuchAnzeige`): the learner guesses before each step, so nothing above or directly below gives the
   result away; the explanation ("So erklärst du es: …") is the last step's sentence (and the end of `nojs`). Trend arrows
   show their sentences after "Auflösen" (`texte.aufloesen`, own extension of C-03).
+- `salz-verhaeltnis` only draws pairs whose salt forms from the elements as the noble gas rule says (no sodium oxide
+  or nitride, no borderline element as non-metal, not the page's example); the reasons stand at `where`. A new pair
+  needs an opened source, and the same list in `ErklaertAufgaben.test.ts`.
 - A wrong answer never gets the result. Every `generated` exercise has `steps` for "Lösung"; a typical mistake that equals
   the answer for some records gets its own data field (`falsch` in `ionen.yaml`, `weiter` in `schalen.yaml`).
 - Tasks use other substances, numbers and elements than the rule, the example and the captions on the same page.

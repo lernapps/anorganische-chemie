@@ -37,14 +37,14 @@ blocks:
             Drei Eigenschaften helfen beim Ordnen:
             - Der **Aggregatzustand** bei Zimmertemperatur (20 °C): fest, flüssig oder gasförmig.
             - Die **Schmelztemperatur**: Ab dieser Temperatur wird ein fester Stoff flüssig.
-            - Die **Siedetemperatur**: Ab dieser Temperatur siedet ein flüssiger Stoff und wird gasförmig.
+            - Die **Siedetemperatur**: Bei dieser Temperatur siedet ein flüssiger Stoff: Auch in seinem Inneren entsteht Gas (bei normalem Luftdruck).
 
             Beim Untersuchen gelten die Regeln zur [Sicherheit beim Experimentieren](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/).
           en: |
             Three properties help to sort substances:
             - The **state of matter** at room temperature (20 °C): solid, liquid or gaseous.
             - The **melting point**: from this temperature a solid becomes liquid.
-            - The **boiling point**: from this temperature a liquid boils and becomes a gas.
+            - The **boiling point**: at this temperature a liquid boils: gas also forms inside it (at normal air pressure).
 
             When you examine substances, follow the rules for [safety in experiments](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/) (German).
       - type: definition
@@ -72,7 +72,7 @@ blocks:
         rowHeaders: true
         rows:
           - [{ de: "Wasser", en: "water" }, { de: "0 °C", en: "0 °C" }, { de: "100 °C", en: "100 °C" }]
-          - [{ de: "Eisen", en: "iron" }, { de: "1539 °C", en: "1539 °C" }, { de: "3070 °C", en: "3070 °C" }]
+          - [{ de: "Eisen", en: "iron" }, { de: "1539 °C", en: "1539 °C" }, { de: "2861 °C", en: "2861 °C" }]
           - [{ de: "Kupfer", en: "copper" }, { de: "1085 °C", en: "1085 °C" }, { de: "2595 °C", en: "2595 °C" }]
           - [{ de: "Aluminium", en: "aluminium" }, { de: "660 °C", en: "660 °C" }, { de: "2470 °C", en: "2470 °C" }]
           - [

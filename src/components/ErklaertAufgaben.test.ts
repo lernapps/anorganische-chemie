@@ -81,11 +81,25 @@ describe("naive solvers", () => {
   });
   it("fail on the ratio of the ions of a salt", () => {
     // The same conditions as `where` in the page.
-    const paare = lies(metallDaten, ["ladung"]).flatMap((m) =>
-      ionen
-        .filter((n) => n.ladung < 0 && m.ladung !== -n.ladung && (m.ladung !== 3 || n.ladung === -2 || n.ladung === -1))
+    const name = (satz: string) => /name:\s*\{\s*de: ([^,\s]+)/.exec(satz)![1]!;
+    const saetze = (daten: string) =>
+      daten
+        .split(/^- /m)
+        .slice(1)
+        .map((s) => ({ name: name(s), ladung: zahl(s, "ladung") }));
+    const erlaubt: Record<string, string[]> = {
+      Lithium: ["Stickstoff", "Sauerstoff"],
+      Natrium: ["Phosphor"],
+      Magnesium: ["Stickstoff", "Phosphor", "Fluor", "Chlor", "Brom"],
+      Calcium: ["Stickstoff", "Phosphor", "Fluor"],
+      Aluminium: ["Sauerstoff", "Fluor", "Schwefel"],
+    };
+    const paare = saetze(metallDaten).flatMap((m) =>
+      saetze(ionenDaten)
+        .filter((n) => n.ladung < 0 && m.ladung !== -n.ladung && erlaubt[m.name]!.includes(n.name))
         .map((n) => ({ m: m.ladung, n: n.ladung })),
     );
+    expect(paare).toHaveLength(14);
     pruefe(paare, (e) => (6 * e.m) / -e.n, naivVerhaeltnis);
   });
 });

@@ -397,8 +397,8 @@ blocks:
               de: "Tippe auf alle Elemente dieser Gruppe: {groupName}."
               en: "Tap every element of this group: {groupName}."
             reasonGroup:
-              de: "Nicht dazu gehören: {extra}. Noch fehlen: {missing}. Lies in der Regel nach, in welcher Spalte die Gruppe steht."
-              en: "Marked that do not belong: {extra}. Still missing: {missing}. Read in the rule which column the group is in."
+              de: "Zu viel markiert: {extra}. Noch fehlen: {missing}. Lies in der Regel nach, in welcher Spalte die Gruppe steht."
+              en: "Marked too many: {extra}. Still missing: {missing}. Read in the rule which column the group is in."
             solutionAll:
               de: "Richtig sind: {names}."
               en: "The right answers are: {names}."

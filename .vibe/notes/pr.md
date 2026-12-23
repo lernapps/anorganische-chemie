@@ -47,8 +47,7 @@
 - 20: Lea (Daltons Atome) bleibt ohne Alter und Fortsetzung: erzählerisch, kein Lernfehler.
 - 21: „Worum geht es?“ auf der ersten Seite zeigt die Einleitung der App: Verhalten der Vorlage.
 - 22: „Richtige Antwort: 3“ ohne „+“: die Vorlage formatiert Zahlen ohne Vorzeichen.
-- 23: Siedetemperaturen Eisen 3070 °C / Kupfer 2595 °C stehen so in de.wikipedia (Quelle im Kopf von `stoffe.yaml`);
-  Abgleich mit anderen Tabellen offen (Fachprüfung).
+- 23: erledigt: Eisen siedet bei 2861 °C (Klett, „Chemische Elemente“); Kupfer 2595 °C (Klett: 2600 °C).
 
 ## Lernprüfung (`.vibe/lernpruefung.md`): Funde 1–6 behoben, dazu 7, 9, 12–15, 18, 19; nicht behoben
 - 8 (`hauptgruppen` vor seinem Stoff): Umbau über zwei Kapitel, nicht billig; `ahead: schalenmodell` deckt es formal.

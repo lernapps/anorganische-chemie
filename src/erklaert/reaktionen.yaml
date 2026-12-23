@@ -333,7 +333,16 @@ blocks:
         where:
           - n.ladung < 0
           - m.ladung != 0 - n.ladung
-          - m.name != "Aluminium" or n.name == "Sauerstoff" or n.name == "Fluor"
+          # Selen ist auf der Karte ein Grenzfall, die Aufgabe sagt "Nichtmetall".
+          - n.name != "Selen"
+          # Natrium verbrennt vor allem zum Peroxid, mit Stickstoff reagiert es so nicht; mit Schwefel entstehen leicht
+          # Polysulfide. Nur das Phosphid entsteht aus den Elementen (de.wikipedia, Natriumphosphid).
+          - m.name != "Natrium" or n.name == "Phosphor"
+          # Lithium: Nitrid und Oxid entstehen aus den Elementen (de.wikipedia, Lithiumnitrid, Lithiumoxid).
+          - m.name != "Lithium" or n.name == "Stickstoff" or n.name == "Sauerstoff"
+          # Calcium und Chlor ist das Beispiel der Seite; ohne Brom ist keine Antwort häufiger als 30 %.
+          - m.name != "Calcium" or n.name != "Chlor" and n.name != "Brom"
+          - m.name != "Aluminium" or n.name == "Sauerstoff" or n.name == "Fluor" or n.name == "Schwefel"
         task:
           text:
             de:
