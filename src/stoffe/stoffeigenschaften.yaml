@@ -57,6 +57,29 @@ blocks:
         explanation:
           de: Die Temperatur, bei der ein flüssiger Stoff gasförmig wird. Für einen Reinstoff ist sie immer gleich.
           en: The temperature at which a liquid becomes gaseous. For a pure substance it is always the same.
+      - type: table
+        caption:
+          de: Schmelz- und Siedetemperatur einiger Stoffe
+          en: Melting and boiling points of some substances
+        header:
+          - { de: Stoff, en: Substance }
+          - { de: Schmelztemperatur, en: Melting point }
+          - { de: Siedetemperatur, en: Boiling point }
+        rowHeaders: true
+        rows:
+          - [{ de: "Wasser", en: "water" }, { de: "0 °C", en: "0 °C" }, { de: "100 °C", en: "100 °C" }]
+          - [{ de: "Eisen", en: "iron" }, { de: "1539 °C", en: "1539 °C" }, { de: "3070 °C", en: "3070 °C" }]
+          - [{ de: "Kupfer", en: "copper" }, { de: "1085 °C", en: "1085 °C" }, { de: "2595 °C", en: "2595 °C" }]
+          - [{ de: "Aluminium", en: "aluminium" }, { de: "660 °C", en: "660 °C" }, { de: "2470 °C", en: "2470 °C" }]
+          - [
+              { de: "Kochsalz (Natriumchlorid)", en: "table salt (sodium chloride)" },
+              { de: "801 °C", en: "801 °C" },
+              { de: "1461 °C", en: "1461 °C" },
+            ]
+          - [{ de: "Ethanol", en: "ethanol" }, { de: "−115 °C", en: "−115 °C" }, { de: "78 °C", en: "78 °C" }]
+          - [{ de: "Sauerstoff", en: "oxygen" }, { de: "−218 °C", en: "−218 °C" }, { de: "−183 °C", en: "−183 °C" }]
+          - [{ de: "Quecksilber", en: "mercury" }, { de: "−39 °C", en: "−39 °C" }, { de: "357 °C", en: "357 °C" }]
+          - [{ de: "Stickstoff", en: "nitrogen" }, { de: "−210 °C", en: "−210 °C" }, { de: "−196 °C", en: "−196 °C" }]
       - type: note
         title:
           de: Merkhilfe
@@ -120,9 +143,9 @@ blocks:
           en: Compare 20 °C with the melting point and the boiling point of {{e.name}}.
         steps:
           - de: "{{e.name}} schmilzt bei {{e.schmelz}} °C und siedet bei {{e.siede}} °C."
-            en: "{{e.name}} melts at {{e.schmelz}} °C and boils at {{e.siede}} °C."
+            en: "Look up {{e.name}}: it melts at {{e.schmelz}} °C and boils at {{e.siede}} °C."
           - de: Bei 20 °C ist {{e.name}} also {{answer}}.
-            en: So at 20 °C {{e.name}} is {{answer}}.
+            en: "So at 20 °C the state of {{e.name}} is: {{answer}}."
       - type: generated
         id: siedetemperatur-ordnen
         practice:
@@ -198,3 +221,56 @@ blocks:
               de: Kupfer (Wikipedia)
               en: Copper (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Kupfer
+      - type: generated
+        id: stoff-erkennen
+        practice:
+          de: "Erkenne den Stoff, mit immer neuen Werten:"
+          en: "Recognise the substance, with new values every time:"
+        given: { e: { pick: 1, from: { data: stoffe } } }
+        task:
+          text:
+            de: "Ein Reinstoff schmilzt bei {{e.schmelz}} °C und siedet bei {{e.siede}} °C. Welcher Stoff ist es?"
+            en: "A pure substance melts at {{e.schmelz}} °C and boils at {{e.siede}} °C. Which substance is it?"
+        answer:
+          value: e.name
+          compare:
+            choice:
+              - { de: "Wasser", en: "water" }
+              - { de: "Eisen", en: "iron" }
+              - { de: "Kupfer", en: "copper" }
+              - { de: "Aluminium", en: "aluminium" }
+              - { de: "Kochsalz (Natriumchlorid)", en: "table salt (sodium chloride)" }
+              - { de: "Ethanol", en: "ethanol" }
+              - { de: "Sauerstoff", en: "oxygen" }
+              - { de: "Quecksilber", en: "mercury" }
+              - { de: "Stickstoff", en: "nitrogen" }
+        hint:
+          de: Suche in der Tabelle den Stoff, bei dem beide Werte passen.
+          en: Look in the table for the substance where both values fit.
+        steps:
+          - de: "Beide Werte zusammen passen nur zu einem Stoff: {{answer}}."
+            en: "Both values together fit only one substance: {{answer}}."
+      - type: single-choice
+        id: thermometer-fluessigkeit
+        text:
+          de: In einer Gefriertruhe sind es −80 °C. Welche Flüssigkeit darf in einem Thermometer stecken, das dort messen soll?
+          en: It is −80 °C inside a freezer. Which liquid can be used in a thermometer that has to measure there?
+        options:
+          - text: { de: "Ethanol, weil es dort noch flüssig ist.", en: "Ethanol, because it is still liquid there." }
+            correct: true
+            info:
+              de: Die Flüssigkeit darf nicht erstarren. Die Schmelztemperatur muss also unter −80 °C liegen.
+              en: The liquid must not freeze. So its melting point has to be below −80 °C.
+          - text: { de: "Quecksilber, weil es bei 20 °C flüssig ist.", en: "Mercury, because it is liquid at 20 °C." }
+            correct: false
+            info:
+              de: Bei 20 °C flüssig reicht nicht. Vergleiche die Schmelztemperatur mit −80 °C.
+              en: Liquid at 20 °C is not enough. Compare the melting point with −80 °C.
+          - text: { de: "Wasser, weil es erst bei 100 °C siedet.", en: "Water, because it boils only at 100 °C." }
+            correct: false
+            info:
+              de: Die Siedetemperatur hilft in der Kälte nicht. Vergleiche die Schmelztemperatur mit −80 °C.
+              en: The boiling point does not help in the cold. Compare the melting point with −80 °C.
+        explanation:
+          de: Eine Thermometerflüssigkeit muss im ganzen Messbereich flüssig sein.
+          en: A thermometer liquid has to be liquid over the whole measuring range.

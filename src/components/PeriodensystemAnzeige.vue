@@ -290,6 +290,9 @@ const setzeGruppen = (index: number) => (alle.value = index === 1);
 <style>
 .ps {
   display: grid;
+  /* else the column grows as wide as the whole map and pushes the page sideways */
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
   gap: 0.5rem;
 }
 .ps-frage {
