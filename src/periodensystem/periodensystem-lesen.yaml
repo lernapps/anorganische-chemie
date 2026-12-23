@@ -14,9 +14,9 @@ blocks:
       - type: text
         text:
           de: |
-            Im Chemieraum steht ein Glas. Auf dem Etikett steht nur **Na**. Was ist darin? Die Antwort findest du auf einer Karte: dem **Periodensystem**. Es ordnet alle Elemente, also die Grundstoffe, aus denen alle anderen Stoffe bestehen. Jedes Element hat darin seinen festen Platz.
+            Im Chemieraum steht ein Glas. Auf dem Etikett steht nur **Na**. Was ist darin? Die Antwort findest du auf einer Karte: dem **Periodensystem**. Es ordnet alle Elemente, die Grundstoffe aller Stoffe. Jedes hat darin seinen festen Platz.
           en: |
-            There is a jar in the chemistry room. The label only says **Na**. What is inside? You find the answer on a map: the **periodic table**. It puts all elements in order, the basic substances that all other substances are made of. Every element has its fixed place in it.
+            There is a jar in the chemistry room. The label only says **Na**. What is inside? You find the answer on a map: the **periodic table**. It puts all elements in order, the basic substances of all matter. Each has its fixed place in it.
   - type: section
     id: entdecken
     title: { de: Die Karte, en: The map }
@@ -24,15 +24,15 @@ blocks:
       - type: text
         text:
           de: |
-            **Ebene: Formel.** Die Karte zeigt Zeichen für Elemente, nicht die Stoffe selbst.
+            **Ebene: Formel**, also Zeichen: Die Karte zeigt Zeichen für Elemente, nicht die Stoffe selbst.
 
-            **Das siehst du:** Jedes Feld ist ein Element mit seinem Symbol. Oben stehen die Nummern der Spalten.
+            **Das siehst du:** Jedes Feld ist ein Element mit seinem Symbol. Oben stehen die Nummern der Spalten: römisch die Hauptgruppe, darunter die Gruppe. Links stehen die Nummern der Zeilen. Die Farbe zeigt die Art: Metall, Nichtmetall oder Grenzfall (Halbmetall), mehr dazu auf [Metalle und Nichtmetalle](/periodensystem/metalle-nichtmetalle/). „Nicht erforscht“ heißt: Von diesem Element wurden erst wenige Atome hergestellt.
 
             **Das bedienst du:** Tippe auf ein Feld. Darunter nennt ein Satz Name, Ordnungszahl, Periode, Gruppe und Atommasse. Mit „Atommasse“ zeigt die Karte die Massen in den Feldern, auf schmalen Bildschirmen in einer Liste darunter.
           en: |
-            **Level: formula.** The map shows signs for elements, not the substances themselves.
+            **Level: formula**, that is, signs: the map shows signs for elements, not the substances themselves.
 
-            **What you see:** every box is one element with its symbol. The numbers of the columns are at the top.
+            **What you see:** every box is one element with its symbol. The numbers of the columns are at the top: the roman numeral of the main group, the group below it. The numbers of the rows are on the left. The colour shows the kind: metal, non-metal or borderline case (metalloid), more on [Metals and non-metals](/periodensystem/metalle-nichtmetalle/). “Not studied” means: only a few atoms of this element have ever been made.
 
             **What you can do:** tap a box. A sentence below names the element, its atomic number, period, group and atomic mass. With “Atomic mass” the map shows the masses in the boxes, on narrow screens in a list below.
       - type: vue-component
@@ -49,7 +49,7 @@ blocks:
             sichtMasse: { de: "Atommasse", en: "Atomic mass" }
             nummer: { de: "Ordnungszahl", en: "Atomic number" }
             periode: { de: "{n}. Periode", en: "period {n}" }
-            hauptgruppe: { de: "{n}. Hauptgruppe", en: "main group {n}" }
+            hauptgruppe: { de: "{n}. Hauptgruppe (Gruppe {g})", en: "main group {n} (group {g})" }
             nebengruppe: { de: "Nebengruppe", en: "transition group" }
             masseName: { de: "Atommasse", en: "Atomic mass" }
             ohne: { de: "nicht angegeben", en: "not given" }
@@ -85,8 +85,8 @@ blocks:
       - type: definition
         term: { de: Atommasse, en: Atomic mass }
         explanation:
-          de: Die Atommasse sagt, wie schwer ein Atom eines Elements im Mittel ist. Ihre Einheit heißt u. Ein Atom ist ein kleinstes Teilchen eines Elements.
-          en: The atomic mass tells how heavy an atom of an element is on average. Its unit is called u. An atom is a smallest particle of an element.
+          de: Die Atommasse sagt, wie schwer ein Atom eines Elements im Durchschnitt ist, denn nicht alle Atome eines Elements sind gleich schwer. Ihre Einheit heißt u.
+          en: The atomic mass tells how heavy an atom of an element is on average, because not all atoms of an element are equally heavy. Its unit is called u.
       - type: figure
         image: images/kartenfeld.svg
         source: { de: eigene Zeichnung, en: own drawing }
@@ -100,11 +100,11 @@ blocks:
       - type: text
         text:
           de: |
-            Die **Ordnungszahl** ist die Nummer eines Elements auf der Karte. Nach ihr sind die Elemente geordnet: in jeder Zeile von links nach rechts. Eine neue Zeile beginnt so, dass ähnliche Elemente untereinander stehen.
+            Die **Ordnungszahl** ist die Nummer eines Elements auf der Karte. Sie ist auch die Zahl der Protonen, also der positiv geladenen Teilchen, in einem Atom. Mehr dazu auf der Seite zum Atombau. Nach der Ordnungszahl sind die Elemente geordnet: in jeder Zeile von links nach rechts. Eine neue Zeile beginnt so, dass ähnliche Elemente untereinander stehen.
 
             Die **Hauptgruppen** sind die Spalten mit den römischen Zahlen I bis VIII. Darunter steht die Nummer der Gruppe: 1, 2 und 13 bis 18.
           en: |
-            The **atomic number** is the number of an element on the map. The elements are ordered by it, in every row from left to right. A new row starts so that similar elements stand below each other.
+            The **atomic number** is the number of an element on the map. It is also the number of protons, the positively charged particles, in an atom. You learn more on the page about the structure of the atom. The elements are ordered by the atomic number, in every row from left to right. A new row starts so that similar elements stand below each other.
 
             The **main groups** are the columns with the roman numerals I to VIII. Below them is the number of the group: 1, 2 and 13 to 18.
   - type: section
@@ -117,17 +117,17 @@ blocks:
           - type: text
             text:
               de: |
-                Suche das Feld **C**. Es steht in der 2. Zeile, also in Periode 2. Seine Spalte trägt oben IV und 14: Hauptgruppe IV, Gruppe 14. Die Ordnungszahl ist 6. Die Atommasse ist 12,011 u.
+                Suche das Feld **C**. Es steht in der 2. Zeile, also in Periode 2. Seine Spalte trägt oben IV und 14: Hauptgruppe IV, Gruppe 14. Die Ordnungszahl ist 6. Die Atommasse ist 12,011 u. Und das Glas mit **Na**? Darin ist Natrium.
               en: |
-                Find the box **C**. It is in the 2nd row, so in period 2. Its column has IV and 14 at the top: main group IV, group 14. The atomic number is 6. The atomic mass is 12.011 u.
+                Find the box **C**. It is in the 2nd row, so in period 2. Its column has IV and 14 at the top: main group IV, group 14. The atomic number is 6. The atomic mass is 12.011 u. And the jar with **Na**? It holds sodium.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
     blocks:
       - type: text
         text:
-          de: "**Nach dem Namen:** Finde das Element, dessen Namen du liest."
-          en: "**By name:** Find the element whose name you read."
+          de: "**Nach dem Namen:** Finde das Element, dessen Namen du liest. Kennst du sein Symbol nicht? Tippe in der [großen Karte](/periodensystem/periodensystem-lesen/#entdecken) Felder an und lies die Namen."
+          en: "**By name:** Find the element whose name you read. You do not know its symbol? Tap boxes in the [big map](/periodensystem/periodensystem-lesen/#entdecken) and read the names."
       - type: vue-component
         component: ElementFinder
         id: element-finden
@@ -333,13 +333,24 @@ blocks:
           de: Die Periode ist die Zeile. Suche Natrium und geh in dieser Zeile entlang.
           en: The period is the row. Find sodium and go along its row.
         links:
-          - title: { de: Periodensystem (Wikipedia), en: "Periodic table (Wikipedia, German)" }
-            url: https://de.wikipedia.org/wiki/Periodensystem
+          - title: { de: Periodensystem (Wikipedia), en: "Periodic table (Wikipedia)" }
+            url:
+              { de: "https://de.wikipedia.org/wiki/Periodensystem", en: "https://en.wikipedia.org/wiki/Periodic_table" }
+      - type: text
+        text:
+          de: "**Ablesen:** Nimm dafür die [große Karte bei „Die Karte“](/periodensystem/periodensystem-lesen/#entdecken). Nur sie nennt Atommasse und Gruppe."
+          en: "**Reading off:** Use the [big map under “The map”](/periodensystem/periodensystem-lesen/#entdecken). Only it names atomic mass and group."
       - type: generated
         id: atommasse-ablesen
         given:
           e: { pick: 1, from: { data: elemente } }
-        where: ["e.nummer > 1", "e.nummer <= 36"]
+        where:
+          [
+            "e.gruppe <= 2 or e.gruppe >= 13",
+            "e.nummer > 1",
+            "e.nummer <= 54",
+            "round(e.masse, 1) != round(e.masse, 0)",
+          ]
         task:
           text:
             de: "Wie groß ist die Atommasse von {{e.name}} ({{e.symbol}})? Gib sie in u an, auf eine Stelle nach dem Komma gerundet."
@@ -352,12 +363,16 @@ blocks:
             message:
               de: Das ist die Ordnungszahl. Gefragt ist die Atommasse, sie steht im Satz unter der Karte.
               en: That is the atomic number. You are asked for the atomic mass, it is in the sentence below the map.
+          - value: "round(e.masse, 0)"
+            message:
+              de: Du hast auf eine ganze Zahl gerundet. Verlangt ist eine Stelle nach dem Komma.
+              en: You have rounded to a whole number. One decimal place is asked for.
         practice:
           de: "Lies auf der Karte die Atommasse ab, mit immer neuen Elementen:"
           en: "Read the atomic mass from the map, with new elements every time:"
         hint:
-          de: Tippe auf das Element. Der Satz unter der Karte nennt die Atommasse.
-          en: Tap the element. The sentence below the map names its atomic mass.
+          de: Tippe in der großen Karte bei „Die Karte“ auf das Element. Der Satz darunter nennt die Atommasse. Runde sie auf eine Stelle nach dem Komma.
+          en: Tap the element in the big map under “The map”. The sentence below it names the atomic mass. Round it to one decimal place.
       - type: generated
         id: hauptgruppe-ablesen
         given:
@@ -383,5 +398,5 @@ blocks:
           de: "Lies auf der Karte die Hauptgruppe ab, mit immer neuen Elementen:"
           en: "Read the main group from the map, with new elements every time:"
         hint:
-          de: Suche das Element und schau, welche römische Zahl über seiner Spalte steht.
-          en: Find the element and look which roman numeral is above its column.
+          de: Suche das Element in der großen Karte bei „Die Karte“ und schau, welche römische Zahl über seiner Spalte steht.
+          en: Find the element in the big map under “The map” and look which roman numeral is above its column.

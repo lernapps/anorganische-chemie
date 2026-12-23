@@ -17,7 +17,13 @@ const alle = daten
 // Dieselben Bedingungen wie `where` in periodensystem-lesen.yaml.
 const fragen: Record<Aufgabe, { pool: typeof alle; loesung: (e: (typeof alle)[number]) => number }> = {
   "atommasse-ablesen": {
-    pool: alle.filter((e) => e.nummer > 1 && e.nummer <= 36),
+    pool: alle.filter(
+      (e) =>
+        (e.gruppe <= 2 || e.gruppe >= 13) &&
+        e.nummer > 1 &&
+        e.nummer <= 54 &&
+        Math.round(e.masse * 10) !== Math.round(e.masse) * 10,
+    ),
     loesung: (e) => Math.round(e.masse * 10) / 10,
   },
   "hauptgruppe-ablesen": {

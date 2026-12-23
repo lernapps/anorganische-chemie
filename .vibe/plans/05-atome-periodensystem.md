@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { accessible: 1, checks-pass: 3 }
+failedChecks: { accessible: 1, checks-pass: 5 }
 ---
 
 # Increment: Atome und Periodensystem (Issue lernapps/apps#420)
@@ -120,7 +120,7 @@ keine Klassenstufe in Texten, Titel oder Katalog; Schreibweisen nach epic/regeln
 |---|---|
 | C-03 | fertig (Tests, `lernapps check`, Browser DE/EN, 360 px, dunkel); auf `metalle-nichtmetalle` eingebunden (Sicht `art`), `masse`/`en` nur vorübergehend im Browser geprüft |
 | Update | Tooling 0.27.0 und Templates 0.45.6 schon aktuell, nichts zu ändern |
-| Slice 1 `periodensystem-lesen` | gebaut (Musterseite), `lernapps check` grün; Lerncheck durch frischen Agenten offen |
+| Slice 1 `periodensystem-lesen` | gebaut (Musterseite), Lerncheck durch frischen Agenten erledigt, Funde behoben |
 | C-01 `kugel`, `atom`, `ion` | fertig (Commit d16f97a, anderer Agent; Schnittstelle `komponenten/teilchen-anzeige/README.md`), noch auf keiner Seite |
 | Kapitel 1–5 sonst | offen |
 
@@ -170,7 +170,23 @@ teilchen, schalen, erklaert; stoffe bleibt), `app-content`, `LICENSE`, die zwei 
 - Ansehen: `npx vp build && npx --no -- lernapps screenshots --desktop --out <scratchpad>`; Abschnitte sind in der
   App ggf. einzeln sichtbar (`#entdecken`).
 
+Lehren aus dem Lerncheck der Musterseite (Kapitel-Agenten: vorher lesen):
+
+- Aufgaben ziehen nur Elemente, die die Seite zeigt (`nebengruppen: aus` → `where` auf Gruppe 1–2 und 13–18).
+- Antworten zeigt die Plattform ohne Nachkomma-Null (16 statt 16,0): bei „eine Stelle“ solche Werte per `where`
+  ausschließen; `mistakes` auch für die falsche Rundung.
+- Text und Hinweis sagen, wo man abliest („große Karte bei …“, mit Link), wenn die Karte weit weg ist.
+- Was die Seite zeigt, erklärt sie dort: Farben, Zahlenreihen, „nicht erforscht“, Namen zu Symbolen. Wortlaut wie
+  versprochen (Satz nennt Hauptgruppe und Gruppe).
+- Fachwort an Bekanntes anschließen (Ordnungszahl = Protonenzahl); nichts doppelt, keine Wörter wie „im Mittel“.
+- Felder auf 320 px: Zahl und Symbol untereinander, Höhe 44 px; Zeilen und Spalten beschriftet.
+- Links zu Wikipedia je Sprache (`url: { de: …, en: … }`); SVG mit `width`/`height`, sonst wird es riesig.
+
 ### Funde an Vorlage, Werkzeug, Karte
+
+- Generated-Aufgabe: bei falscher Zahl ohne passenden `mistakes`-Eintrag nur „Lies dazu noch einmal nach“, der
+  `hint` steht zugeklappt; kein eigener Text für „sonst“. Die Lösung zeigt keine Nachkomma-Null.
+- C-03 geändert (Kopiervorlage nachziehen): Zeilennummern, Platzhalter `{g}` (Gruppe) in `texte.hauptgruppe`.
 
 - C-03 `auswahl`: die Runtime hält jeden `string`-Prop für einen Lerntext; nötig ist `/** @verbatim */`.
 - C-03 bei 360 px mit Nebengruppen: Felder ca. 16 × 30 px (Spec sieht dafür das Auswahlfeld vor).
@@ -274,8 +290,8 @@ mit „Das siehst du“ und danach „So erklärst du es“. Marke Stoff/Teilche
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
 - [x] Load skill `lernapps-<archetype>` and the content guide.
 <!-- archetype: code-start -->
-- [ ] C-01 kopieren (vorgaben, konzepte/komponenten/C-01) und um die Modelle `atom` und `ion` erweitern (allein, vor Kapitel 3).
-- [ ] Musterseite: Lerncheck durch einen frischen Agenten als Lernender (Skill lernapps-learner-check).
+- [x] C-01 kopieren (vorgaben, konzepte/komponenten/C-01) und um die Modelle `atom` und `ion` erweitern (allein, vor Kapitel 3).
+- [x] Musterseite: Lerncheck durch einen frischen Agenten als Lernender (Skill lernapps-learner-check).
 - [ ] Vor dem PR: neuer Agent als Kind der Zielstufe (de und en).
 - [ ] Vor dem PR: neuer Agent prüft Chemie, Sicherheit und Bildrechte.
 - [ ] PR `work` → `main` mit Funden und Ungeprüftem; kein Merge, kein Veröffentlichen, kein Katalog.
