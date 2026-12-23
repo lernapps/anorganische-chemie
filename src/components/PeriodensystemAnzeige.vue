@@ -384,17 +384,25 @@ const setzeGruppen = (index: number) => (alle.value = index === 1);
     font-size: 0.875rem;
     overflow-wrap: anywhere;
   }
+  /* 18 columns: about 15px each. Thin gaps and borders, so that both letters of a symbol fit. */
+  .ps-tafel.ps-alle {
+    gap: 1px;
+  }
   .ps-alle .ps-feld {
     min-height: 1.875rem;
-    font-size: 0.55rem;
-    letter-spacing: -0.03em;
+    border-width: 1px;
+    font-size: 0.5rem;
+    letter-spacing: -0.04em;
     white-space: nowrap;
   }
   .ps-alle .ps-kopf {
     font-size: 0.5rem;
   }
-  .ps-alle .ps-feld.ps-grenzfall {
-    border-width: 3px;
+  /* A double border needs 3px: dotted instead, in the map and in its legend. */
+  .ps-alle .ps-feld.ps-grenzfall,
+  .ps-alle ~ .ps-legende .ps-grenzfall {
+    border-style: dotted;
+    border-width: 1px;
   }
   .ps-liste {
     display: block;
