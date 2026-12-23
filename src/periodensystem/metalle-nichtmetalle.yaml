@@ -9,16 +9,115 @@ competencies: [metalle-und-nichtmetalle]
 blocks:
   - type: section
     id: warum
-    title:
-      de: Warum
-      en: Why
+    title: { de: Warum, en: Why }
     blocks:
       - type: text
         text:
           de: |
-            Ein Metalllöffel, eine Plastiktüte, ein Stück Schwefel: Stoffe verhalten sich sehr verschieden. Viel davon hängt davon ab, ob ein Element ein Metall ist.
+            In einer Kiste liegen ein Kupferblech, ein Eisenstück und gelber Schwefel. Alle drei sind **Elemente**, also Grundstoffe. Für ein neues Kabel kommt aber nicht jeder davon in Frage. Welcher Stoff leitet Strom? Schau dir den Versuch an und rate vor jedem Schritt: Leuchtet die Lampe?
           en: |
-            A metal spoon, a plastic bag, a piece of sulfur: substances behave very differently. A lot of it depends on whether an element is a metal.
+            A box holds a sheet of copper, a piece of iron and some yellow sulfur. All three are **elements**, that is, basic substances. But not each of them will do for a new cable. Which substance conducts electricity? Watch the experiment and guess before each step: will the lamp light up?
+  - type: section
+    id: versuch
+    title: { de: Versuch, en: Experiment }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Ebene: Stoff**, also das, was du sehen und anfassen kannst.
+
+            **Das siehst du:** ein Becherglas, zwei Stäbe und eine Lampe. Die Stäbe berühren unten im Glas einen Stoff. Die Lampe leuchtet nur, wenn Strom durch den Stoff fließt. Man sagt dann: Der Stoff **leitet** Strom.
+
+            **Das bedienst du:** Tippe auf „Nächster Schritt“.
+          en: |
+            **Level: substance**, that is, what you can see and touch.
+
+            **What you see:** a beaker, two rods and a lamp. At the bottom of the beaker the rods touch a substance. The lamp only lights up if current flows through the substance. We then say: the substance **conducts** electricity.
+
+            **What you can do:** tap “Next step”.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [leitfaehigkeit]
+          sicherheit: [schutzbrille, ghs07]
+          texte:
+            bild:
+              {
+                de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                en: "Set-up of the experiment. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit:
+              schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+              ghs07: { de: Schwefel reizt die Haut, en: Sulfur irritates the skin }
+            lampeAn: { de: Lampe an, en: Lamp on }
+            lampeAus: { de: Lampe aus, en: Lamp off }
+          schritte:
+            - satz:
+                {
+                  de: "Die Stäbe berühren ein rotbraunes Stück Kupfer. Die Lampe leuchtet.",
+                  en: "The rods touch a red-brown piece of copper. The lamp lights up.",
+                }
+              inhalt: { feststoff: braun }
+              stand: { lampe: true }
+            - satz:
+                {
+                  de: "Die Stäbe berühren ein graues Stück Eisen. Die Lampe leuchtet.",
+                  en: "The rods touch a grey piece of iron. The lamp lights up.",
+                }
+              inhalt: { feststoff: grau }
+              stand: { lampe: true }
+            - satz:
+                {
+                  de: "Die Stäbe berühren gelben Schwefel. Die Lampe bleibt aus.",
+                  en: "The rods touch yellow sulfur. The lamp stays off.",
+                }
+              inhalt: { feststoff: gelb }
+              stand: { lampe: false }
+        nojs:
+          de: |
+            Versuch: Zwei Stäbe mit einer Lampe berühren nacheinander drei Stoffe in einem Becherglas. Bei Kupfer und bei Eisen leuchtet die Lampe, bei Schwefel bleibt sie aus.
+          en: |
+            Experiment: two rods connected to a lamp touch three substances in a beaker, one after the other. With copper and with iron the lamp lights up, with sulfur it stays off.
+      - type: text
+        text:
+          de: |
+            **So erklärst du es:** Kupfer und Eisen leiten Strom. Das ist typisch für **Metalle**. Schwefel leitet nicht. Er ist ein **Nichtmetall**. Die Eigenschaft gilt für den Stoff: Ein einzelnes Atom, also ein winziges Teilchen des Elements, leitet keinen Strom und glänzt nicht.
+          en: |
+            **How to explain it:** copper and iron conduct electricity. That is typical of **metals**. Sulfur does not conduct. It is a **non-metal**. The property belongs to the substance: a single atom, a tiny particle of the element, does not conduct current and does not shine.
+      - type: multiple-choice
+        id: versuch-beobachtung
+        text:
+          de: Welche Sätze sagen nur, was man im Versuch sieht?
+          en: Which sentences only say what you see in the experiment?
+        options:
+          - text: { de: Beim Eisen leuchtet die Lampe., en: With iron the lamp lights up. }
+            correct: true
+            info: { de: Das Leuchten kannst du sehen., en: You can see the light. }
+          - text:
+              {
+                de: Der gelbe Stoff bringt die Lampe nicht zum Leuchten.,
+                en: The yellow substance does not make the lamp light up.,
+              }
+            correct: true
+            info: { de: Farbe und dunkle Lampe kannst du sehen., en: You can see the colour and the dark lamp. }
+          - text: { de: Kupfer ist ein Metall., en: Copper is a metal. }
+            correct: false
+            info:
+              de: Das ist eine Deutung. Du schließt es aus dem, was du siehst, und aus dem, was du weißt.
+              en: That is an interpretation. You conclude it from what you see and what you know.
+          - text: { de: "Ein Atom Schwefel leitet keinen Strom.", en: "One atom of sulfur does not conduct current." }
+            correct: false
+            info:
+              de: Ein einzelnes Atom siehst du im Versuch nicht. Du siehst nur den Stoff.
+              en: You cannot see a single atom in the experiment. You only see the substance.
+        explanation:
+          de: Eine Beobachtung sagt, was du siehst oder hörst. Eine Deutung sagt, was das bedeutet.
+          en: An observation says what you see or hear. An interpretation says what it means.
   - type: section
     id: entdecken
     title:
@@ -28,9 +127,17 @@ blocks:
       - type: text
         text:
           de: |
-            Jede Farbe und jeder Rand stehen für eine Art. Tippe auf ein Element. Schalte dann die Nebengruppen dazu: Was fällt dir auf?
+            **Ebene: Formel**, also Zeichen: Die Karte zeigt Zeichen für Elemente, nicht die Stoffe selbst.
+
+            **Das siehst du:** Farbe und Rand eines Feldes zeigen die Art: Metall, Nichtmetall oder Grenzfall (Halbmetall). „Nicht erforscht“ heißt: Von diesem Element wurden erst wenige Atome hergestellt. Die **Hauptgruppen** sind die Spalten mit den römischen Zahlen, die **Nebengruppen** die Spalten dazwischen.
+
+            **Das bedienst du:** Tippe auf ein Feld. Schalte dann „mit Nebengruppen“ dazu: Welche Art ist dort am häufigsten?
           en: |
-            Each colour and border stands for a kind of element. Tap an element. Then add the transition groups: what do you notice?
+            **Level: formula**, that is, signs: the map shows signs for elements, not the substances themselves.
+
+            **What you see:** the colour and border of a box show the kind: metal, non-metal or borderline case (metalloid). “Not studied” means: only a few atoms of this element have ever been made. The **main groups** are the columns with roman numerals, the **transition groups** the columns in between.
+
+            **What you can do:** tap a box. Then switch on “with transition groups”: which kind is the most common there?
       - type: vue-component
         component: PeriodensystemAnzeige
         props:
@@ -60,37 +167,59 @@ blocks:
             The periodic table as a map: rows are periods, columns are groups. Metals are on the left and in the middle, non-metals at the top right, plus hydrogen at the top left. Borderline cases (metalloids) such as boron, silicon and arsenic form a slanting staircase in between. All elements of the transition groups are metals or not yet studied.
   - type: section
     id: regel
-    title:
-      de: Regel
-      en: Rule
+    title: { de: Regel, en: Rule }
     blocks:
       - type: definition
-        term:
-          de: Metall
-          en: Metal
+        term: { de: Metall, en: Metal }
         explanation:
           de: Metalle leiten Strom und Wärme gut, lassen sich zu Blechen und Drähten verformen und haben metallischen Glanz.
           en: Metals conduct electricity and heat well, can be formed into sheets and wires and have a metallic lustre.
       - type: definition
-        term:
-          de: Nichtmetall
-          en: Non-metal
+        term: { de: Nichtmetall, en: Non-metal }
         explanation:
-          de: Nichtmetalle haben diese Metalleigenschaften nicht. Beispiele sind Wasserstoff, Kohlenstoff, Stickstoff, Sauerstoff und Schwefel.
-          en: Non-metals do not have these metal properties. Examples are hydrogen, carbon, nitrogen, oxygen and sulfur.
+          de: Nichtmetallen fehlen diese Eigenschaften, also gute Leitfähigkeit, Glanz und gute Verformbarkeit. Beispiele sind Wasserstoff, Sauerstoff und Schwefel.
+          en: Non-metals lack these properties, that is, good conductivity, lustre and good formability. Examples are hydrogen, oxygen and sulfur.
       - type: definition
-        term:
-          de: Halbmetall
-          en: Metalloid
+        term: { de: Halbmetall, en: Metalloid }
         explanation:
-          de: Halbmetalle stehen im Periodensystem zwischen Metallen und Nichtmetallen und lassen sich keiner Gruppe eindeutig zuordnen. Beispiele sind Bor und Silicium.
-          en: Metalloids stand in the periodic table between metals and non-metals and cannot clearly be put into either group. Examples are boron and silicon.
+          de: Halbmetalle stehen im Periodensystem zwischen Metallen und Nichtmetallen. Nach Leitfähigkeit und Aussehen passen sie zu keiner der beiden Arten ganz. Beispiele sind Bor und Silicium.
+          en: Metalloids stand in the periodic table between metals and non-metals. By conductivity and appearance they do not fully fit either kind. Examples are boron and silicon.
+      - type: table
+        caption:
+          de: "Steckbriefe (Ebene: Stoff)"
+          en: "Fact files (level: substance)"
+        header:
+          - { de: Stoff, en: Substance }
+          - { de: Eigenschaften, en: Properties }
+        rowHeaders: true
+        rows:
+          - - { de: "Kupfer (Metall)", en: "Copper (metal)" }
+            - { de: "rotbraun, glänzt. Leitet Strom, gut formbar.", en: "red-brown, shiny. Conducts, easy to shape." }
+          - - { de: "Eisen (Metall)", en: "Iron (metal)" }
+            - {
+                de: "silbrig grau, glänzt. Leitet Strom, rein gut dehnbar.",
+                en: "silvery grey, shiny. Conducts, ductile if pure.",
+              }
+          - - { de: "Aluminium (Metall)", en: "Aluminium (metal)" }
+            - {
+                de: "silberweiß, glänzt. Leitet Strom, wird zu Folie.",
+                en: "silver-white, shiny. Conducts, made into foil.",
+              }
+          - - { de: "Schwefel (Nichtmetall)", en: "Sulfur (non-metal)" }
+            - {
+                de: "gelb, kein Metallglanz. Leitet nicht, schlecht formbar.",
+                en: "yellow, no metallic lustre. Does not conduct, hard to shape.",
+              }
       - type: text
         text:
           de: |
-            Die Metalle liegen links und unterhalb einer Linie von Bor bis Astat, die Nichtmetalle rechts darüber.
+            Auf der Karte verläuft eine schräge Treppe von Bor bis Astat: die Halbmetalle. Links unterhalb liegen die Metalle, rechts darüber die Nichtmetalle. Eine Ausnahme ist Wasserstoff: Er steht links oben und ist ein Nichtmetall.
+
+            Zwei Fälle musst du kennen: **Quecksilber** ist ein Metall, aber bei Zimmertemperatur flüssig (es schmilzt bei etwa −39 °C). **Graphit**, eine Form des Nichtmetalls Kohlenstoff, leitet Strom. Eine einzige Eigenschaft reicht also nicht: Prüfe mehrere.
           en: |
-            The metals are on the left and below a line from boron to astatine, the non-metals on the right above it.
+            A slanting staircase runs across the map from boron to astatine: the metalloids. Below and to the left are the metals, above and to the right the non-metals. One exception is hydrogen: it is at the top left and is a non-metal.
+
+            You should know two cases: **mercury** is a metal but liquid at room temperature (it melts at about −39 °C). **Graphite**, a form of the non-metal carbon, conducts electricity. So one property is not enough: check several.
   - type: section
     id: beispiel
     title:
@@ -114,6 +243,10 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: text
+        text:
+          de: "**Nach der Art:** Finde ein passendes Element. Die Art zeigt dir die [große Karte](/periodensystem/metalle-nichtmetalle/#entdecken)."
+          en: "**By kind:** find a fitting element. The [big map](/periodensystem/metalle-nichtmetalle/#entdecken) shows you the kinds."
       - type: vue-component
         component: ElementFinder
         id: art-finden
@@ -227,59 +360,83 @@ blocks:
       - type: true-false
         id: metalle-fest
         text:
-          de: Alle Metalle sind bei Zimmertemperatur fest.
-          en: All metals are solid at room temperature.
+          de: Ein Stoff, der bei Zimmertemperatur flüssig ist, kann kein Metall sein.
+          en: A substance that is liquid at room temperature cannot be a metal.
         answer: false
         explanation:
-          de: Quecksilber ist ein Metall und bei Zimmertemperatur flüssig. Es schmilzt schon bei etwa −39 °C.
-          en: Mercury is a metal and liquid at room temperature. It melts at about −39 °C.
-        links: &a4
-          - title:
-              de: Metalle (Wikipedia)
-              en: Metals (Wikipedia, German)
-            url: https://de.wikipedia.org/wiki/Metalle
+          de: Quecksilber ist ein Metall und bei Zimmertemperatur flüssig.
+          en: Mercury is a metal and liquid at room temperature.
+        links:
+          - title: { de: Metalle (Wikipedia), en: Metals (Wikipedia) }
+            url: { de: "https://de.wikipedia.org/wiki/Metalle", en: "https://en.wikipedia.org/wiki/Metal" }
       - type: single-choice
         id: metall-eigenschaft
         text:
-          de: Welche Eigenschaft haben Metalle?
-          en: Which property do metals have?
+          de: Du findest ein unbekanntes Stück Stoff. Was spricht am stärksten dafür, dass es ein Metall ist?
+          en: You find an unknown piece of substance. What speaks most for it being a metal?
         options:
           - text:
-              de: Sie leiten den elektrischen Strom gut.
-              en: They conduct electric current well.
+              de: Es leitet Strom, glänzt metallisch und lässt sich flach hämmern.
+              en: It conducts electricity, has a metallic lustre and can be hammered flat.
             correct: true
             info:
-              de: Eine hohe elektrische Leitfähigkeit gehört zu den typischen Eigenschaften von Metallen.
-              en: A high electrical conductivity is one of the typical properties of metals.
+              de: Mehrere Eigenschaften der Metalle passen zusammen.
+              en: Several properties of metals fit together.
           - text:
-              de: Sie leiten den elektrischen Strom nicht.
-              en: They do not conduct electric current.
+              de: Es leitet Strom, ist aber matt und schwarzgrau wie eine Bleistiftmine.
+              en: It conducts electricity but is dull and black-grey like a pencil lead.
             correct: false
             info:
-              de: Das gilt eher für Nichtmetalle. Metalle leiten den Strom gut.
-              en: That applies more to non-metals. Metals conduct current well.
+              de: Eine einzige Eigenschaft reicht nicht. Auch Graphit leitet Strom und ist kein Metall.
+              en: One property is not enough. Graphite conducts too and is not a metal.
           - text:
-              de: Sie sind bei Zimmertemperatur immer gasförmig.
-              en: They are always gaseous at room temperature.
+              de: Es ist bei Zimmertemperatur fest.
+              en: It is solid at room temperature.
             correct: false
             info:
-              de: Metalle sind bei Zimmertemperatur fest, nur Quecksilber ist flüssig. Gasförmig ist kein Metall.
-              en: Metals are solid at room temperature; only mercury is liquid. No metal is gaseous.
+              de: Fest sind auch viele Nichtmetalle, zum Beispiel Schwefel.
+              en: Many non-metals are solid too, sulfur for example.
         explanation:
-          de: Metalle leiten Strom und Wärme gut, lassen sich verformen und glänzen.
-          en: Metals conduct electricity and heat well, can be formed and have a lustre.
-        links: *a4
+          de: Metalle erkennst du an mehreren Eigenschaften zusammen.
+          en: You recognise metals by several properties together.
+        links:
+          - title: { de: Metalle (Wikipedia), en: Metals (Wikipedia) }
+            url: { de: "https://de.wikipedia.org/wiki/Metalle", en: "https://en.wikipedia.org/wiki/Metal" }
       - type: true-false
         id: bor-halbmetall
         text:
-          de: Bor und Silicium sind Halbmetalle.
-          en: Boron and silicon are metalloids.
-        answer: true
+          de: Silicium glänzt wie ein Metall. Deshalb ist es auf der Karte als Metall gefärbt.
+          en: Silicon shines like a metal. That is why the map colours it as a metal.
+        answer: false
         explanation:
-          de: Bor und Silicium stehen an der Grenze zwischen Metallen und Nichtmetallen und gelten als Halbmetalle.
-          en: Boron and silicon stand at the border between metals and non-metals and count as metalloids.
+          de: Silicium hat zwar metallischen Glanz, hat aber auch Eigenschaften von Nichtmetallen. Es ist ein Halbmetall.
+          en: Silicon does have a metallic lustre, but it also has properties of non-metals. It is a metalloid.
         links:
-          - title:
-              de: Halbmetalle (Wikipedia)
-              en: Metalloids (Wikipedia, German)
-            url: https://de.wikipedia.org/wiki/Halbmetalle
+          - title: { de: Halbmetalle (Wikipedia), en: Metalloids (Wikipedia) }
+            url: { de: "https://de.wikipedia.org/wiki/Halbmetalle", en: "https://en.wikipedia.org/wiki/Metalloid" }
+      - type: generated
+        id: metall-ordnungszahl
+        given:
+          a: { pick: 1, from: { data: elemente } }
+          b: { pick: 1, from: { data: elemente } }
+          c: { pick: 1, from: { data: elemente } }
+          d: { pick: 1, from: { data: elemente } }
+        where:
+          - "a.nummer != b.nummer and a.nummer != c.nummer and a.nummer != d.nummer"
+          - "b.nummer != c.nummer and b.nummer != d.nummer and c.nummer != d.nummer"
+          - 'sortBy([a, b, c, d], art)[0].art == "metall"'
+          - 'sortBy([a, b, c, d], art)[2].art == "metall"'
+          - 'sortBy([a, b, c, d], art)[3].art == "nichtmetall"'
+        task:
+          text:
+            de: "Genau eines dieser Elemente ist ein Nichtmetall: {{a.name}}, {{b.name}}, {{c.name}}, {{d.name}}. Welche Ordnungszahl hat es?"
+            en: "Exactly one of these elements is a non-metal: {{a.name}}, {{b.name}}, {{c.name}}, {{d.name}}. What is its atomic number?"
+        answer:
+          value: "sortBy([a, b, c, d], art)[3].nummer"
+          compare: number
+        practice:
+          de: "Finde das Nichtmetall auf der Karte, mit immer neuen Elementen:"
+          en: "Find the non-metal on the map, with new elements every time:"
+        hint:
+          de: Suche die vier Elemente auf der großen Karte bei „Entdecke die Elemente“, mit Nebengruppen. Nur eines hat die Farbe der Nichtmetalle. Der Satz unter der Karte nennt die Ordnungszahl.
+          en: Look up the four elements on the big map under “Explore the elements”, with transition groups. Only one has the colour of the non-metals. The sentence below the map names the atomic number.
