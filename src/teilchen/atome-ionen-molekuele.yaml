@@ -297,3 +297,44 @@ blocks:
           de: Geladen und beweglich, beides muss gelten.
           en: Charged and able to move, both are needed.
         links: *l
+      - type: multiple-choice
+        id: wann-leuchtet
+        text:
+          {
+            de: "Du tauchst die Stäbe des Leitfähigkeitsprüfers nacheinander in vier Dinge. Wobei leuchtet die Lampe?",
+            en: "You dip the rods of the conductivity tester into four things, one after the other. When does the lamp light up?",
+          }
+        options:
+          - text: { de: "in geschmolzenes Kaliumbromid", en: "into molten potassium bromide" }
+            correct: true
+            info: { de: "Geschmolzen sind die Ionen frei beweglich.", en: "When molten, the ions can move freely." }
+          - text: { de: "in Magnesiumchlorid, in Wasser gelöst", en: "into magnesium chloride dissolved in water" }
+            correct: true
+            info:
+              {
+                de: "Gelöst wandern die Ionen durch das Wasser.",
+                en: "When dissolved, the ions travel through the water.",
+              }
+          - text: { de: "in festes Kaliumbromid", en: "into solid potassium bromide" }
+            correct: false
+            info:
+              {
+                de: "Ionen sind da. Frage dich, ob sie wandern können.",
+                en: "There are ions. Ask yourself whether they can travel.",
+              }
+          - text:
+              {
+                de: "in Zucker, in Wasser gelöst (Zucker besteht aus Molekülen)",
+                en: "into sugar dissolved in water (sugar consists of molecules)",
+              }
+            correct: false
+            info:
+              {
+                de: "Moleküle haben keine Ladung. Für Strom braucht es geladene Teilchen.",
+                en: "Molecules carry no charge. Current needs charged particles.",
+              }
+        explanation:
+          {
+            de: "Zwei Dinge braucht der Strom: geladene Teilchen, und sie müssen sich bewegen können.",
+            en: "Current needs two things: charged particles, and they must be able to move.",
+          }

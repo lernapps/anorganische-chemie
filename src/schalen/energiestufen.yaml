@@ -302,52 +302,68 @@
               "id": "am-leichtesten",
               "text":
                 {
-                  "de": "Welches Atom gibt sein erstes Elektron am leichtesten ab?",
-                  "en": "Which atom gives away its first electron most easily?",
+                  "de": "Ein unbekanntes Atom hat die Ionisierungsenergien 6,1 · 12 · 51 · 67 eV. Was folgt daraus, verglichen mit Magnesium (7,6 · 15 · 80 · 109 eV)?",
+                  "en": "An unknown atom has the ionisation energies 6.1 · 12 · 51 · 67 eV. What follows, compared with magnesium (7.6 · 15 · 80 · 109 eV)?",
                 },
               "options":
                 [
                   {
-                    "text": { "de": "Lithium", "en": "Lithium" },
-                    "correct": false,
-                    "info":
+                    "text":
                       {
-                        "de": "Sein Außenelektron sitzt auf n = 2, noch recht nah am Kern.",
-                        "en": "Its outer electron sits on n = 2, still fairly close to the nucleus.",
+                        "de": "2 Außenelektronen, und es gibt sie leichter ab als Magnesium.",
+                        "en": "2 outer electrons, and it gives them away more easily than magnesium.",
                       },
-                  },
-                  {
-                    "text": { "de": "Neon", "en": "Neon" },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Neon hält seine Elektronen besonders fest. Schau auf das Bild der ersten Ionisierungsenergie.",
-                        "en": "Neon holds its electrons especially firmly. Look at the chart of the first ionisation energy.",
-                      },
-                  },
-                  {
-                    "text": { "de": "Kalium", "en": "Potassium" },
                     "correct": true,
                     "info":
                       {
-                        "de": "Sein Außenelektron sitzt auf n = 4, am weitesten vom Kern.",
-                        "en": "Its outer electron sits on n = 4, furthest from the nucleus.",
+                        "de": "Der Sprung kommt nach dem zweiten Wert, und die ersten Werte sind kleiner.",
+                        "en": "The jump comes after the second value, and the first values are smaller.",
                       },
                   },
                   {
-                    "text": { "de": "Natrium", "en": "Sodium" },
+                    "text":
+                      {
+                        "de": "2 Außenelektronen, und es hält sie fester als Magnesium.",
+                        "en": "2 outer electrons, and it holds them more tightly than magnesium.",
+                      },
                     "correct": false,
                     "info":
                       {
-                        "de": "Es geht leicht, aber ein anderes Atom hat sein Außenelektron noch eine Stufe höher.",
-                        "en": "It is easy, but another atom has its outer electron one level higher.",
+                        "de": "Vergleiche die ersten beiden Werte: Kleinere Energie heißt leichter entfernen.",
+                        "en": "Compare the first two values: less energy means easier to remove.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "3 Außenelektronen, und es gibt sie leichter ab als Magnesium.",
+                        "en": "3 outer electrons, and it gives them away more easily than magnesium.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Suche den Schritt, bei dem sich der Wert am stärksten vervielfacht.",
+                        "en": "Look for the step where the value multiplies the most.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "4 Außenelektronen, und es hält sie fester als Magnesium.",
+                        "en": "4 outer electrons, and it holds them more tightly than magnesium.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Vier Werte sind angegeben. Das heißt nicht, dass alle vier Elektronen außen sitzen.",
+                        "en": "Four values are given. That does not mean all four electrons are outside.",
                       },
                   },
                 ],
               "explanation":
                 {
-                  "de": "Je höher die Stufe des Außenelektrons, desto weniger Energie braucht man.",
-                  "en": "The higher the level of the outer electron, the less energy is needed.",
+                  "de": "Der große Sprung zeigt die Zahl der Außenelektronen. Die Höhe der ersten Werte zeigt, wie fest sie gehalten werden.",
+                  "en": "The big jump shows the number of outer electrons. The size of the first values shows how tightly they are held.",
                 },
               "links":
                 [

@@ -458,3 +458,48 @@ blocks:
         hint:
           de: Suche die vier Elemente auf der großen Karte bei „Entdecke die Elemente“, mit Nebengruppen. Nur eines hat die Farbe der Nichtmetalle. Der Satz unter der Karte nennt die Ordnungszahl.
           en: Look up the four elements on the big map under “Explore the elements”, with transition groups. Only one has the colour of the non-metals. The sentence below the map names the atomic number.
+      - type: multiple-choice
+        id: unbekanntes-metall
+        text:
+          {
+            de: "Du findest ein Element in der 4. Periode und in der 2. Hauptgruppe. Was erwartest du von dem Stoff?",
+            en: "You find an element in period 4 and main group 2. What do you expect of the substance?",
+          }
+        options:
+          - text: { de: "Er leitet den elektrischen Strom.", en: "It conducts electric current." }
+            correct: true
+            info:
+              {
+                de: "An diesem Platz steht ein Metall, und Metalle leiten.",
+                en: "A metal stands at this place, and metals conduct.",
+              }
+          - text:
+              {
+                de: "Er hat metallischen Glanz und lässt sich verformen.",
+                en: "It has a metallic shine and can be shaped.",
+              }
+            correct: true
+            info: { de: "Das sind typische Eigenschaften von Metallen.", en: "These are typical properties of metals." }
+          - text: { de: "Er ist bei 20 °C ein Gas.", en: "It is a gas at 20 °C." }
+            correct: false
+            info:
+              {
+                de: "Suche den Platz auf der Karte und prüfe, welche Art dort steht.",
+                en: "Find the place on the map and check which kind stands there.",
+              }
+          - text:
+              {
+                de: "Er leitet keinen Strom, weil er ein Nichtmetall ist.",
+                en: "It does not conduct, because it is a non-metal.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Nichtmetalle stehen rechts oben. Wo liegt Hauptgruppe II?",
+                en: "The non-metals are at the top right. Where is main group II?",
+              }
+        explanation:
+          {
+            de: "Erst den Platz auf der Karte finden, dann die Art lesen, dann auf die Eigenschaften schließen.",
+            en: "First find the place on the map, then read the kind, then infer the properties.",
+          }

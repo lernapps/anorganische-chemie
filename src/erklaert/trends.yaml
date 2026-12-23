@@ -303,6 +303,44 @@ blocks:
             url:
               de: https://de.wikipedia.org/wiki/Halogene
               en: https://en.wikipedia.org/wiki/Halogen
+      - type: single-choice
+        id: metall-staerkste
+        text:
+          {
+            de: "Welches dieser vier Metalle hat die stärksten Metalleigenschaften, gibt also am leichtesten Elektronen ab?",
+            en: "Which of these four metals has the strongest metallic character, that is, gives away electrons most easily?",
+          }
+        options:
+          - text: { de: "Magnesium", en: "Magnesium" }
+            correct: false
+            info:
+              {
+                de: "Magnesium steht rechts von Natrium und oberhalb von Calcium. Suche ein Element weiter links und unten.",
+                en: "Magnesium is to the right of sodium and above calcium. Look for an element further left and down.",
+              }
+          - text: { de: "Aluminium", en: "Aluminium" }
+            correct: false
+            info:
+              {
+                de: "Aluminium steht weiter rechts. Nach rechts hält der Kern die Außenelektronen fester.",
+                en: "Aluminium is further right. Towards the right the nucleus holds the outer electrons more tightly.",
+              }
+          - text: { de: "Calcium", en: "Calcium" }
+            correct: false
+            info:
+              {
+                de: "Calcium steht in Periode 4, aber in Gruppe 2. Vergleiche mit dem Nachbarn links.",
+                en: "Calcium is in period 4 but in group 2. Compare with its neighbour on the left.",
+              }
+          - text: { de: "Kalium", en: "Potassium" }
+            correct: true
+            info:
+              { de: "Kalium steht am weitesten links und unten.", en: "Potassium is furthest to the left and down." }
+        explanation:
+          {
+            de: "Metalleigenschaften nehmen in einer Periode nach rechts ab und in einer Gruppe nach unten zu.",
+            en: "Metallic character decreases across a period and increases down a group.",
+          }
       - type: multiple-choice
         id: caesium-vorhersage
         text:

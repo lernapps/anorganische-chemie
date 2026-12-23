@@ -275,7 +275,7 @@ blocks:
 
             Bei den Gruppen 1 und 2 ist die Gruppennummer gleich der Zahl der Außenelektronen. Bei den Gruppen 13 bis 18 ziehst du 10 ab. Ausnahme: **Helium** steht in Gruppe 18, hat aber nur 2 Außenelektronen. Seine einzige Schale ist damit voll, wie bei den anderen Edelgasen die äußere Schale.
           en: |-
-            - **Column = main group:** the atoms have the same number of **outer electrons**. "Electrons are tiny, negatively charged particles around the middle of every atom. They are arranged in shells, like layers. Outer electrons are the electrons on the outermost shell."
+            - **Column = main group:** the atoms have the same number of **outer electrons**.
             - **Row = period:** the atoms have the same number of **shells**.
 
             For groups 1 and 2 the group number equals the number of outer electrons. For groups 13 to 18 you subtract 10. Exception: **helium** stands in group 18 but has only 2 outer electrons. Its only shell is full with them, like the outer shell of the other noble gases.

@@ -229,3 +229,41 @@ blocks:
                 de: "https://de.wikipedia.org/wiki/Chemische_Formel",
                 en: "https://en.wikipedia.org/wiki/Chemical_formula",
               }
+      - type: generated
+        id: sauerstoff-im-gemisch
+        practice:
+          {
+            de: "Zähle in Gemischen, mit immer neuen Vorzahlen:",
+            en: "Count in mixtures, with new numbers every time:",
+          }
+        given: { k: { int: [2, 6] }, m: { int: [2, 6] } }
+        where: ["k != m"]
+        task:
+          text:
+            de: "Ein Gemisch enthält {{k}} CO₂ und {{m}} H₂O. Wie viele Sauerstoffatome sind es zusammen?"
+            en: "A mixture contains {{k}} CO₂ and {{m}} H₂O. How many oxygen atoms are there altogether?"
+        answer: { value: 2 * k + m, compare: number }
+        mistakes:
+          - value: k + m
+            message:
+              {
+                de: "Du hast nur die Teilchen gezählt. Wie viele O-Atome hat jedes davon?",
+                en: "You counted only the particles. How many O atoms does each of them have?",
+              }
+          - value: 2 * k + 2 * m
+            message:
+              { de: "Die 2 in H₂O gehört zum H, nicht zum O.", en: "The 2 in H₂O belongs to the H, not to the O." }
+          - value: 3 * k + 3 * m
+            message:
+              {
+                de: "Du hast alle Atome gezählt. Gefragt ist nur der Sauerstoff.",
+                en: "You counted all atoms. The question asks only for oxygen.",
+              }
+        hint:
+          {
+            de: "Rechne für jeden Stoff einzeln: Vorzahl mal Index des O. Dann addiere.",
+            en: "Work out each substance on its own: number in front times the index of O. Then add.",
+          }
+        steps:
+          - de: "{{k}} CO₂ haben 2 · {{k}} O-Atome, {{m}} H₂O haben {{m}}. Zusammen: {{answer}}."
+            en: "{{k}} CO₂ have 2 · {{k}} O atoms, {{m}} H₂O have {{m}}. Together: {{answer}}."
