@@ -1,10 +1,19 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Teilchenmodell und Atombau
-  en: Particle model and atomic structure
+  de: "Kern und Hülle: Atome, Ionen und Moleküle"
+  en: "Nucleus and electron cloud: atoms, ions and molecules"
 summary:
-  de: Du erklärst mit dem Teilchenmodell, warum Stoffe fest, flüssig oder gasförmig sind, und baust Atome.
-  en: You use the particle model to explain why substances are solid, liquid or gaseous, and you build atoms.
+  de: Du erklärst mit dem Teilchenmodell die Zustände der Stoffe, baust Atome und unterscheidest Atome, Ionen und Moleküle.
+  en: You use the particle model to explain the states of substances, build atoms and tell apart atoms, ions and molecules.
 pages:
   - teilchenmodell
   - atombau
+  - atome-ionen-molekuele
+selfAssessment:
+  pages:
+    - exercises:
+        - /teilchen/atombau/#neutronen-berechnen
+        - /teilchen/atombau/#atom-bauen
+    - exercises:
+        - /teilchen/atome-ionen-molekuele/#teilchenarten-zuordnen
+        - /teilchen/atome-ionen-molekuele/#ladung-bestimmen

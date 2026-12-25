@@ -1,0 +1,460 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Ordnungszahl und Massenzahl", "en": "Atomic number and mass number" },
+  "description":
+    {
+      "de": "Aus zwei Zahlen liest du den Bau eines Atoms ab. Und du erfährst, warum nicht alle Chlor-Atome gleich schwer sind.",
+      "en": "Two numbers tell you how an atom is built. And you find out why not all chlorine atoms weigh the same.",
+    },
+  "competencies": ["ordnungszahl-und-massenzahl"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "warum",
+        "title": { "de": "Warum", "en": "Why" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Atome sind sehr kleine Teilchen. Ein Gerät im Labor sortiert sie nach ihrer Masse.\n\nBeim Gas Chlor zeigt es **zwei Sorten**. Jede hat eine Zahl für ihre Masse. Diese Zahl heißt **Massenzahl**. Sie ist 35 oder 37. Trotzdem ist alles Chlor. Wie passt das zusammen?",
+                  "en": "Atoms are very small particles. A device in the laboratory sorts them by mass.\n\nWith the gas chlorine it shows **two sorts**. Each has a number for its mass. This number is called the **mass number**. It is 35 or 37. Still, all of it is chlorine. How does that fit?",
+                },
+            },
+            { "type": "text", "text": { "de": "**Ebene: Teilchen.**", "en": "**Level: particle.**" } },
+            {
+              "type": "figure",
+              "image": "images/schalen-massenspektrum-chlor.svg",
+              "source": { "de": "eigene Zeichnung", "en": "own drawing" },
+              "licence": "MIT",
+              "alt":
+                {
+                  "de": "Säulendiagramm mit zwei Säulen: bei der Massenzahl 35 etwa 76 Prozent, bei 37 etwa 24 Prozent der Chlor-Atome.",
+                  "en": "Bar chart with two bars: about 76 per cent of the chlorine atoms at mass number 35, about 24 per cent at 37.",
+                },
+              "caption":
+                {
+                  "de": "Natürliches Chlor: zwei Sorten von Atomen. A ist die Massenzahl.",
+                  "en": "Natural chlorine: two sorts of atoms. A is the mass number.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Das Gerät heißt Massenspektrometer. Etwa 76 von 100 Chlor-Atomen haben die Massenzahl 35. Etwa 24 haben die Massenzahl 37.",
+                  "en": "The device is called a mass spectrometer. About 76 out of 100 chlorine atoms have the mass number 35. About 24 have the mass number 37.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "entdecken",
+        "title": { "de": "Die Atom-Lupe", "en": "The atom magnifier" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Ebene: Teilchen.**\n\n**Das siehst du:** den Kern eines Atoms mit Protonen (+) und Neutronen und die Hülle mit Elektronen (−). Der Satz darunter zählt alle.\n\n**Das bedienst du:** Wähle ein Atom. Vergleiche Chlor-35 mit Chlor-37: Was bleibt gleich, was ändert sich? Die Zahl hinter dem Namen ist die Massenzahl.",
+                  "en": "**Level: particle.**\n\n**What you see:** the nucleus of an atom with protons (+) and neutrons, and the electron cloud with electrons (−). The sentence below counts them all.\n\n**What you can do:** choose an atom. Compare chlorine-35 with chlorine-37: what stays the same, what changes? The number behind the name is the mass number.",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "AtomLupe",
+              "props":
+                {
+                  "elemente": { "data": "isotope" },
+                  "stufen": ["kern"],
+                  "auswahl": "³⁵Cl",
+                  "texte":
+                    {
+                      "ebene": { "de": "Teilchen", "en": "Particle" },
+                      "ansicht": { "de": "Ansicht", "en": "View" },
+                      "element": { "de": "Atom", "en": "Atom" },
+                      "kern": { "de": "Kern und Hülle", "en": "Nucleus and electron cloud" },
+                      "schalen": { "de": "Schalen", "en": "Shells" },
+                      "energie": { "de": "Energiestufen", "en": "Energy levels" },
+                      "achse": { "de": "Energie", "en": "Energy" },
+                      "protonEins": { "de": "Proton", "en": "proton" },
+                      "protonViele": { "de": "Protonen", "en": "protons" },
+                      "neutronEins": { "de": "Neutron", "en": "neutron" },
+                      "neutronViele": { "de": "Neutronen", "en": "neutrons" },
+                      "elektronEins": { "de": "Elektron", "en": "electron" },
+                      "elektronViele": { "de": "Elektronen", "en": "electrons" },
+                      "schaleEins": { "de": "Schale", "en": "shell" },
+                      "schaleViele": { "de": "Schalen", "en": "shells" },
+                      "stufeEins": { "de": "Energiestufe", "en": "energy level" },
+                      "stufeViele": { "de": "Energiestufen", "en": "energy levels" },
+                      "satzKern":
+                        {
+                          "de": "{name}: {protonen}, {neutronen}, {elektronen}. Massenzahl {massenzahl}.",
+                          "en": "{name}: {protonen}, {neutronen}, {elektronen}. Mass number {massenzahl}.",
+                        },
+                      "satzSchalen":
+                        {
+                          "de": "{name}: {elektronen} auf {schalen} ({verteilung}). Außen: {aussen}.",
+                          "en": "{name}: {elektronen} on {schalen} ({verteilung}). Outside: {aussen}.",
+                        },
+                      "satzEnergie":
+                        {
+                          "de": "{name}: {elektronen} auf {stufen} ({verteilung}). Am höchsten liegt n = {hoechste}.",
+                          "en": "{name}: {elektronen} on {stufen} ({verteilung}). The highest one is n = {hoechste}.",
+                        },
+                    },
+                },
+              "nojs":
+                {
+                  "de": "Chlor-35 hat 17 Protonen, 18 Neutronen und 17 Elektronen. Chlor-37 hat 17 Protonen, 20 Neutronen und 17 Elektronen. Protonen und Elektronen sind gleich, nur die Neutronen unterscheiden sich.",
+                  "en": "Chlorine-35 has 17 protons, 18 neutrons and 17 electrons. Chlorine-37 has 17 protons, 20 neutrons and 17 electrons. Protons and electrons are the same, only the neutrons differ.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "regel",
+        "title": { "de": "Regel", "en": "Rule" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Die **Ordnungszahl** Z zählt die Protonen. Sie legt fest, um welches Element es geht. Ein neutrales Atom hat ebenso viele Elektronen.\n\nDie **Massenzahl** A zählt Protonen und Neutronen zusammen. Die Zahl der Neutronen ist also N = A − Z.",
+                  "en": "The **atomic number** Z counts the protons. It decides which element it is. A neutral atom has just as many electrons.\n\nThe **mass number** A counts protons and neutrons together. So the number of neutrons is N = A − Z.",
+                },
+            },
+            { "type": "formula", "formula": "A = Z + N" },
+            {
+              "type": "definition",
+              "term": { "de": "Isotop", "en": "Isotope" },
+              "explanation":
+                {
+                  "de": "Isotope sind Atome desselben Elements mit gleich vielen Protonen, aber unterschiedlich vielen Neutronen. Sie haben dieselbe Ordnungszahl, aber verschiedene Massenzahlen.",
+                  "en": "Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons. They have the same atomic number but different mass numbers.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Ein Isotop schreibst du mit der Massenzahl: Chlor-35 oder ³⁵Cl. Isotope eines Elements verhalten sich chemisch fast gleich, denn sie haben gleich viele Elektronen.\n\nIm [Periodensystem](/periodensystem/periodensystem-lesen/) steht bei Chlor die Atommasse 35,45 u. Kein einzelnes Atom hat diese Masse: Sie ist der Durchschnitt über das natürliche Gemisch der Isotope.",
+                  "en": "You write an isotope with its mass number: chlorine-35 or ³⁵Cl. Isotopes of an element behave almost the same in chemistry, because they have the same number of electrons.\n\nThe [periodic table](/periodensystem/periodensystem-lesen/) gives the atomic mass 35.45 u for chlorine. No single atom has this mass: it is the average over the natural mixture of isotopes.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "beispiel",
+        "title": { "de": "Beispiel", "en": "Example" },
+        "blocks":
+          [
+            {
+              "type": "example",
+              "title": { "de": "Chlor-37 ablesen", "en": "Reading chlorine-37" },
+              "blocks":
+                [
+                  {
+                    "type": "table",
+                    "caption":
+                      { "de": "Die Teilchen in zwei Chlor-Atomen", "en": "The particles in two chlorine atoms" },
+                    "header":
+                      [
+                        { "de": "Teilchen", "en": "Particle" },
+                        { "de": "Chlor-35", "en": "Chlorine-35" },
+                        { "de": "Chlor-37", "en": "Chlorine-37" },
+                      ],
+                    "rows":
+                      [
+                        [
+                          { "de": "Protonen (Z)", "en": "Protons (Z)" },
+                          { "de": "17", "en": "17" },
+                          { "de": "17", "en": "17" },
+                        ],
+                        [
+                          { "de": "Neutronen (A − Z)", "en": "Neutrons (A − Z)" },
+                          { "de": "18", "en": "18" },
+                          { "de": "20", "en": "20" },
+                        ],
+                        [
+                          { "de": "Elektronen", "en": "Electrons" },
+                          { "de": "17", "en": "17" },
+                          { "de": "17", "en": "17" },
+                        ],
+                      ],
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung", "en": "Practice" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Die Ordnungszahl liest du auf der Karte ab: [Periodensystem lesen](/periodensystem/periodensystem-lesen/#entdecken).",
+                  "en": "Read the atomic number from the map: [Reading the periodic table](/periodensystem/periodensystem-lesen/#entdecken).",
+                },
+            },
+            {
+              "type": "generated",
+              "id": "isotop-neutronen",
+              "steps":
+                [
+                  {
+                    "de": "Die Ordnungszahl von {{i.element}} ist {{i.ordnungszahl}}: So viele Protonen hat das Atom.",
+                    "en": "The atomic number of {{i.element}} is {{i.ordnungszahl}}: that many protons it has.",
+                  },
+                  {
+                    "de": "Neutronen = {{i.massenzahl}} − {{i.ordnungszahl}} = {{answer}}.",
+                    "en": "Neutrons = {{i.massenzahl}} − {{i.ordnungszahl}} = {{answer}}.",
+                  },
+                ],
+              "practice":
+                {
+                  "de": "Zähle die Neutronen, mit immer neuen Isotopen:",
+                  "en": "Count the neutrons, with new isotopes every time:",
+                },
+              "given": { "i": { "pick": 1, "from": { "data": "isotope" } } },
+              "where": ["i.massenzahl != i.tabelle", "i.massenzahl != 2 * i.ordnungszahl"],
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "Wie viele Neutronen hat ein Atom {{i.element}}-{{i.massenzahl}}?",
+                      "en": "How many neutrons does an atom of {{i.element}}-{{i.massenzahl}} have?",
+                    },
+                },
+              "answer": { "value": "i.neutronen", "compare": "number" },
+              "mistakes":
+                [
+                  {
+                    "value": "i.massenzahl",
+                    "message":
+                      {
+                        "de": "Das ist die Massenzahl. Sie zählt Protonen und Neutronen zusammen.",
+                        "en": "That is the mass number. It counts protons and neutrons together.",
+                      },
+                  },
+                  {
+                    "value": "i.tabelle - i.ordnungszahl",
+                    "message":
+                      {
+                        "de": "Du hast mit der Atommasse aus der Karte gerechnet. Sie ist ein Durchschnitt. Nimm die Massenzahl aus dem Namen des Isotops.",
+                        "en": "You calculated with the atomic mass from the map. That is an average. Take the mass number from the name of the isotope.",
+                      },
+                  },
+                  {
+                    "value": "i.ordnungszahl",
+                    "message":
+                      {
+                        "de": "Das ist die Zahl der Protonen. Die Neutronen sind der Rest bis zur Massenzahl.",
+                        "en": "That is the number of protons. The neutrons are what is left up to the mass number.",
+                      },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Die Zahl hinter dem Namen ist die Massenzahl. Die Ordnungszahl steht auf der Karte. Zieh sie ab.",
+                  "en": "The number behind the name is the mass number. The atomic number is on the map. Subtract it.",
+                },
+            },
+            {
+              "type": "generated",
+              "id": "isotop-elektronen",
+              "steps":
+                [
+                  {
+                    "de": "{{i.element}} hat die Ordnungszahl {{i.ordnungszahl}}, also so viele Protonen.",
+                    "en": "{{i.element}} has atomic number {{i.ordnungszahl}}, so that many protons.",
+                  },
+                  {
+                    "de": "Neutral heißt: gleich viele Elektronen wie Protonen, also {{answer}}.",
+                    "en": "Neutral means: as many electrons as protons, so {{answer}}.",
+                  },
+                ],
+              "practice":
+                {
+                  "de": "Zähle die Elektronen, mit immer neuen Isotopen:",
+                  "en": "Count the electrons, with new isotopes every time:",
+                },
+              "given": { "i": { "pick": 1, "from": { "data": "isotope" } } },
+              "where": ["i.massenzahl != 2 * i.ordnungszahl", "i.neutronen > 0"],
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "Wie viele Elektronen hat ein neutrales Atom {{i.element}}-{{i.massenzahl}}?",
+                      "en": "How many electrons does a neutral atom of {{i.element}}-{{i.massenzahl}} have?",
+                    },
+                },
+              "answer": { "value": "i.ordnungszahl", "compare": "number" },
+              "mistakes":
+                [
+                  {
+                    "value": "i.massenzahl",
+                    "message":
+                      {
+                        "de": "Das ist die Massenzahl. Elektronen zählen bei ihr nicht mit. Ein neutrales Atom hat so viele Elektronen wie Protonen.",
+                        "en": "That is the mass number. Electrons do not count in it. A neutral atom has as many electrons as protons.",
+                      },
+                  },
+                  {
+                    "value": "i.neutronen",
+                    "message":
+                      {
+                        "de": "Das ist die Zahl der Neutronen. Die Elektronen richten sich nach den Protonen.",
+                        "en": "That is the number of neutrons. The electrons match the protons.",
+                      },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Neutral heißt: so viele Elektronen wie Protonen. Die Zahl der Protonen ist die Ordnungszahl.",
+                  "en": "Neutral means: as many electrons as protons. The number of protons is the atomic number.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "isotop-erkennen",
+              "text":
+                {
+                  "de": "Ein Atom hat 18 Protonen und 20 Neutronen. Welches Atom ist ein Isotop davon?",
+                  "en": "An atom has 18 protons and 20 neutrons. Which atom is an isotope of it?",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "17 Protonen, 20 Neutronen", "en": "17 protons, 20 neutrons" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Gleich viele Neutronen reichen nicht. Die Protonenzahl ist anders, also ist es ein anderes Element.",
+                        "en": "The same number of neutrons is not enough. The number of protons differs, so it is a different element.",
+                      },
+                  },
+                  {
+                    "text": { "de": "19 Protonen, 19 Neutronen", "en": "19 protons, 19 neutrons" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Die Massenzahl ist gleich, das Element aber nicht. Bei Isotopen ist die Protonenzahl gleich.",
+                        "en": "The mass number is the same, the element is not. Isotopes have the same number of protons.",
+                      },
+                  },
+                  {
+                    "text": { "de": "18 Protonen, 18 Neutronen", "en": "18 protons, 18 neutrons" },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Gleiche Protonenzahl, andere Neutronenzahl: zwei Isotope desselben Elements.",
+                        "en": "Same number of protons, different number of neutrons: two isotopes of one element.",
+                      },
+                  },
+                  {
+                    "text": { "de": "20 Protonen, 18 Neutronen", "en": "20 protons, 18 neutrons" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Hier sind Protonen und Neutronen vertauscht. Entscheidend ist die Protonenzahl.",
+                        "en": "Protons and neutrons are swapped here. The number of protons decides.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Isotope haben gleich viele Protonen und verschieden viele Neutronen.",
+                  "en": "Isotopes have the same number of protons and different numbers of neutrons.",
+                },
+              "links":
+                [
+                  {
+                    "title": { "de": "Isotop (Wikipedia)", "en": "Isotope (Wikipedia)" },
+                    "url":
+                      { "de": "https://de.wikipedia.org/wiki/Isotop", "en": "https://en.wikipedia.org/wiki/Isotope" },
+                  },
+                ],
+            },
+            {
+              "type": "single-choice",
+              "id": "atommasse-durchschnitt",
+              "text":
+                {
+                  "de": "Magnesium hat die Atommasse 24,3 u. Warum ist das keine ganze Zahl?",
+                  "en": "Magnesium has the atomic mass 24.3 u. Why is this not a whole number?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Jedes Magnesium-Atom trägt ein Drittel eines Neutrons mehr, als seine Zahl sagt.",
+                        "en": "Every magnesium atom carries a third of a neutron more than its number says.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Teile von Neutronen gibt es in einem Atom nicht. Jedes Atom hat eine ganze Zahl davon.",
+                        "en": "There are no parts of neutrons in an atom. Every atom has a whole number of them.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Magnesium ist ein Gemisch aus Isotopen, und die Atommasse ist ihr Durchschnitt.",
+                        "en": "Magnesium is a mixture of isotopes, and the atomic mass is their average.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Die Isotope 24, 25 und 26 kommen zusammen vor. Ihr Durchschnitt liegt zwischen ihnen.",
+                        "en": "The isotopes 24, 25 and 26 occur together. Their average lies between them.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Die Elektronen aller Schalen machen zusammen den Rest hinter dem Komma aus.",
+                        "en": "The electrons of all the shells together make up the digits after the point.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Elektronen sind viel zu leicht: Sie tragen weniger als ein Tausendstel zur Masse bei.",
+                        "en": "Electrons are far too light: they add less than a thousandth of the mass.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Die Atommasse in der Karte ist der Durchschnitt über das natürliche Gemisch der Isotope.",
+                  "en": "The atomic mass in the map is the average over the natural mixture of isotopes.",
+                },
+              "links":
+                [
+                  {
+                    "title": { "de": "Massenzahl (Wikipedia)", "en": "Mass number (Wikipedia)" },
+                    "url":
+                      {
+                        "de": "https://de.wikipedia.org/wiki/Massenzahl",
+                        "en": "https://en.wikipedia.org/wiki/Mass_number",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+    ],
+}

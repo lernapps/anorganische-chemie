@@ -2,9 +2,11 @@
 # Reinstoffe bei 1013 hPa. Temperaturen in °C, gerundet. Quelle: de.wikipedia.org, Infobox der Artikel
 # Wasser, Eisen, Kupfer, Aluminium, Natriumchlorid, Ethanol, Sauerstoff, Quecksilber, Stickstoff (am 2026-10-18 geöffnet).
 # Siedetemperatur der Elemente aus den Kelvin-Werten umgerechnet (K − 273,15).
+# Ausnahme Siedetemperatur Eisen: Klett, „Chemische Elemente“
+# (https://www.klett.de/inhalt/media_fast_path/32/Chemische_Elemente.108397.pdf, am 2026-12-23 geöffnet).
 - name:
     de: Wasser
-    en: Water
+    en: water
   zustand:
     de: flüssig
     en: liquid
@@ -12,15 +14,15 @@
   siede: 100
 - name:
     de: Eisen
-    en: Iron
+    en: iron
   zustand:
     de: fest
     en: solid
   schmelz: 1539
-  siede: 3070
+  siede: 2861
 - name:
     de: Kupfer
-    en: Copper
+    en: copper
   zustand:
     de: fest
     en: solid
@@ -28,7 +30,7 @@
   siede: 2595
 - name:
     de: Aluminium
-    en: Aluminium
+    en: aluminium
   zustand:
     de: fest
     en: solid
@@ -36,7 +38,7 @@
   siede: 2470
 - name:
     de: Kochsalz (Natriumchlorid)
-    en: Table salt (sodium chloride)
+    en: table salt (sodium chloride)
   zustand:
     de: fest
     en: solid
@@ -44,7 +46,7 @@
   siede: 1461
 - name:
     de: Ethanol
-    en: Ethanol
+    en: ethanol
   zustand:
     de: flüssig
     en: liquid
@@ -52,7 +54,7 @@
   siede: 78
 - name:
     de: Sauerstoff
-    en: Oxygen
+    en: oxygen
   zustand:
     de: gasförmig
     en: gaseous
@@ -60,7 +62,7 @@
   siede: -183
 - name:
     de: Quecksilber
-    en: Mercury
+    en: mercury
   zustand:
     de: flüssig
     en: liquid
@@ -68,7 +70,7 @@
   siede: 357
 - name:
     de: Stickstoff
-    en: Nitrogen
+    en: nitrogen
   zustand:
     de: gasförmig
     en: gaseous

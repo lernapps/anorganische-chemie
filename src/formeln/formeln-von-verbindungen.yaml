@@ -1,0 +1,322 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Formeln von Verbindungen
+  en: Formulas of compounds
+description:
+  de: Eine kleine Zahl und eine große davor sagen etwas ganz Verschiedenes. Baue Teilchen aus Kugeln.
+  en: A small number and a big one in front say very different things. Build particles from balls.
+competencies: [formeln-von-verbindungen]
+blocks:
+  - type: section
+    id: warum
+    title: { de: Warum, en: Why }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Zwei Flaschen stehen nebeneinander. Auf einer steht H₂O. Das ist die Formel für Wasser, seine Kurzschrift.
+
+            Auf der anderen steht H₂O₂. Nur eine kleine Zahl mehr, und es ist ein anderer Stoff: Wasserstoffperoxid. Was sagt jede Zahl in so einer Formel?
+          en: |
+            Two bottles stand side by side. One says H₂O. This is the formula for water, its shorthand.
+
+            The other says H₂O₂. Just one more small number, and it is a different substance: hydrogen peroxide. What does each number in such a formula say?
+  - type: section
+    id: entdecken
+    title: { de: Teilchen ansehen, en: Look at particles }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Ebene: Teilchen.** **Das siehst du:** Teilchen als Kugeln, eine Farbe je Atomart. **Das bedienst du:** Wechsle zwischen den Bildern und vergleiche, welche Kugeln zusammenhängen.
+          en: |
+            **Level: particles.** **What you see:** particles as balls, one colour per kind of atom. **What you can do:** switch between the pictures and compare which balls stick together.
+      - type: vue-component
+        component: TeilchenAnzeige
+        props:
+          modell: atom
+          texte:
+            ebene: { de: Teilchen, en: Particles }
+            wahl: { de: Formel, en: Formula }
+            pause: { de: Pause, en: Pause }
+            weiter: { de: Bewegen, en: Move }
+          arten:
+            - id: wasser
+              name: { de: Wasser-Molekül, en: water molecule }
+              kugeln:
+                - { symbol: { de: H, en: H }, x: -18, y: 13 }
+                - { symbol: { de: H, en: H }, x: 18, y: 13 }
+                - { symbol: { de: O, en: O }, x: 0, y: 0 }
+            - id: peroxid
+              name: { de: Wasserstoffperoxid-Molekül, en: hydrogen peroxide molecule }
+              kugeln:
+                - { symbol: { de: H, en: H }, x: -28, y: 10 }
+                - { symbol: { de: H, en: H }, x: 28, y: -10 }
+                - { symbol: { de: O, en: O }, x: -11, y: 0 }
+                - { symbol: { de: O, en: O }, x: 11, y: 0 }
+          szenen:
+            - id: zwei-wasser
+              name: { de: "2 H₂O", en: "2 H₂O" }
+              satz:
+                {
+                  de: "2 H₂O: zwei Wasser-Moleküle. Jedes hat 2 H- und 1 O-Atom.",
+                  en: "2 H₂O: two water molecules. Each has 2 H atoms and 1 O atom.",
+                }
+              anordnung: gas
+              teilchen: [{ art: wasser, anzahl: 2 }]
+            - id: ein-peroxid
+              name: { de: "H₂O₂", en: "H₂O₂" }
+              satz:
+                {
+                  de: "H₂O₂: ein Molekül mit 2 H- und 2 O-Atomen.",
+                  en: "H₂O₂: one molecule with 2 H atoms and 2 O atoms.",
+                }
+              anordnung: gas
+              teilchen: [{ art: peroxid, anzahl: 1 }]
+        nojs:
+          de: "Bild: 2 H₂O sind zwei getrennte Wasser-Moleküle mit je 2 H- und 1 O-Atom. H₂O₂ ist ein einziges Molekül mit 2 H- und 2 O-Atomen."
+          en: "Picture: 2 H₂O are two separate water molecules, each with 2 H atoms and 1 O atom. H₂O₂ is one single molecule with 2 H atoms and 2 O atoms."
+  - type: section
+    id: regel
+    title: { de: Regel, en: Rule }
+    blocks:
+      - type: definition
+        term: { de: Index, en: Index }
+        explanation:
+          de: Der Index ist die kleine Zahl hinter einem Symbol. Er sagt, wie viele Atome dieses Elements in einem Teilchen sind. Fehlt er, ist es 1.
+          en: The index is the small number after a symbol. It tells how many atoms of this element are in one particle. If there is none, it is 1.
+      - type: definition
+        term: { de: Vorzahl, en: Coefficient }
+        explanation:
+          de: Die Vorzahl ist die große Zahl vor der Formel. Sie sagt, wie viele Teilchen es sind. Fehlt sie, ist es 1.
+          en: The coefficient is the big number in front of the formula. It tells how many particles there are. If there is none, it is 1.
+      - type: figure
+        image: images/zwei-wasser.svg
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: MIT
+        alt:
+          de: "Zwei getrennte Wasser-Moleküle aus je zwei H-Kugeln und einer O-Kugel, darunter die Schreibweise 2 H₂O."
+          en: "Two separate water molecules, each of two H balls and one O ball, with the notation 2 H₂O below."
+        caption:
+          de: "**Ebene: Formel und Teilchen.** Die Vorzahl 2 zählt die Teilchen, der Index 2 zählt die H-Atome in jedem Teilchen."
+          en: "**Level: formula and particles.** The coefficient 2 counts the particles, the index 2 counts the H atoms in each particle."
+      - type: text
+        text:
+          de: |
+            Der Index gehört zu dem Symbol, hinter dem er steht. Die Vorzahl gilt für das ganze Teilchen. Darum sind **2 H₂O** (zwei Moleküle) und **H₄O₂** (ein Teilchen mit 4 H und 2 O) nicht dasselbe, obwohl die Atome gleich viele sind.
+          en: |
+            The index belongs to the symbol it follows. The coefficient applies to the whole particle. So **2 H₂O** (two molecules) and **H₄O₂** (one particle with 4 H and 2 O) are not the same, although the number of atoms is equal.
+  - type: section
+    id: beispiel
+    title: { de: Beispiel, en: Example }
+    blocks:
+      - type: example
+        title: { de: "3 CO₂ lesen", en: "Reading 3 CO₂" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Die 3 vorne: drei Teilchen. In CO₂ steht hinter C keine Zahl: 1 C-Atom. Hinter O steht 2: 2 O-Atome. Zusammen sind es 3 C-Atome und 6 O-Atome.
+              en: |
+                The 3 in front: three particles. In CO₂ there is no number after C: 1 C atom. After O there is a 2: 2 O atoms. Altogether there are 3 C atoms and 6 O atoms.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: text
+        text:
+          de: "**Baue die Teilchen:** Stelle die Zahl der Teilchen und die Atome in einem Teilchen ein."
+          en: "**Build the particles:** set the number of particles and the atoms in one particle."
+      - type: vue-component
+        component: FormelBaukasten
+        id: formel-bauen
+        props:
+          language: { de: de, en: en }
+          labels:
+            particles: { de: Zahl der Teilchen, en: Number of particles }
+            h: { de: H-Atome je Teilchen, en: H atoms per particle }
+            c: { de: C-Atome je Teilchen, en: C atoms per particle }
+            n: { de: N-Atome je Teilchen, en: N atoms per particle }
+            o: { de: O-Atome je Teilchen, en: O atoms per particle }
+            more: { de: mehr, en: more }
+            fewer: { de: weniger, en: fewer }
+            written: { de: "Dein Bild als Formel:", en: "Your picture as a formula:" }
+            empty: { de: "Noch keine Kugeln. Füge Atome hinzu.", en: "No balls yet. Add atoms." }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { particles: 2, H: 2, C: 0, N: 0, O: 1 }
+          rejected:
+            - seed: 1
+              answer: { particles: 1, H: 4, C: 0, N: 0, O: 2 }
+      - type: generated
+        id: atome-in-ammoniak
+        steps:
+          - {
+              de: "Ein NH₃-Teilchen hat 1 N-Atom und 3 H-Atome, also 4 Atome.",
+              en: "One NH₃ particle has 1 N atom and 3 H atoms, so 4 atoms.",
+            }
+          - {
+              de: "{{k}} Teilchen: {{k}} · 4 = {{answer}} Atome.",
+              en: "{{k}} particles: {{k}} · 4 = {{answer}} atoms.",
+            }
+        given:
+          k: { int: [2, 9] }
+        task:
+          text:
+            de: "Wie viele Atome sind es insgesamt in {{k}} NH₃?"
+            en: "How many atoms are there altogether in {{k}} NH₃?"
+        answer:
+          value: "4 * k"
+          compare: number
+        mistakes:
+          - value: "4"
+            message:
+              de: Du hast nur ein Teilchen gezählt. Die Zahl vorne sagt, wie viele Teilchen es sind.
+              en: You have counted only one particle. The number in front says how many particles there are.
+          - value: "3 * k"
+            message:
+              de: Du hast nur die H-Atome gezählt. Jedes Teilchen hat auch ein N-Atom.
+              en: You have counted only the H atoms. Each particle also has an N atom.
+        practice:
+          de: "Zähle die Atome, mit immer neuen Vorzahlen:"
+          en: "Count the atoms, with new coefficients every time:"
+        hint:
+          de: Zähle zuerst die Atome in einem NH₃-Teilchen. Wie viele solche Teilchen gibt es?
+          en: First count the atoms in one NH₃ particle. How many such particles are there?
+      - type: matching
+        id: schreibweisen-deuten
+        hint:
+          {
+            de: "Eine Zahl vorne zählt Teilchen, eine kleine Zahl unten zählt Atome in einem Teilchen.",
+            en: "A number in front counts particles, a small number below counts atoms in one particle.",
+          }
+        text:
+          de: Ordne jeder Schreibweise zu, was sie bedeutet.
+          en: Match each notation with its meaning.
+        pairs:
+          - left: { de: "2 O", en: "2 O" }
+            right: { de: "zwei einzelne O-Atome", en: "two single O atoms" }
+          - left: { de: "O₂", en: "O₂" }
+            right: { de: "ein Teilchen aus zwei O-Atomen", en: "one particle of two O atoms" }
+          - left: { de: "2 O₂", en: "2 O₂" }
+            right: { de: "zwei Teilchen aus je zwei O-Atomen", en: "two particles of two O atoms each" }
+          - left: { de: "O₃", en: "O₃" }
+            right: { de: "ein Teilchen aus drei O-Atomen", en: "one particle of three O atoms" }
+        explanation:
+          de: Vorne steht die Zahl der Teilchen, unten hinter dem Symbol die Zahl der Atome in einem Teilchen.
+          en: The number in front counts particles; the small number after the symbol counts atoms in one particle.
+      - type: single-choice
+        id: schwefeldioxid-schreiben
+        text:
+          de: Ein Teilchen Schwefeldioxid besteht aus 1 Schwefel-Atom (S) und 2 Sauerstoff-Atomen. Welche Formel passt?
+          en: One particle of sulfur dioxide consists of 1 sulfur atom (S) and 2 oxygen atoms. Which formula fits?
+        options:
+          - text: { de: "S₂O", en: "S₂O" }
+            correct: false
+            info:
+              de: Der Index gilt für das Symbol davor. Hier hätte S zwei Atome.
+              en: The index applies to the symbol before it. Here S would have two atoms.
+          - text: { de: "2 SO", en: "2 SO" }
+            correct: false
+            info:
+              de: Die Zahl vorne zählt Teilchen. Das wären zwei Teilchen mit je einem O.
+              en: The number in front counts particles. That would be two particles with one O each.
+          - text: { de: "SO₂", en: "SO₂" }
+            correct: true
+            info:
+              de: Ein S ohne Index, ein O mit Index 2.
+              en: One S without an index, one O with index 2.
+          - text: { de: "SO", en: "SO" }
+            correct: false
+            info:
+              de: Ohne Index ist es nur 1 O-Atom.
+              en: Without an index it is only 1 O atom.
+        explanation:
+          de: Die Formel nennt jedes Element einmal, der Index dahinter gibt die Zahl seiner Atome an.
+          en: The formula names each element once; the index after it gives the number of its atoms.
+        links:
+          - title: { de: Chemische Formel (Wikipedia), en: Chemical formula (Wikipedia) }
+            url:
+              {
+                de: "https://de.wikipedia.org/wiki/Chemische_Formel",
+                en: "https://en.wikipedia.org/wiki/Chemical_formula",
+              }
+      - type: generated
+        id: sauerstoff-im-gemisch
+        practice:
+          {
+            de: "Zähle in Gemischen, mit immer neuen Vorzahlen:",
+            en: "Count in mixtures, with new numbers every time:",
+          }
+        given: { k: { int: [2, 6] }, m: { int: [2, 6] } }
+        where: ["k != m"]
+        task:
+          text:
+            de: "Ein Gemisch enthält {{k}} CO₂ und {{m}} H₂O. Wie viele Sauerstoff-Atome sind es zusammen?"
+            en: "A mixture contains {{k}} CO₂ and {{m}} H₂O. How many oxygen atoms are there altogether?"
+        answer: { value: 2 * k + m, compare: number }
+        mistakes:
+          - value: k + m
+            message:
+              {
+                de: "Du hast nur die Teilchen gezählt. Wie viele O-Atome hat jedes davon?",
+                en: "You counted only the particles. How many O atoms does each of them have?",
+              }
+          - value: 2 * k + 2 * m
+            message:
+              { de: "Die 2 in H₂O gehört zum H, nicht zum O.", en: "The 2 in H₂O belongs to the H, not to the O." }
+          - value: 3 * k + 3 * m
+            message:
+              {
+                de: "Du hast alle Atome gezählt. Gefragt ist nur der Sauerstoff.",
+                en: "You counted all atoms. The question asks only for oxygen.",
+              }
+        hint:
+          {
+            de: "Rechne für jeden Stoff einzeln: Vorzahl mal Index des O. Dann addiere.",
+            en: "Work out each substance on its own: number in front times the index of O. Then add.",
+          }
+        steps:
+          - de: "{{k}} CO₂ haben 2 · {{k}} O-Atome, {{m}} H₂O haben {{m}}. Zusammen: {{answer}}."
+            en: "{{k}} CO₂ have 2 · {{k}} O atoms, {{m}} H₂O have {{m}}. Together: {{answer}}."
+      - type: single-choice
+        id: zwei-oder-eines
+        text:
+          de: In 2 NO₂ und in N₂O₄ stecken gleich viele N-Atome und gleich viele O-Atome. Bedeutet beides dasselbe?
+          en: 2 NO₂ and N₂O₄ contain the same number of N atoms and of O atoms. Do both mean the same?
+        hint:
+          de: Die Zahl vorne zählt Teilchen, die kleine Zahl zählt Atome in einem Teilchen.
+          en: The number in front counts particles, the small number counts atoms within one particle.
+        options:
+          - text:
+              {
+                de: "Ja, denn die Atome zählen, und deren Zahl ist gleich.",
+                en: "Yes, because atoms count, and their number is the same.",
+              }
+            correct: false
+            info:
+              de: Die Atomzahl ist gleich, aber es kommt auch darauf an, wie die Atome zu Teilchen verbunden sind.
+              en: The number of atoms is the same, but it also matters how the atoms are joined into particles.
+          - text:
+              {
+                de: "Nein, das eine sind zwei Teilchen, das andere ist eines.",
+                en: "No, one is two particles, the other is one.",
+              }
+            correct: true
+            info:
+              de: Die Vorzahl zählt Teilchen, der Index zählt Atome in einem Teilchen.
+              en: The number in front counts particles, the index counts atoms within one particle.
+          - text:
+              { de: "Nein, denn in N₂O₄ sind doppelt so viele Atome.", en: "No, because N₂O₄ has twice as many atoms." }
+            correct: false
+            info:
+              de: Zähle beide Seiten nach. Bei 2 NO₂ gilt die Vorzahl für N und für O.
+              en: Count both sides again. In 2 NO₂ the number in front applies to N and to O.
+        explanation:
+          de: Gleich viele Atome heißt noch nicht derselbe Stoff. Es zählt, aus welchen Teilchen er besteht.
+          en: The same number of atoms does not yet mean the same substance. It matters which particles it consists of.
+        links:
+          - title: { de: Summenformel (Wikipedia), en: Chemical formula (Wikipedia) }
+            url:
+              { de: "https://de.wikipedia.org/wiki/Summenformel", en: "https://en.wikipedia.org/wiki/Chemical_formula" }

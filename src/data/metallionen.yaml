@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v1.schema.json
+# Metalle mit ihrer üblichen Ionenladung nach der Edelgasregel (https://de.wikipedia.org/wiki/Edelgasregel, am
+# 2026-12-23 geöffnet).
+- { name: { de: Lithium, en: lithium }, ladung: 1 }
+- { name: { de: Natrium, en: sodium }, ladung: 1 }
+- { name: { de: Magnesium, en: magnesium }, ladung: 2 }
+- { name: { de: Calcium, en: calcium }, ladung: 2 }
+- { name: { de: Aluminium, en: aluminium }, ladung: 3 }

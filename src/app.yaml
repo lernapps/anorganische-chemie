@@ -2,24 +2,28 @@
 format: 2
 strand: chemie/stoffe-und-teilchen
 title:
-  de: Anorganische Chemie – Einstieg
-  en: Inorganic chemistry – first steps
+  de: Atome und Periodensystem
+  en: Atoms and the periodic table
 intro:
   de: |
-    Woraus bestehen Stoffe? Du lernst Reinstoffe und Gemische kennen, baust Atome, liest das Periodensystem und schreibst Elemente und Verbindungen mit Symbolen und Formeln. Auf jeder Seite übst du selbst.
-    Für die unteren Klassenstufen (Klasse 7 und 8).
+    Alle Stoffe bestehen aus Atomen. Du sagst Versuche voraus, baust Formeln und Atome und liest das Periodensystem. So findest du heraus, warum es so aufgebaut ist.
   en: |
-    What are substances made of? You learn about pure substances and mixtures, build atoms, read the periodic table and write elements and compounds with symbols and formulas. You practise on every page.
-    For the lower grades (grades 7 and 8).
+    All substances are made of atoms. You predict experiments, build formulas and atoms, and read the periodic table. So you find out why it is built the way it is.
 languages:
   - de
   - en
 chapters:
   - stoffe
-  - teilchen
-  - periodensystem
   - formeln
+  - periodensystem
+  - teilchen
+  - schalen
+  - erklaert
 sources:
+  - title:
+      de: Wikipedia, Artikel zu den Elementen (CC BY-SA 4.0)
+      en: Wikipedia, articles on the elements (CC BY-SA 4.0, German)
+    url: https://de.wikipedia.org/wiki/Chemisches_Element
   - title:
       de: Bildungsstandards im Fach Chemie für den Mittleren Schulabschluss (KMK, 2004)
       en: Educational standards in chemistry for the intermediate school leaving certificate (KMK, 2004, German)
@@ -28,3 +32,11 @@ sources:
       de: Chemie (Serlo, CC BY-SA 4.0)
       en: Chemistry (Serlo, CC BY-SA 4.0, German)
     url: https://de.serlo.org/chemie
+  - title:
+      de: Atommassen und Isotope (CIAAW)
+      en: Atomic weights and isotopes (CIAAW)
+    url: https://www.ciaaw.org/isotopic-abundances.htm
+  - title:
+      de: Ionisierungsenergien (NIST Atomic Spectra Database)
+      en: Ionisation energies (NIST Atomic Spectra Database, English)
+    url: https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html

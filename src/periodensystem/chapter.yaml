@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Periodensystem
-  en: Periodic table
+  de: Das Periodensystem als Karte
+  en: The periodic table as a map
 summary:
   de: Du erkundest das Periodensystem, findest Elemente nach Gruppe, Periode und Art und unterscheidest Metalle und Nichtmetalle.
   en: You explore the periodic table, find elements by group, period and kind and tell metals from non-metals.
@@ -9,3 +9,11 @@ pages:
   - periodensystem-lesen
   - hauptgruppen
   - metalle-nichtmetalle
+selfAssessment:
+  pages:
+    - exercises:
+        - /periodensystem/periodensystem-lesen/#element-finden
+        - /periodensystem/periodensystem-lesen/#periode-hauptgruppe-finden
+    - exercises:
+        - /periodensystem/metalle-nichtmetalle/#art-finden
+        - /periodensystem/metalle-nichtmetalle/#metall-eigenschaft

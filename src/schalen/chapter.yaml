@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Schalen und Energiestufen
+  en: Shells and energy levels
+summary:
+  de: Du liest aus Ordnungs- und Massenzahl den Bau eines Atoms ab und ordnest die Elektronen in Schalen und Energiestufen an.
+  en: You read the structure of an atom from atomic and mass number and arrange the electrons in shells and energy levels.
+pages:
+  - ordnungszahl-massenzahl
+  - schalenmodell
+  - energiestufen
+selfAssessment:
+  pages:
+    - exercises:
+        - /schalen/ordnungszahl-massenzahl/#isotop-neutronen
+        - /schalen/ordnungszahl-massenzahl/#isotop-elektronen
+    - exercises:
+        - /schalen/schalenmodell/#schalen-bauen
+        - /schalen/schalenmodell/#aussenelektronen-zaehlen

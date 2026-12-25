@@ -1,0 +1,517 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Warum die Elemente so stehen
+  en: Why the elements stand where they do
+description:
+  de: Spalte und Zeile im Periodensystem sagen, wie ein Atom gebaut ist.
+  en: The column and row in the periodic table tell how an atom is built.
+competencies:
+  - periodensystem-und-atombau
+blocks:
+  - type: section
+    id: warum
+    title:
+      de: Warum
+      en: Why
+    blocks:
+      - type: text
+        text:
+          de: "Das Periodensystem ist eine Karte aller Grundstoffe. Darauf stehen Lithium, Natrium und Kalium untereinander.\n\nDie Karte zeigt nur Zahlen und Zeichen. Warum sollten sich diese drei Metalle ähnlich verhalten? Schau zuerst zu, was die Stoffe tun."
+          en: "The periodic table is a map of all basic substances. On it, lithium, sodium and potassium stand one below the other.\n\nThe map shows only numbers and symbols. Why should these three metals behave alike? First watch what the substances do."
+  - type: section
+    # Beleg zum Verbot: KMK, RiSU, Stand 21.09.2023, I – 3.6, Anmerkung 2 (am 2026-12-23 geöffnet):
+    # https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/1994/1994_09_09-Sicherheit-im-Unterricht.pdf
+    id: versuch
+    title:
+      de: Versuch
+      en: Experiment
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Ebene: Stoff.**
+
+            **Das siehst du:** Eine Lehrkraft gibt nacheinander drei Metalle ins Wasser. Diesen Versuch machst du nicht selbst: Natrium und Kalium sind für Schülerversuche nicht erlaubt.
+
+            **Das bedienst du:** Tippe auf „Nächster Schritt“. Überlege vor jedem Schritt: Wird es ruhiger oder heftiger?
+          en: |-
+            **Level: substance.**
+
+            **What you see:** a teacher puts three metals into water, one after the other. You do not do this yourself: sodium and potassium are not allowed in experiments by pupils.
+
+            **What you can do:** tap “Next step”. Before each step, think: will it be calmer or more violent?
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: []
+          sicherheit:
+            - schutzbrille
+            - ghs02
+            - ghs05
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille und Schutzscheibe (Lehrkraft)
+                en: Safety goggles and safety screen (teacher)
+              ghs02:
+                de: In Wasser entstehen brennbare Gase
+                en: In water, flammable gases form
+              ghs05:
+                de: Verätzt Haut und Augen
+                en: Burns skin and eyes
+          schritte:
+            - satz:
+                de: Lithium schwimmt auf dem Wasser und sprudelt. Es reagiert gleichmäßig.
+                en: Lithium floats on the water and fizzes. It reacts steadily.
+              inhalt:
+                fluessig: 0.6
+                farbe: wasser
+                feststoff: grau
+                blasen: true
+              stand: {}
+            - satz:
+                de: Natrium reagiert heftiger als Lithium. Es schmilzt dabei und kann sich entzünden.
+                en: Sodium reacts more violently than lithium. It melts and can catch fire.
+              inhalt:
+                fluessig: 0.6
+                farbe: wasser
+                feststoff: grau
+                blasen: true
+              stand: {}
+            - satz:
+                de: Kalium reagiert heftig. Es brennt mit violetter Flamme.
+                en: Potassium reacts violently. It burns with a violet flame.
+              inhalt:
+                fluessig: 0.6
+                farbe: wasser
+                feststoff: grau
+                blasen: true
+                glut: true
+              stand: {}
+            - satz:
+                {
+                  de: "So erklärst du es: Alle drei Atome haben genau ein Elektron auf der äußersten Schale. Darum verhalten sie sich ähnlich. Sie unterscheiden sich in der Zahl der Schalen: Bei Kalium ist das Außenelektron am weitesten vom Kern entfernt und geht am leichtesten weg. Darum reagiert Kalium am heftigsten.",
+                  en: "How to explain it: all three atoms have exactly one electron on the outer shell. So they behave alike. They differ in the number of shells: in potassium the outer electron is furthest from the nucleus and leaves most easily. So potassium reacts most violently.",
+                }
+              inhalt:
+                fluessig: 0.6
+                farbe: wasser
+                feststoff: grau
+                blasen: true
+                glut: true
+              stand: {}
+        nojs:
+          {
+            de: "Versuch (nur durch die Lehrkraft): Lithium sprudelt gleichmäßig auf Wasser. Natrium reagiert heftiger, schmilzt und kann sich entzünden. Kalium reagiert heftig und brennt mit violetter Flamme. So erklärst du es: Alle drei Atome haben genau ein Elektron auf der äußersten Schale. Darum verhalten sie sich ähnlich. Sie unterscheiden sich in der Zahl der Schalen: Bei Kalium ist das Außenelektron am weitesten vom Kern entfernt und geht am leichtesten weg. Darum reagiert Kalium am heftigsten.",
+            en: "Experiment (teacher only): lithium fizzes steadily on water. Sodium reacts more violently, melts and can catch fire. Potassium reacts violently and burns with a violet flame. How to explain it: all three atoms have exactly one electron on the outer shell. So they behave alike. They differ in the number of shells: in potassium the outer electron is furthest from the nucleus and leaves most easily. So potassium reacts most violently.",
+          }
+  - type: section
+    id: entdecken
+    title:
+      de: Die Karte und die Lupe
+      en: The map and the magnifier
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Ebene: Teilchen.**
+
+            **Das siehst du:** ein Atom von innen. Die Ringe sind die Schalen. Darunter steht, wie viele Elektronen auf jeder Schale sitzen.
+
+            **Das bedienst du:** Wähle nacheinander Lithium, Natrium und Kalium. Wähle danach Elemente, die in derselben Zeile stehen.
+          en: |-
+            **Level: particle.**
+
+            **What you see:** an atom from the inside. The rings are the shells. Below it says how many electrons sit on each shell.
+
+            **What you can do:** choose lithium, sodium and potassium one after the other. Then choose elements that stand in the same row.
+      - type: vue-component
+        component: AtomLupe
+        props:
+          elemente:
+            data: atome
+          stufen:
+            - schalen
+          auswahl: Li
+          texte:
+            ebene:
+              de: Teilchen
+              en: Particle
+            ansicht:
+              de: Ansicht
+              en: View
+            element:
+              de: Atom
+              en: Atom
+            schalen:
+              de: Schalen
+              en: Shells
+            protonEins:
+              de: Proton
+              en: proton
+            protonViele:
+              de: Protonen
+              en: protons
+            neutronEins:
+              de: Neutron
+              en: neutron
+            neutronViele:
+              de: Neutronen
+              en: neutrons
+            elektronEins:
+              de: Elektron
+              en: electron
+            elektronViele:
+              de: Elektronen
+              en: electrons
+            schaleEins:
+              de: Schale
+              en: shell
+            schaleViele:
+              de: Schalen
+              en: shells
+            stufeEins:
+              de: Energiestufe
+              en: energy level
+            stufeViele:
+              de: Energiestufen
+              en: energy levels
+            satzKern:
+              de: "{name}: {protonen}, {neutronen}, {elektronen}. Massenzahl {massenzahl}."
+              en: "{name}: {protonen}, {neutronen}, {elektronen}. Mass number {massenzahl}."
+            satzSchalen:
+              de: "{name}: {elektronen} auf {schalen} ({verteilung}). Außen: {aussen}."
+              en: "{name}: {elektronen} on {schalen} ({verteilung}). Outside: {aussen}."
+            satzEnergie:
+              de: "{name}: {elektronen} auf {stufen} ({verteilung}). Am höchsten liegt n = {hoechste}."
+              en: "{name}: {elektronen} on {stufen} ({verteilung}). The highest one is n = {hoechste}."
+        nojs:
+          de: Lithium hat die Schalen 2, 1. Natrium hat 2, 8, 1. Kalium hat 2, 8, 8, 1. Außen sitzt jedes Mal ein Elektron.
+          en: Lithium has the shells 2, 1. Sodium has 2, 8, 1. Potassium has 2, 8, 8, 1. There is one outer electron
+            each time.
+      - type: text
+        text:
+          de: Suche dieselben Elemente auf der Karte. Achte auf die Zeile und die Spalte.
+          en: Find the same elements on the map. Watch the row and the column.
+      - type: vue-component
+        component: PeriodensystemAnzeige
+        props:
+          elemente:
+            data: elemente
+          sichten:
+            - art
+          nebengruppen: aus
+          texte:
+            tafel:
+              de: Periodensystem der Hauptgruppen. Wähle ein Element.
+              en: Periodic table of the main groups. Choose an element.
+            hinweis:
+              de: Tippe auf ein Element.
+              en: Tap an element.
+            nummer:
+              de: Ordnungszahl
+              en: atomic number
+            periode:
+              de: "{n}. Periode"
+              en: period {n}
+            hauptgruppe:
+              de: "{n}. Hauptgruppe (Gruppe {g})"
+              en: main group {n} (group {g})
+            nebengruppe:
+              de: Nebengruppe
+              en: transition group
+            ohne:
+              de: nicht angegeben
+              en: not given
+            komma:
+              de: ","
+              en: .
+            metall:
+              de: Metall
+              en: metal
+            nichtmetall:
+              de: Nichtmetall
+              en: non-metal
+            grenzfall:
+              de: Grenzfall
+              en: borderline case
+            unbekannt:
+              de: nicht erforscht
+              en: not researched
+        nojs:
+          de: Lithium steht in Hauptgruppe I, Periode 2. Natrium steht in Hauptgruppe I, Periode 3. Kalium steht in
+            Hauptgruppe I, Periode 4.
+          en: Lithium is in main group I, period 2. Sodium is in main group I, period 3. Potassium is in main group
+            I, period 4.
+  - type: section
+    id: regel
+    title:
+      de: Regel
+      en: Rule
+    blocks:
+      - type: text
+        text:
+          de: |-
+            - **Spalte = Hauptgruppe:** Die Atome haben gleich viele **Außenelektronen**. Die Außenelektronen sind die Elektronen der äußersten Schale.
+            - **Zeile = Periode:** Die Atome haben gleich viele **Schalen**.
+
+            Bei den Gruppen 1 und 2 ist die Gruppennummer gleich der Zahl der Außenelektronen. Bei den Gruppen 13 bis 18 ziehst du 10 ab. Ausnahme: **Helium** steht in Gruppe 18, hat aber nur 2 Außenelektronen. Seine einzige Schale ist damit voll, wie bei den anderen Edelgasen die äußere Schale.
+          en: |-
+            - **Column = main group:** the atoms have the same number of **outer electrons**.
+            - **Row = period:** the atoms have the same number of **shells**.
+
+            For groups 1 and 2 the group number equals the number of outer electrons. For groups 13 to 18 you subtract 10. Exception: **helium** stands in group 18 but has only 2 outer electrons. Its only shell is full with them, like the outer shell of the other noble gases.
+  - type: section
+    id: beispiel
+    title:
+      de: Beispiel
+      en: Example
+    blocks:
+      - type: example
+        title:
+          de: Calcium
+          en: Calcium
+        blocks:
+          - type: text
+            text:
+              de: Calcium hat die Schalen 2, 8, 8, 2. Das sind **4 Schalen**, also steht es in Periode 4. Außen sitzen
+                **2 Elektronen**, also steht es in Hauptgruppe II (Gruppe 2).
+              en:
+                Calcium has the shells 2, 8, 8, 2. That is **4 shells**, so it is in period 4. There are **2 electrons**
+                outside, so it is in main group II (group 2).
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: gruppe-aus-schalen
+        steps:
+          - {
+              de: "Auf der äußersten besetzten Schale sind {{e.aussen}} Elektronen.",
+              en: "The outermost filled shell holds {{e.aussen}} electrons.",
+            }
+          - {
+              de: "Ab 3 Außenelektronen zählst du 10 dazu: {{e.aussen}} + 10 = {{answer}}.",
+              en: "From 3 outer electrons on you add 10: {{e.aussen}} + 10 = {{answer}}.",
+            }
+        practice:
+          de: "Lies die Gruppe aus den Schalen, mit immer neuen Atomen:"
+          en: "Read the group from the shells, with new atoms every time:"
+        given:
+          e:
+            pick: 1
+            from:
+              data: schalen
+        where:
+          - e.aussen >= 3
+        task:
+          text:
+            de:
+              "Ein Atom hat auf den Schalen K, L, M so viele Elektronen: {{e.k}}, {{e.l}}, {{e.m}} (0 heißt: Die Schale
+              ist leer). In welcher Gruppe (Nummer 1 bis 18) steht das Element?"
+            en: "An atom has this many electrons on the shells K, L, M: {{e.k}}, {{e.l}}, {{e.m}} (0 means the shell
+              is empty). In which group (number 1 to 18) is the element?"
+        answer:
+          value: e.aussen + 10
+          compare: number
+        mistakes:
+          - value: e.aussen
+            message:
+              de: "Das ist die Zahl der Außenelektronen. Gefragt ist die Gruppennummer: Zwischen Gruppe 2 und 13 liegen
+                die Nebengruppen."
+              en: "That is the number of outer electrons. The question asks for the group number: the transition groups
+                lie between group 2 and 13."
+          - value: e.schalen
+            message:
+              de: Die Zahl der Schalen gibt die Periode an, nicht die Gruppe.
+              en: The number of shells gives the period, not the group.
+        hint:
+          de: Zähle zuerst die Elektronen auf der äußersten besetzten Schale. Ab 3 Außenelektronen zählst du noch 10
+            dazu.
+          en: First count the electrons on the outermost filled shell. From 3 outer electrons on you add 10.
+      - type: generated
+        id: naechstes-in-gruppe
+        steps:
+          - {
+              de: "{{e.name}} hat die Ordnungszahl {{e.ordnungszahl}}.",
+              en: "The atomic number of {{e.name}} is {{e.ordnungszahl}}.",
+            }
+          - {
+              de: "Eine Zeile tiefer in derselben Spalte heißt hier 8 Elemente weiter: {{e.ordnungszahl}} + 8 = {{answer}}.",
+              en: "One row down in the same column is 8 elements further: {{e.ordnungszahl}} + 8 = {{answer}}.",
+            }
+        practice:
+          de: "Sage den Platz eines Elements voraus, mit immer neuen Elementen:"
+          en: "Predict the place of an element, with new elements every time:"
+        given:
+          e:
+            pick: 1
+            from:
+              data: schalen
+        where:
+          - e.ordnungszahl >= 3 and e.ordnungszahl <= 12
+        task:
+          text:
+            de: Welche Ordnungszahl hat das Element mit gleich vielen Außenelektronen wie {{e.name}} und einer Schale
+              mehr? Schau auf die Karte.
+            en:
+              Which atomic number has the element with as many outer electrons as the element {{e.name}} and one shell more? Look
+              at the map.
+        answer:
+          value: e.ordnungszahl + 8
+          compare: number
+        mistakes:
+          - value: e.ordnungszahl + 1
+            message:
+              de: "Du bist in der Zeile nach rechts gegangen. Gleich viele Außenelektronen heißt: dieselbe Spalte."
+              en: You went one step to the right in the row. The same number of outer electrons means the same column.
+        hint:
+          de: Suche das Element auf der Karte und gehe eine Zeile tiefer, in derselben Spalte.
+          en: Find the element on the map and go one row down, in the same column.
+      - type: single-choice
+        id: helium-platz
+        text:
+          de: Helium hat 2 Außenelektronen. Warum steht es trotzdem bei den Edelgasen in Gruppe 18 und nicht in Gruppe
+            2?
+          en: Helium has 2 outer electrons. Why is it still with the noble gases in group 18 and not in group 2?
+        options:
+          - text:
+              de: "Es hat zwei Elektronen, und die Edelgase haben gerade Zahlen."
+              en: "It has two electrons, and noble gases have even numbers."
+            correct: false
+            info:
+              de: Helium hat nur eine Schale, die K-Schale.
+              en: Helium has only one shell, the K shell.
+          - text:
+              de: Seine Schale ist voll, darum verhält es sich wie ein Edelgas.
+              en: Its shell is full, so it behaves like a noble gas.
+            correct: true
+            info:
+              de: Die K-Schale fasst nur 2 Elektronen. Eine volle äußere Schale macht Atome träge.
+              en: The K shell holds only 2 electrons. A full outer shell makes atoms unreactive.
+          - text:
+              de: "Seine Masse ist kleiner, darum verhält es sich wie ein Gas."
+              en: "Its mass is smaller, so it behaves like a gas does."
+            correct: false
+            info:
+              de: Helium ist leichter als Beryllium. Die Masse bestimmt die Gruppe nicht.
+              en: Helium is lighter than beryllium. The mass does not decide the group.
+        explanation:
+          de: Die Spalte fasst Elemente mit ähnlichem Verhalten zusammen. Meist haben sie gleich viele Außenelektronen,
+            Helium ist die Ausnahme.
+          en: A column holds elements that behave alike. Usually they have the same number of outer electrons, helium
+            is the exception.
+        links:
+          - title:
+              de: Periodensystem (Wikipedia)
+              en: Periodic table (Wikipedia)
+            url:
+              de: https://de.wikipedia.org/wiki/Periodensystem
+              en: https://en.wikipedia.org/wiki/Periodic_table
+      - type: single-choice
+        id: rubidium-vorhersage
+        text:
+          de: Rubidium steht in der Spalte unter Kalium. Was sagst du voraus, wenn es ins Wasser kommt?
+          en: Rubidium stands below potassium in the column. What do you predict when it is put into water?
+        options:
+          - text:
+              de: "Es reagiert überhaupt nicht mit Wasser."
+              en: "It does not react with water at all, ever."
+            correct: false
+            info:
+              de: Rubidium hat wie Lithium bis Kalium ein Außenelektron. Es reagiert also auch.
+              en: Like lithium to potassium, rubidium has one outer electron. So it reacts too.
+          - text:
+              de: Es reagiert noch heftiger als Kalium.
+              en: It reacts even more violently than potassium.
+            correct: true
+            info:
+              de: Es hat eine Schale mehr. Sein Außenelektron geht noch leichter weg.
+              en: It has one more shell. Its outer electron leaves even more easily.
+          - text:
+              de: "Es reagiert viel ruhiger als Lithium."
+              en: "It reacts much more calmly than lithium."
+            correct: false
+            info:
+              de: In der Spalte wird es nach unten heftiger, nicht ruhiger.
+              en: Going down the column it gets more violent, not calmer.
+        explanation:
+          de: "Gleiche Spalte: ähnliches Verhalten. Mehr Schalen: Das Außenelektron geht leichter weg."
+          en: "Same column: similar behaviour. More shells: the outer electron leaves more easily."
+        links:
+          - title:
+              de: Alkalimetalle (Wikipedia)
+              en: Alkali metals (Wikipedia)
+            url:
+              de: https://de.wikipedia.org/wiki/Alkalimetalle
+              en: https://en.wikipedia.org/wiki/Alkali_metal
+      - type: multiple-choice
+        id: strontium-platz
+        text:
+          de: Strontium steht in Periode 5, Hauptgruppe II. Du hast es noch nie gesehen. Was kannst du allein daraus
+            sagen?
+          en: Strontium is in period 5, main group II. You have never seen it. What can you say from that alone?
+        options:
+          - text:
+              de: Seine Atome haben 5 Schalen.
+              en: Its atoms have 5 shells.
+            correct: true
+            info:
+              de: Die Periode gibt die Zahl der Schalen an.
+              en: The period gives the number of shells.
+          - text:
+              de: Seine Atome haben 2 Außenelektronen.
+              en: Its atoms have 2 outer electrons.
+            correct: true
+            info:
+              de: Die Hauptgruppe gibt die Zahl der Außenelektronen an.
+              en: The main group gives the number of outer electrons.
+          - text:
+              de: Seine Atome haben 5 Außenelektronen.
+              en: Its atoms have 5 outer electrons.
+            correct: false
+            info:
+              de: Die 5 ist die Periode, nicht die Hauptgruppe.
+              en: The 5 is the period, not the main group.
+          - text:
+              de: Es verhält sich ähnlich wie Calcium.
+              en: It behaves much like calcium.
+            correct: true
+            info:
+              de: Calcium steht in derselben Spalte.
+              en: Calcium is in the same column.
+          - text:
+              de: Es verhält sich ähnlich wie Rubidium.
+              en: It behaves much like rubidium.
+            correct: false
+            info:
+              de: Rubidium steht zwar in derselben Zeile, aber in Spalte I. Ähnlich sind Elemente einer Spalte.
+              en: Rubidium is in the same row but in column I. Elements of one column are alike.
+        explanation:
+          de: Zeile und Spalte sagen Schalen und Außenelektronen. Daraus folgt das Verhalten.
+          en: Row and column tell the shells and the outer electrons. The behaviour follows from them.
+        links:
+          - title:
+              de: Periodensystem (Wikipedia)
+              en: Periodic table (Wikipedia)
+            url:
+              de: https://de.wikipedia.org/wiki/Periodensystem
+              en: https://en.wikipedia.org/wiki/Periodic_table

@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v1.schema.json
+# Übliche Ionen einiger Hauptgruppen-Elemente: Außenelektronen des Atoms und Ladung des Ions nach der Edelgasregel
+# (https://de.wikipedia.org/wiki/Edelgasregel, am 2026-12-23 geöffnet).
+# falsch: eine typische falsche Zahl (bei Metallen die bis 8 fehlenden, sonst die Außenelektronen).
+- {
+    name: { de: Magnesium, en: magnesium },
+    ion: { de: Magnesium-Ionen, en: magnesium ions },
+    aussen: 2,
+    ladung: 2,
+    falsch: 6,
+  }
+- { name: { de: Calcium, en: calcium }, ion: { de: Calcium-Ionen, en: calcium ions }, aussen: 2, ladung: 2, falsch: 6 }
+- {
+    name: { de: Aluminium, en: aluminium },
+    ion: { de: Aluminium-Ionen, en: aluminium ions },
+    aussen: 3,
+    ladung: 3,
+    falsch: 5,
+  }
+- {
+    name: { de: Stickstoff, en: nitrogen },
+    ion: { de: Nitrid-Ionen, en: nitride ions },
+    aussen: 5,
+    ladung: -3,
+    falsch: 5,
+  }
+- {
+    name: { de: Phosphor, en: phosphorus },
+    ion: { de: Phosphid-Ionen, en: phosphide ions },
+    aussen: 5,
+    ladung: -3,
+    falsch: 5,
+  }
+- { name: { de: Sauerstoff, en: oxygen }, ion: { de: Oxid-Ionen, en: oxide ions }, aussen: 6, ladung: -2, falsch: 6 }
+- { name: { de: Schwefel, en: sulfur }, ion: { de: Sulfid-Ionen, en: sulfide ions }, aussen: 6, ladung: -2, falsch: 6 }
+- { name: { de: Selen, en: selenium }, ion: { de: Selenid-Ionen, en: selenide ions }, aussen: 6, ladung: -2, falsch: 6 }
+- { name: { de: Fluor, en: fluorine }, ion: { de: Fluorid-Ionen, en: fluoride ions }, aussen: 7, ladung: -1, falsch: 7 }
+- { name: { de: Chlor, en: chlorine }, ion: { de: Chlorid-Ionen, en: chloride ions }, aussen: 7, ladung: -1, falsch: 7 }
+- { name: { de: Brom, en: bromine }, ion: { de: Bromid-Ionen, en: bromide ions }, aussen: 7, ladung: -1, falsch: 7 }

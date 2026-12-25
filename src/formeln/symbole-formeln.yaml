@@ -16,15 +16,78 @@ blocks:
       - type: text
         text:
           de: |
-            Chemiker schreiben nicht „Wasser besteht aus Wasserstoff und Sauerstoff“, sondern H₂O. Symbole und Formeln sind eine Kurzschrift, die überall auf der Welt gleich gelesen wird.
+            Auf einer Gasflasche liest du **CO**. Auf einem Werkzeug steht **Co**.
+
+            CO ist ein giftiges Gas, Co ein Metall. Beides ist eine Kurzschrift der Chemie. Wie liest man sie?
           en: |
-            Chemists do not write “water consists of hydrogen and oxygen”, they write H₂O. Symbols and formulas are a shorthand that is read the same way all over the world.
+            On a gas cylinder you read **CO**. A tool says **Co**.
+
+            CO is a poisonous gas, Co a metal. Both are a shorthand used in chemistry. How do you read it?
+  - type: section
+    id: entdecken
+    title: { de: Die Zeichen, en: The symbols }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Ebene: Formel**, also Zeichen. Die Kurzschrift besteht aus **Symbolen** und **Formeln**. Man liest sie überall auf der Welt gleich. **Das siehst du:** Die Karte aller Hauptgruppen-Elemente. Jedes Feld trägt ein Symbol. Die Farbe zeigt Metall, Nichtmetall oder Grenzfall (Halbmetall), mehr dazu auf [Metalle und Nichtmetalle](/periodensystem/metalle-nichtmetalle/). „Nicht erforscht“ heißt: Von diesem Element wurden erst wenige Atome hergestellt. **Das bedienst du:** Tippe auf ein Feld, dann nennt ein Satz den Namen. Mehr zur Karte: [Periodensystem lesen](/periodensystem/periodensystem-lesen/).
+          en: |
+            **Level: formula**, that is, signs. The shorthand consists of **symbols** and **formulas**. It is read the same way all over the world. **What you see:** the map of all main group elements. Every box carries a symbol. The colour shows metal, non-metal or borderline case (metalloid), more on [Metals and non-metals](/periodensystem/metalle-nichtmetalle/). “Not studied” means: only a few atoms of this element have ever been made. **What you can do:** tap a box and a sentence names the element. More about the map: [Reading the periodic table](/periodensystem/periodensystem-lesen/).
+      - type: vue-component
+        component: PeriodensystemAnzeige
+        props:
+          elemente: { data: elemente }
+          sichten: [art]
+          nebengruppen: aus
+          texte:
+            tafel: { de: "Periodensystem. Wähle ein Element.", en: "Periodic table. Choose an element." }
+            hinweis: { de: "Tippe auf ein Element.", en: "Tap an element." }
+            sichtFrage: { de: "Was soll in den Feldern stehen?", en: "What should the boxes show?" }
+            sichtArt: { de: "Ordnungszahl und Art", en: "Atomic number and kind" }
+            sichtMasse: { de: "Atommasse", en: "Atomic mass" }
+            nummer: { de: "Ordnungszahl", en: "Atomic number" }
+            periode: { de: "{n}. Periode", en: "period {n}" }
+            hauptgruppe: { de: "{n}. Hauptgruppe (Gruppe {g})", en: "main group {n} (group {g})" }
+            nebengruppe: { de: "Nebengruppe", en: "transition group" }
+            masseName: { de: "Atommasse", en: "Atomic mass" }
+            ohne: { de: "nicht angegeben", en: "not given" }
+            komma: { de: ",", en: "." }
+            metall: { de: "Metall", en: "metal" }
+            nichtmetall: { de: "Nichtmetall", en: "non-metal" }
+            grenzfall: { de: "Grenzfall (Halbmetall)", en: "borderline case (metalloid)" }
+            unbekannt: { de: "nicht erforscht", en: "not studied" }
+        nojs:
+          de: |
+            Die Karte der Hauptgruppen-Elemente mit ihren Symbolen, zum Beispiel H Wasserstoff, C Kohlenstoff, N Stickstoff, O Sauerstoff, Na Natrium, Cl Chlor.
+          en: |
+            The map of the main group elements with their symbols, for example H hydrogen, C carbon, N nitrogen, O oxygen, Na sodium, Cl chlorine.
   - type: section
     id: regel
     title:
       de: Regel
       en: Rule
     blocks:
+      - type: text
+        text:
+          de: |
+            Ein Elementsymbol hat einen oder zwei Buchstaben. Der erste ist groß, der zweite klein: **Co** ist Cobalt, **CO** dagegen sind zwei Symbole, C und O. Viele Symbole kommen aus alten, meist lateinischen Namen, deshalb passt der Anfangsbuchstabe nicht immer zum deutschen Namen.
+          en: |
+            An element symbol has one or two letters. The first is a capital, the second small: **Co** is cobalt, **CO** is two symbols, C and O. Many symbols come from old, mostly Latin names, so the first letter does not always match the English name.
+      - type: table
+        caption:
+          de: Symbole aus alten Namen
+          en: Symbols from old names
+        header:
+          - { de: Symbol, en: Symbol }
+          - { de: Element, en: Element }
+          - { de: Alter Name, en: Old name }
+        rowHeaders: true
+        rows:
+          - [{ de: Na, en: Na }, { de: Natrium, en: sodium }, { de: natrium, en: natrium }]
+          - [{ de: Fe, en: Fe }, { de: Eisen, en: iron }, { de: ferrum, en: ferrum }]
+          - [{ de: Cu, en: Cu }, { de: Kupfer, en: copper }, { de: cuprum, en: cuprum }]
+          - [{ de: Ag, en: Ag }, { de: Silber, en: silver }, { de: argentum, en: argentum }]
+          - [{ de: Pb, en: Pb }, { de: Blei, en: lead }, { de: plumbum, en: plumbum }]
       - type: definition
         term:
           de: Verbindung
@@ -37,7 +100,7 @@ blocks:
           de: Molekül
           en: Molecule
         explanation:
-          de: Ein Molekül ist ein kleines Teilchen aus mehreren verbundenen Atomen, zum Beispiel ein Wassermolekül.
+          de: Ein Molekül ist ein kleines Teilchen aus mehreren verbundenen Atomen, zum Beispiel ein Wasser-Molekül.
           en: A molecule is a small particle made of several joined atoms, for example a water molecule.
       - type: definition
         term:
@@ -49,7 +112,7 @@ blocks:
       - type: text
         text:
           de: |
-            Die Formel von Wasser ist $\ce{H2O}$: ein Molekül hat 2 Wasserstoffatome (H) und 1 Sauerstoffatom (O). Steht kein Index, ist es 1 Atom.
+            Die Formel von Wasser ist $\ce{H2O}$: ein Molekül hat 2 Wasserstoff-Atome (H) und 1 Sauerstoff-Atom (O). Steht kein Index, ist es 1 Atom.
           en: |
             The formula of water is $\ce{H2O}$: one molecule has 2 hydrogen atoms (H) and 1 oxygen atom (O). If there is no index, it is 1 atom.
       - type: table
@@ -95,6 +158,12 @@ blocks:
               en: $\ce{O2}$
             - de: 2 O
               en: 2 O
+      - type: text
+        text:
+          de: |
+            Mit Symbolen schreibst du auch Formeln für Teilchen. Wie du Formeln selbst baust, übst du auf [Formeln von Verbindungen](/formeln/formeln-von-verbindungen/).
+          en: |
+            You also use symbols to write formulas for particles. You practise building formulas yourself on [Formulas of compounds](/formeln/formeln-von-verbindungen/).
   - type: section
     id: beispiel
     title:
@@ -109,7 +178,7 @@ blocks:
           - type: text
             text:
               de: |
-                Methan hat die Formel $\ce{CH4}$. C steht für Kohlenstoff, H für Wasserstoff. Die 4 sagt: Auf 1 Kohlenstoffatom kommen 4 Wasserstoffatome. Ein Methanmolekül hat zusammen 5 Atome.
+                Methan hat die Formel $\ce{CH4}$. C steht für Kohlenstoff, H für Wasserstoff. Die 4 sagt: Auf 1 Kohlenstoff-Atom kommen 4 Wasserstoff-Atome. Ein Methan-Molekül hat zusammen 5 Atome.
               en: |
                 Methane has the formula $\ce{CH4}$. C stands for carbon, H for hydrogen. The 4 says: for 1 carbon atom there are 4 hydrogen atoms. A methane molecule has 5 atoms in total.
   - type: section
@@ -128,7 +197,7 @@ blocks:
             pick: 4
             distinct: true
             from:
-              data: elemente
+              data: elementprofile
         task:
           text:
             de: Ordne jedem Element sein Symbol zu.
@@ -140,30 +209,35 @@ blocks:
               left: name
               right: symbol
         hint:
-          de: Das Symbol besteht aus ein oder zwei Buchstaben und steht in der Tabelle des Periodensystems.
-          en: The symbol has one or two letters and is in the table of the periodic table.
+          de: Tippe oben unter „Die Zeichen“ auf die Felder der Karte. Der Satz darunter nennt den Namen.
+          en: Tap the boxes of the map under “The symbols”. The sentence below names the element.
         steps:
           - de: Jedes Element hat genau ein Symbol.
             en: Every element has exactly one symbol.
       - type: number
         id: atome-ammoniak
+        hint:
+          {
+            de: "Ein Index gilt nur für das Symbol direkt davor.",
+            en: "An index applies only to the symbol right before it.",
+          }
         text:
-          de: Wie viele Wasserstoffatome hat ein Teilchen Ammoniak mit der Formel NH₃?
-          en: How many hydrogen atoms does one particle of ammonia with the formula NH₃ have?
-        answer: 3
+          de: "Wie viele Wasserstoff-Atome hat ein Teilchen Ethanol mit der Formel C₂H₆O?"
+          en: "How many hydrogen atoms does one particle of ethanol with the formula C₂H₆O have?"
+        answer: 6
         tolerance: 0
         mistakes:
           - answer: 1
             message:
-              de: Das N steht für Stickstoff. Der Index 3 hinter dem H sagt, dass es 3 Wasserstoffatome sind.
-              en: The N stands for nitrogen. The index 3 after the H says there are 3 hydrogen atoms.
-          - answer: 4
+              de: "Das ist die Zahl der O-Atome. Gefragt ist der Index hinter dem H."
+              en: "That is the number of O atoms. The question asks for the index after the H."
+          - answer: 9
             message:
-              de: Du hast alle Atome gezählt. Gefragt sind nur die Wasserstoffatome.
+              de: "Du hast alle Atome gezählt. Gefragt sind nur die Wasserstoff-Atome."
               en: You counted all atoms. The question asks only for the hydrogen atoms.
         explanation:
-          de: Der Index 3 steht hinter dem H. Er gilt nur für das H, also sind es 3 Wasserstoffatome und 1 Stickstoffatom.
-          en: The index 3 is after the H. It applies only to the H, so there are 3 hydrogen atoms and 1 nitrogen atom.
+          de: "Der Index 6 steht hinter dem H. Er gilt nur für das H, also sind es 6 Wasserstoff-Atome."
+          en: "The index 6 is after the H. It applies only to the H, so there are 6 hydrogen atoms."
         links:
           - title:
               de: Chemisches Element (Wikipedia)
@@ -171,21 +245,82 @@ blocks:
             url: https://de.wikipedia.org/wiki/Chemisches_Element
       - type: number
         id: atome-methan
+        hint:
+          {
+            de: "Zähle jedes Symbol so oft, wie sein Index sagt. Ohne Index zählt es einmal.",
+            en: "Count each symbol as often as its index says. Without an index it counts once.",
+          }
         text:
-          de: Wie viele Atome hat ein Methanmolekül CH₄ insgesamt?
-          en: How many atoms does a methane molecule CH₄ have in total?
-        answer: 5
+          de: "Wie viele Atome hat ein Molekül Schwefelsäure H₂SO₄ insgesamt?"
+          en: "How many atoms does one molecule of sulfuric acid H₂SO₄ have in total?"
+        answer: 7
         tolerance: 0
         mistakes:
-          - answer: 4
+          - answer: 6
             message:
-              de: Du hast das Kohlenstoffatom vergessen. Das C ohne Index zählt als 1 Atom.
-              en: You forgot the carbon atom. The C without an index counts as 1 atom.
+              de: "Du hast das S vergessen. Ein Symbol ohne Index zählt als 1 Atom."
+              en: "You forgot the S. A symbol without an index counts as 1 atom."
         explanation:
-          de: 1 Kohlenstoffatom und 4 Wasserstoffatome sind zusammen 5 Atome.
-          en: 1 carbon atom and 4 hydrogen atoms make 5 atoms together.
+          de: "2 H-Atome, 1 S-Atom und 4 O-Atome sind zusammen 7 Atome."
+          en: "2 H atoms, 1 S atom and 4 O atoms make 7 atoms together."
         links:
           - title:
               de: Chemisches Element (Wikipedia)
               en: Chemical element (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Chemisches_Element
+      - type: single-choice
+        id: co-oder-co
+        text:
+          de: "Was bedeutet die Schreibweise Cs?"
+          en: "What does the notation Cs mean?"
+        options:
+          - text: { de: "Ein Atom des Elements Caesium.", en: "An atom of the element caesium." }
+            correct: true
+            info:
+              de: Ein großer und ein kleiner Buchstabe bilden ein einziges Symbol.
+              en: A capital and a small letter form one single symbol.
+          - text:
+              {
+                de: "Ein Teilchen aus einem Kohlenstoff- und einem Sauerstoff-Atom.",
+                en: "A particle of one carbon and one oxygen atom.",
+              }
+            correct: false
+            info:
+              de: Dafür müssten beide Buchstaben groß sein. Jedes Symbol beginnt mit einem Großbuchstaben.
+              en: Both letters would have to be capitals for that. Every symbol starts with a capital letter.
+          - text: { de: "Zwei Atome Kohlenstoff.", en: "Two atoms of carbon." }
+            correct: false
+            info:
+              de: Eine Zahl für die Anzahl steht als kleine Zahl hinter dem Symbol, nicht als Buchstabe.
+              en: A number for the count is written as a small number after the symbol, not as a letter.
+        explanation:
+          de: "Cs ist ein Symbol, CS wären zwei."
+          en: "Cs is one symbol, CS would be two."
+        links:
+          - title: { de: Elementsymbol (Wikipedia), en: Chemical symbol (Wikipedia) }
+            url:
+              { de: "https://de.wikipedia.org/wiki/Elementsymbol", en: "https://en.wikipedia.org/wiki/Chemical_symbol" }
+      - type: number
+        id: elemente-zaehlen
+        hint:
+          {
+            de: "Jeder Großbuchstabe beginnt ein neues Symbol. Zähle die Sorten, nicht die Atome.",
+            en: "Every capital letter starts a new symbol. Count the kinds, not the atoms.",
+          }
+        text:
+          de: Natron hat die Formel NaHCO₃. Wie viele verschiedene Elemente stecken darin?
+          en: Baking soda has the formula NaHCO₃. How many different elements are in it?
+        answer: 4
+        tolerance: 0
+        mistakes:
+          - answer: 5
+            message:
+              de: Du hast die Buchstaben gezählt. Ein kleiner Buchstabe gehört zum großen davor.
+              en: You have counted the letters. A small letter belongs to the capital before it.
+          - answer: 6
+            message:
+              de: Du hast die Atome gezählt. Gefragt ist, wie viele Sorten es sind.
+              en: You have counted the atoms. The question asks how many kinds there are.
+        explanation:
+          de: "Na, H, C und O: Jeder Großbuchstabe beginnt ein neues Symbol."
+          en: "Na, H, C and O: every capital letter starts a new symbol."

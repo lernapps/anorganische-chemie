@@ -91,7 +91,7 @@ const labels: Labels = {
   promptName: "Tippe auf {name}.",
   promptNumber: "Tippe auf das Element mit der Ordnungszahl {n}.",
   promptPosition: "Tippe auf das Element in Periode {period} und Hauptgruppe {group}.",
-  promptGroup: "Tippe auf alle Elemente der Hauptgruppe {group} ({groupName}).",
+  promptGroup: "Tippe auf alle Elemente dieser Gruppe: {groupName}.",
   promptOuter: "Tippe auf ein Element, bei dem die Zahl der Außenelektronen {n} ist.",
   promptKind: "Tippe auf ein {kind} der Periode {period}.",
   reasonName: "Das ist {name} ({symbol}). Gesucht ist {wantedName}.",
@@ -102,7 +102,7 @@ const labels: Labels = {
   reasonOuter: "Zahl der Außenelektronen bei {name}: {outer}. Gesucht ist {wantedN}.",
   reasonPeriod: "{name} steht in Periode {period}. Gesucht ist Periode {wantedPeriod}.",
   reasonKind: "{name} ist ein {kind}. Gesucht ist ein {wantedKind}.",
-  reasonGroup: "Zu viel markiert: {extra}. Es fehlen: {missing}.",
+  reasonGroup: "Zu viel markiert: {extra}. Noch fehlen: {missing}.",
   solutionOne: "Richtig ist: {names}.",
   solutionSome: "Richtig sind zum Beispiel: {names}.",
   solutionAll: "Richtig sind: {names}.",
@@ -114,8 +114,8 @@ const TYPES: TaskType[] = ["name", "number", "position", "group", "outer", "kind
 /** The props of a block with the one task type `type`. */
 const propsOf = (type: TaskType): Props => ({ seed: 1, language: "de", elements, groups, labels, types: [type] });
 const SEEDS = Array.from({ length: 67 }, (_, index) => index + 1);
-/** How many different tasks each type has: 44 elements, 8 main groups, 1 to 8 outer electrons, 12 kinds and periods. */
-const VARIETY: Record<TaskType, number> = { name: 44, number: 44, position: 44, group: 8, outer: 8, kind: 12 };
+/** How many different tasks each type has: 44 elements, 5 asked families, 1 to 8 outer electrons, 12 kinds and periods. */
+const VARIETY: Record<TaskType, number> = { name: 44, number: 44, position: 44, group: 5, outer: 8, kind: 12 };
 
 describe("generate", () => {
   it("takes exactly one task type", () => {
@@ -192,7 +192,7 @@ describe("prompt, reason and describe", () => {
     expect(texts[0]).toMatch(/^Tippe auf [A-Za-zäöü]+\.$/);
     expect(texts[1]).toContain("Ordnungszahl");
     expect(texts[2]).toContain("Periode");
-    expect(texts[3]).toContain("alle Elemente der Hauptgruppe");
+    expect(texts[3]).toContain("alle Elemente dieser Gruppe");
     expect(texts[4]).toContain("Außenelektronen");
     expect(texts[5]).toContain("der Periode");
     for (const text of texts) expect(text).not.toMatch(/[{}]/);
@@ -200,13 +200,13 @@ describe("prompt, reason and describe", () => {
 
   it("needs only the texts of its own type", () => {
     const own: Labels = {
-      promptGroup: "Tippe auf alle Elemente der Hauptgruppe {group} ({groupName}).",
-      reasonGroup: "Zu viel markiert: {extra}. Es fehlen: {missing}.",
+      promptGroup: "Tippe auf alle Elemente dieser Gruppe: {groupName}.",
+      reasonGroup: "Zu viel markiert: {extra}. Noch fehlen: {missing}.",
       solutionAll: "Richtig sind: {names}.",
     };
     const props: Props = { ...propsOf("group"), labels: own };
     const task = generate(1, props);
-    expect(describeTask(task, props, "de").task).toContain("Hauptgruppe I");
+    expect(describeTask(task, props, "de").task).toContain("Gruppe 1");
     expect(reason(task, [task.wrongSymbol], props, "de")).toContain("Zu viel markiert");
     expect(() => template({ labels: own, types: ["name"] }, "de")).toThrow("promptName");
   });
@@ -244,8 +244,15 @@ describe("prompt, reason and describe", () => {
     const props = propsOf("group");
     const task = generate(4, props);
     const why = reason(task, [task.wrongSymbol], props, "de");
-    expect(why).toContain("Zu viel markiert");
-    expect(why).toContain("Es fehlen");
+    expect(why).toBe(`Zu viel markiert: 1. Noch fehlen: ${task.target.length}.`);
+    // a count of zero is left out
+    expect(reason(task, task.target.slice(1), props, "de")).toBe("Noch fehlen: 1.");
+  });
+
+  it("asks for the alkali metals without hydrogen", () => {
+    expect(generate(1, propsOf("group")).target).toEqual(
+      ["Li", "Na", "K", "Rb", "Cs", "Fr"].filter((s) => elements.some((e) => e.symbol === s)),
+    );
   });
 
   it("describes the task and its solution for the no-JavaScript page", () => {

@@ -16,9 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            Fast alles um dich herum ist ein Stoff: Wasser, Luft, Metall, Milch. Wer Stoffe ordnen will, fragt zuerst: Ist das eine einzige Stoffart oder sind mehrere gemischt?
+            Wasser, Luft, Eisen und Milch kennst du aus dem Alltag. Alle vier sind Stoffe. Du willst sie ordnen.
+
+            Bei jedem fragst du: Ist das nur ein Stoff? Oder sind mehrere gemischt?
           en: |
-            Almost everything around you is a substance: water, air, metal, milk. To sort substances, first ask: is this a single kind of substance, or are several mixed together?
+            You know water, air, iron and milk from everyday life. All four are substances. You want to sort them.
+
+            For each one you ask: is this just one substance? Or are several mixed together?
   - type: section
     id: regel
     title:
@@ -42,9 +46,9 @@ blocks:
       - type: text
         text:
           de: |
-            Ein Reinstoff hat immer dieselben Eigenschaften, zum Beispiel einen festen Siedepunkt. Die Stoffe eines Gemischs lassen sich oft ohne chemische Reaktion wieder trennen, etwa durch Filtern oder Verdampfen.
+            Ein Reinstoff hat immer dieselben Eigenschaften, zum Beispiel eine feste Siedetemperatur. Die Stoffe eines Gemischs lassen sich oft ohne chemische Reaktion wieder trennen, etwa durch Filtern oder Verdampfen.
           en: |
-            A pure substance always has the same properties, for example a fixed boiling point. The substances in a mixture can often be separated again without a chemical reaction, for example by filtering or evaporating.
+            A pure substance always has the same properties, for example a fixed boiling temperature. The substances in a mixture can often be separated again without a chemical reaction, for example by filtering or evaporating.
       - type: table
         caption:
           de: Reinstoffe und Gemische im Vergleich
@@ -100,36 +104,36 @@ blocks:
           en: Which of these substances are mixtures?
         options:
           - text:
-              de: Luft
-              en: air
+              de: Mineralwasser
+              en: mineral water
             correct: true
             info:
-              de: Luft besteht aus Stickstoff, Sauerstoff und weiteren Gasen. Es sind mehrere Stoffe gemischt.
-              en: Air consists of nitrogen, oxygen and other gases. Several substances are mixed.
+              de: Darin sind außer Wasser noch gelöste Salze und oft Kohlenstoffdioxid.
+              en: Besides water it contains dissolved salts and often carbon dioxide.
           - text:
-              de: Milch
-              en: milk
+              de: Messing
+              en: brass
             correct: true
             info:
-              de: Milch enthält unter anderem Wasser, Fette und Eiweiße. Sie ist ein Gemisch.
-              en: Milk contains water, fats and proteins, among other things. It is a mixture.
+              de: Messing besteht aus Kupfer und Zink, auch wenn man die beiden nicht sieht.
+              en: Brass consists of copper and zinc, even though you cannot see the two.
           - text:
-              de: reines Wasser
-              en: pure water
+              de: reines Aluminium
+              en: pure aluminium
             correct: false
             info:
-              de: Reines (destilliertes) Wasser besteht nur aus Wasser. Es ist ein Reinstoff.
-              en: Pure (distilled) water consists only of water. It is a pure substance.
+              de: "Hier ist nur eine Stoffart: Aluminium."
+              en: "There is only one kind of substance here: aluminium."
           - text:
-              de: reiner Sauerstoff
-              en: pure oxygen
+              de: reines Ethanol
+              en: pure ethanol
             correct: false
             info:
-              de: Reiner Sauerstoff besteht nur aus einer Stoffart. Er ist ein Reinstoff.
-              en: Pure oxygen consists of only one kind of substance. It is a pure substance.
+              de: "Hier ist nur eine Stoffart: Ethanol. Dass es flüssig ist, ändert daran nichts."
+              en: "There is only one kind of substance here: ethanol. Being liquid does not change that."
         explanation:
-          de: Gemische bestehen aus mehreren Stoffen. Luft und Milch sind Gemische, reines Wasser und reiner Sauerstoff sind Reinstoffe.
-          en: Mixtures consist of several substances. Air and milk are mixtures; pure water and pure oxygen are pure substances.
+          de: Gemische bestehen aus mehreren Stoffen, auch wenn sie einheitlich aussehen.
+          en: Mixtures consist of several substances, even if they look uniform.
         links: &a1
           - title:
               de: Reinstoff (Wikipedia)
@@ -137,6 +141,11 @@ blocks:
             url: https://de.wikipedia.org/wiki/Reinstoff
       - type: true-false
         id: salzwasser-reinstoff
+        hint:
+          {
+            de: "Wie viele Stoffe musst du zusammenbringen, um Salzwasser zu bekommen?",
+            en: "How many substances do you need to put together to get salt water?",
+          }
         text:
           de: Salzwasser ist ein Reinstoff.
           en: Salt water is a pure substance.
@@ -145,3 +154,19 @@ blocks:
           de: Salzwasser besteht aus Wasser und Salz. Es sind zwei Stoffe gemischt, also ein Gemisch. Durch Verdampfen des Wassers bleibt das Salz zurück.
           en: Salt water consists of water and salt. Two substances are mixed, so it is a mixture. If the water evaporates, the salt stays behind.
         links: *a1
+      - type: ordering
+        id: sand-salz-trennen
+        text:
+          de: In Sand ist Kochsalz gemischt. Du willst beides einzeln zurückhaben. Bringe die Schritte in die richtige Reihenfolge.
+          en: Table salt is mixed into sand. You want to get both back separately. Put the steps in the right order.
+        items:
+          - { de: "Wasser zugeben und umrühren", en: "Add water and stir" }
+          - { de: "Durch Filterpapier gießen", en: "Pour through filter paper" }
+          - { de: "Die durchgelaufene Flüssigkeit erhitzen", en: "Heat the liquid that ran through" }
+          - { de: "Den weißen Rückstand einsammeln", en: "Collect the white residue" }
+        hint:
+          de: "Nur einer der beiden Stoffe löst sich in Wasser. Überlege, was das Filter zurückhält."
+          en: "Only one of the two substances dissolves in water. Think about what the filter holds back."
+        explanation:
+          de: "Das Salz löst sich, der Sand nicht. Beim Filtern bleibt der Sand zurück, beim Verdampfen des Wassers das Salz."
+          en: "The salt dissolves, the sand does not. Filtering holds back the sand; evaporating the water leaves the salt."

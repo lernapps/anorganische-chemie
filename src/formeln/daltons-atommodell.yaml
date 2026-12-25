@@ -1,0 +1,333 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Daltons Atome
+  en: Dalton's atoms
+description:
+  de: Warum bleibt die Masse gleich, obwohl die Kohle verschwindet? Daltons Modell mit Atomen erklärt es.
+  en: Why does the mass stay the same although the charcoal disappears? Dalton's model with atoms explains it.
+competencies: [daltonsches-atommodell]
+blocks:
+  - type: section
+    id: warum
+    title: { de: Warum, en: Why }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Beim Grillen verschwindet die Holzkohle fast ganz. „Die Kohle ist weg“, sagt Lea. Ist sie wirklich weg?
+
+            Das prüft eine Lehrkraft im Labor. Sie nimmt einen Kolben. Das ist eine bauchige Flasche aus Glas. Der Kolben ist fest verschlossen. Daraus kann nichts heimlich verschwinden.
+          en: |
+            At a barbecue the charcoal almost completely disappears. “The charcoal is gone,” says Lea. Is it really gone?
+
+            A teacher checks this in the laboratory. The teacher takes a flask. That is a round-bellied glass bottle. The flask is tightly closed. Nothing can secretly disappear from it.
+  - type: section
+    id: versuch
+    title: { de: Versuch, en: Experiment }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Ebene: Stoff.** **Das siehst du:** einen Kolben mit Sauerstoff und einem Stück Holzkohle. Ein Ballon verschließt ihn. Alles steht auf einer Waage.
+
+            **Das bedienst du:** Tippe auf „Nächster Schritt“. Diesen Versuch zeigt nur die Lehrkraft, mache ihn nicht nach.
+          en: |
+            **Level: substance.** **What you see:** a flask with oxygen and a piece of charcoal. A balloon closes it. Everything stands on a balance.
+
+            **What you can do:** tap “Next step”. Only a teacher shows this experiment, do not copy it.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: erlenmeyerkolben
+          geraete: [waage]
+          sicherheit: [schutzbrille, ghs03]
+          texte:
+            bild:
+              {
+                de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                en: "Set-up of the experiment. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit:
+              schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+              ghs03: { de: "Sauerstoff: brandfördernd", en: "Oxygen: oxidising" }
+            waage: { de: "Die Waage zeigt {m} g", en: "The balance shows {m} g" }
+            dezimal: { de: ",", en: "." }
+            offen: { de: Der Kolben ist offen, en: The flask is open }
+            ballonSchlaff: { de: Der Ballon ist schlaff, en: The balloon is limp }
+            ballonPrall: { de: Der Ballon ist aufgeblasen, en: The balloon is blown up }
+          schritte:
+            - satz:
+                {
+                  de: "Vorher: Ein Stück Holzkohle liegt im Kolben. Die Waage zeigt 121,5 g.",
+                  en: "Before: a piece of charcoal lies in the flask. The balance shows 121.5 g.",
+                }
+              inhalt: { feststoff: schwarz }
+              stand: { waage: 121.5, ballon: schlaff }
+            - satz:
+                {
+                  de: "Die Kohle wird von außen erhitzt und glüht. Der Ballon bläht sich auf.",
+                  en: "The charcoal is heated from outside and glows. The balloon blows up.",
+                }
+              inhalt: { feststoff: schwarz, glut: true }
+              stand: { waage: 121.5, ballon: prall }
+            - satz:
+                {
+                  de: "Nach dem Abkühlen: Die Kohle ist verschwunden. Der Ballon ist wieder schlaff. Die Waage zeigt 121,5 g.",
+                  en: "After cooling: the charcoal has disappeared. The balloon is limp again. The balance shows 121.5 g.",
+                }
+              inhalt: {}
+              stand: { waage: 121.5, ballon: schlaff }
+            - satz:
+                {
+                  de: "So erklärst du es: Die Kohle ist nicht einfach weg. Aus Kohlenstoff und Sauerstoff ist ein neuer Stoff entstanden: das unsichtbare Gas Kohlenstoffdioxid. Weil nichts aus dem Kolben entweichen konnte, ist die Masse gleich geblieben. Aber wie kann aus schwarzer Kohle ein unsichtbares Gas werden? Dafür brauchst du ein Modell.",
+                  en: "How to explain it: the charcoal is not simply gone. A new substance has formed from carbon and oxygen: the invisible gas carbon dioxide. Because nothing could escape from the flask, the mass stayed the same. But how can black charcoal become an invisible gas? For this you need a model.",
+                }
+              inhalt: {}
+              stand: { waage: 121.5, ballon: schlaff }
+        nojs:
+          {
+            de: "Bild: Ein Kolben mit Sauerstoff und Holzkohle steht auf einer Waage, ein Ballon verschließt ihn. Die Waage zeigt 121,5 g. Die Kohle glüht und verschwindet. Nach dem Abkühlen zeigt die Waage wieder 121,5 g. So erklärst du es: Die Kohle ist nicht einfach weg. Aus Kohlenstoff und Sauerstoff ist ein neuer Stoff entstanden: das unsichtbare Gas Kohlenstoffdioxid. Weil nichts aus dem Kolben entweichen konnte, ist die Masse gleich geblieben. Aber wie kann aus schwarzer Kohle ein unsichtbares Gas werden? Dafür brauchst du ein Modell.",
+            en: "Picture: a flask with oxygen and charcoal stands on a balance, closed by a balloon. The balance shows 121.5 g. The charcoal glows and disappears. After cooling the balance shows 121.5 g again. How to explain it: the charcoal is not simply gone. A new substance has formed from carbon and oxygen: the invisible gas carbon dioxide. Because nothing could escape from the flask, the mass stayed the same. But how can black charcoal become an invisible gas? For this you need a model.",
+          }
+  - type: section
+    id: regel
+    title: { de: Regel, en: Rule }
+    blocks:
+      - type: definition
+        term: { de: Atom, en: Atom }
+        explanation:
+          de: Ein Atom ist ein winziges Teilchen, aus dem alle Stoffe bestehen. Man stellt es sich bei Dalton als Kugel vor.
+          en: An atom is a tiny particle that all substances are made of. Dalton pictures it as a ball.
+      - type: text
+        text:
+          de: |
+            John Dalton beschrieb um 1808 ein Atommodell. Es macht aus den Teilchen des [Teilchenmodells](/teilchen/teilchenmodell/), also aus den winzigen Teilchen, aus denen jeder Stoff besteht, Atome:
+
+            1. Jeder Stoff besteht aus kleinsten Kugeln, den **Atomen**.
+            2. Alle Atome eines Elements sind gleich. Atome verschiedener Elemente sind verschieden, zum Beispiel verschieden schwer. (Heute weiß man: Auch Atome eines Elements können verschieden schwer sein.)
+            3. Atome werden bei Reaktionen nicht erzeugt und nicht vernichtet.
+            4. Bei einer Reaktion werden die Atome nur neu gruppiert.
+          en: |
+            John Dalton described an atomic model around 1808. It turns the particles of the [particle model](/teilchen/teilchenmodell/), the tiny particles every substance consists of, into atoms:
+
+            1. Every substance consists of tiny balls, the **atoms**.
+            2. All atoms of one element are alike. Atoms of different elements differ, for example in mass. (Today we know that atoms of one element can differ in mass too.)
+            3. Atoms are neither created nor destroyed in reactions.
+            4. In a reaction the atoms are only regrouped.
+  - type: section
+    id: beispiel
+    title: { de: Beispiel, en: Example }
+    blocks:
+      - type: example
+        title: { de: Die Kohle im Modell, en: The charcoal in the model }
+        blocks:
+          - type: text
+            text:
+              de: |
+                **Ebene: Teilchen.** **Das siehst du:** C-Atome (Kohle) und Sauerstoff in Paaren aus zwei O-Atomen. **Das bedienst du:** Wechsle zwischen „Vorher“ und „Nachher“ und zähle die Kugeln. In echt sitzen die C-Atome dicht in der Kohle, hier fliegen sie, damit du sie zählen kannst.
+              en: |
+                **Level: particles.** **What you see:** C atoms (charcoal) and oxygen in pairs of two O atoms. **What you can do:** switch between “Before” and “After” and count the balls. In reality the C atoms sit close together in the charcoal; here they fly so that you can count them.
+          - type: vue-component
+            component: TeilchenAnzeige
+            props:
+              modell: atom
+              texte:
+                ebene: { de: Teilchen, en: Particles }
+                wahl: { de: Zeitpunkt, en: Moment }
+                pause: { de: Pause, en: Pause }
+                weiter: { de: Bewegen, en: Move }
+              arten:
+                - id: c
+                  name: { de: Kohlenstoff-Atom, en: carbon atom }
+                  kugeln: [{ symbol: { de: C, en: C }, x: 0, y: 0 }]
+                - id: o2
+                  name: { de: Sauerstoff (2 O-Atome), en: oxygen (2 O atoms) }
+                  kugeln: [{ symbol: { de: O, en: O }, x: -11, y: 0 }, { symbol: { de: O, en: O }, x: 11, y: 0 }]
+                - id: co2
+                  name: { de: "Kohlenstoffdioxid (1 C, 2 O)", en: "carbon dioxide (1 C, 2 O)" }
+                  kugeln:
+                    [
+                      { symbol: { de: O, en: O }, x: -20, y: 0 },
+                      { symbol: { de: O, en: O }, x: 20, y: 0 },
+                      { symbol: { de: C, en: C }, x: 0, y: 0 },
+                    ]
+              szenen:
+                - id: vorher
+                  name: { de: Vorher, en: Before }
+                  satz:
+                    {
+                      de: "Vorher: 4 Kohlenstoff-Atome und 8 Sauerstoff-Atome, die Sauerstoff-Atome in 4 Paaren.",
+                      en: "Before: 4 carbon atoms and 8 oxygen atoms, the oxygen atoms in 4 pairs.",
+                    }
+                  anordnung: gas
+                  teilchen: [{ art: c, anzahl: 4 }, { art: o2, anzahl: 4 }]
+                - id: nachher
+                  name: { de: Nachher, en: After }
+                  satz:
+                    {
+                      de: "Nachher: 4 Teilchen Kohlenstoffdioxid. Es sind wieder 4 C-Atome und 8 O-Atome.",
+                      en: "After: 4 particles of carbon dioxide. Again there are 4 C atoms and 8 O atoms.",
+                    }
+                  anordnung: gas
+                  teilchen: [{ art: co2, anzahl: 4 }]
+            nojs:
+              de: "Bild: Vorher 4 C-Atome und 4 Sauerstoff-Paare (8 O-Atome), nachher 4 Teilchen Kohlenstoffdioxid aus je 1 C- und 2 O-Atomen. Die Zahl der Atome bleibt gleich."
+              en: "Picture: before, 4 C atoms and 4 oxygen pairs (8 O atoms); after, 4 particles of carbon dioxide, each of 1 C and 2 O atoms. The number of atoms stays the same."
+          - type: text
+            text:
+              de: |
+                Die Atome sind nur neu gruppiert. Keins fehlt, keins ist dazugekommen. Deshalb wiegt alles zusammen so viel wie vorher.
+
+                **Ein Modell, keine Fotografie:** Echte Atome haben keine Farbe, und die Kugeln sind nicht maßstäblich. Die Buchstaben C und O stehen für Kohlenstoff und Sauerstoff, mehr auf [Symbole und Formeln](/formeln/symbole-formeln/). Heute weiß man: Atome sind selbst aus kleineren Teilen aufgebaut, siehe [Atombau](/teilchen/atombau/).
+              en: |
+                The atoms have only been regrouped. None is missing, none has been added. That is why everything together weighs the same as before.
+
+                **A model, not a photograph:** real atoms have no colour, and the balls are not drawn to scale. The letters C and O stand for carbon and oxygen, more on [Symbols and formulas](/formeln/symbole-formeln/). Today we know that atoms are themselves made of smaller parts, see [The structure of the atom](/teilchen/atombau/).
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: masse-bleibt
+        text:
+          de: Im verschlossenen Kolben bleibt die Masse gleich. Welche Erklärung passt zu Daltons Modell?
+          en: "In the closed flask the mass stays the same. Which explanation fits Dalton's model?"
+        options:
+          - text:
+              {
+                de: "Die Kohlenstoff-Atome sind vernichtet, aber neue, gleich schwere Atome sind entstanden.",
+                en: "The carbon atoms were destroyed, but new, equally heavy atoms formed.",
+              }
+            correct: false
+            info:
+              de: Nach Dalton werden Atome weder vernichtet noch erzeugt. Was passiert mit den alten Kugeln?
+              en: According to Dalton atoms are neither destroyed nor created. What happens to the old balls?
+          - text:
+              {
+                de: "Alle Atome sind noch da. Sie sind nur anders gruppiert.",
+                en: "All atoms are still there. They are only grouped differently.",
+              }
+            correct: true
+            info:
+              de: Die Zahl jeder Atomart bleibt gleich und damit auch die Masse.
+              en: The number of each kind of atom stays the same, and so does the mass.
+          - text:
+              {
+                de: "Die Atome sind kleiner geworden, deshalb ist die Kohle nicht mehr zu sehen.",
+                en: "The atoms have become smaller, so the charcoal can no longer be seen.",
+              }
+            correct: false
+            info:
+              de: Atome verändern ihre Größe nicht. Schau dir im Modell an, was sich ändert.
+              en: Atoms do not change their size. Look in the model at what changes.
+          - text:
+              {
+                de: "Ein Gas wiegt nichts, also bleibt die Masse der festen Stoffe übrig.",
+                en: "A gas weighs nothing, so only the mass of the solids remains.",
+              }
+            correct: false
+            info:
+              de: Auch ein Gas besteht aus Atomen und hat eine Masse.
+              en: A gas also consists of atoms and has a mass.
+        explanation:
+          de: Gleich viele Atome jeder Art, nur neu gruppiert, ergeben dieselbe Masse.
+          en: The same number of atoms of each kind, only regrouped, give the same mass.
+        links:
+          - title: { de: Massenerhaltungssatz (Wikipedia), en: Conservation of mass (Wikipedia) }
+            url:
+              {
+                de: "https://de.wikipedia.org/wiki/Massenerhaltungssatz",
+                en: "https://en.wikipedia.org/wiki/Conservation_of_mass",
+              }
+      - type: true-false
+        id: neue-atome
+        hint:
+          {
+            de: "Lies, was nach Daltons Modell bei einer Reaktion mit den Atomen passiert.",
+            en: "Read what happens to atoms in a reaction according to Dalton's model.",
+          }
+        text:
+          de: "Nach Dalton entstehen bei der Reaktion von Kohle mit Sauerstoff neue Atome, die es vorher nicht gab."
+          en: "According to Dalton new atoms that did not exist before are formed when charcoal reacts with oxygen."
+        answer: false
+        explanation:
+          de: Neu ist der Stoff, nicht die Atome. Die Atome werden nur anders gruppiert.
+          en: The substance is new, not the atoms. The atoms are only grouped differently.
+        links:
+          - title: { de: John Dalton (Wikipedia), en: John Dalton (Wikipedia) }
+            url: { de: "https://de.wikipedia.org/wiki/John_Dalton", en: "https://en.wikipedia.org/wiki/John_Dalton" }
+      - type: generated
+        id: sauerstoff-atome-vorher
+        steps:
+          - {
+              de: "Ein Teilchen Kohlenstoffdioxid (CO₂) enthält 2 O-Atome.",
+              en: "One particle of carbon dioxide (CO₂) contains 2 O atoms.",
+            }
+          - {
+              de: "{{n}} Teilchen enthalten 2 · {{n}} = {{answer}} O-Atome. So viele waren vorher im Kolben.",
+              en: "{{n}} particles contain 2 · {{n}} = {{answer}} O atoms. That many were in the flask before.",
+            }
+        given:
+          n: { int: [3, 12] }
+        task:
+          text:
+            de: "In einem verschlossenen Kolben ist nach der Reaktion alle Kohle und aller Sauerstoff verbraucht. Es sind {{n}} Teilchen Kohlenstoffdioxid entstanden. Wie viele Sauerstoff-Atome waren vorher im Kolben?"
+            en: "In a closed flask all charcoal and all oxygen have been used up in the reaction. {{n}} particles of carbon dioxide have formed. How many oxygen atoms were in the flask before?"
+        answer:
+          value: "2 * n"
+          compare: number
+        mistakes:
+          - value: "n"
+            message:
+              de: Du hast die Teilchen gezählt. Wie viele O-Atome stecken in einem Teilchen Kohlenstoffdioxid?
+              en: You have counted the particles. How many O atoms are in one particle of carbon dioxide?
+          - value: "3 * n"
+            message:
+              de: Du hast alle Atome gezählt. Gefragt sind nur die Sauerstoff-Atome.
+              en: You have counted all atoms. Only the oxygen atoms are asked for.
+        practice:
+          de: "Zähle die Atome, mit immer neuen Zahlen:"
+          en: "Count the atoms, with new numbers every time:"
+        hint:
+          de: Atome gehen nicht verloren. Alle Sauerstoff-Atome von vorher stecken jetzt in den Teilchen Kohlenstoffdioxid.
+          en: Atoms do not get lost. All the oxygen atoms from before are now in the particles of carbon dioxide.
+      - type: generated
+        id: waage-nach-verbrennen
+        steps:
+          - {
+              de: "Der Ballon verschließt den Kolben: Nichts kommt hinein, nichts entweicht.",
+              en: "The balloon closes the flask: nothing gets in or out.",
+            }
+          - {
+              de: "Die Atome werden nur neu gruppiert. Die Waage zeigt weiter {{m}} g.",
+              en: "The atoms are only regrouped. The balance still shows {{m}} g.",
+            }
+        given:
+          m: { int: [110, 190] }
+          k: { int: [1, 4] }
+        task:
+          text:
+            de: "Vor dem Versuch zeigt die Waage {{m}} g. Im Kolben liegen 0,{{k}} g Holzkohle, ein Ballon verschließt ihn. Die Kohle verbrennt vollständig, dann kühlt alles ab. Was zeigt die Waage jetzt?"
+            en: "Before the experiment the balance shows {{m}} g. The flask holds 0.{{k}} g of charcoal and a balloon closes it. The charcoal burns completely, then everything cools down. What does the balance show now?"
+        answer:
+          value: "m"
+          compare: { number: { unit: { de: g, en: g } } }
+        mistakes:
+          - value: "m - k / 10"
+            message:
+              de: Du hast die Kohle abgezogen. Ihre Atome sind nicht weg, sie sitzen jetzt im Gas.
+              en: You have subtracted the charcoal. Its atoms are not gone, they are now in the gas.
+          - value: "m + k / 10"
+            message:
+              de: Du hast die Kohle noch einmal dazugezählt. Die Waage hatte sie vorher schon mitgewogen.
+              en: You have added the charcoal once more. The balance had already weighed it before.
+        practice:
+          de: "Sage die Anzeige voraus, mit immer neuen Zahlen:"
+          en: "Predict the display, with new numbers every time:"
+        hint:
+          de: Kann etwas aus dem Kolben entweichen oder hineinkommen?
+          en: Can anything get out of the flask or into it?

@@ -1,0 +1,411 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Schalenmodell", "en": "Shell model" },
+  "description":
+    {
+      "de": "Die Elektronen sitzen in Schalen um den Kern. Du füllst sie selbst und findest die Außenelektronen.",
+      "en": "The electrons sit in shells around the nucleus. You fill them yourself and find the outer electrons.",
+    },
+  "competencies": ["schalenmodell"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "warum",
+        "title": { "de": "Warum", "en": "Why" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Drei weiche Metalle reagieren ähnlich mit Wasser: Lithium, Natrium und Kalium.\n\nSie bestehen aus sehr kleinen Teilchen, den Atomen. In jedem Atom stecken Elektronen: beim Lithium 3, beim Natrium 11, beim Kalium 19. Warum verhalten sich die Metalle trotzdem ähnlich?",
+                  "en": "Three soft metals react with water in a similar way: lithium, sodium and potassium.\n\nThey consist of very small particles, atoms. Every atom contains electrons: 3 in lithium, 11 in sodium, 19 in potassium. So why do the metals behave alike?",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "entdecken",
+        "title": { "de": "Die Atom-Lupe", "en": "The atom magnifier" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Ebene: Teilchen.**\n\nDas Modell mit Kern und Hülle erklärt diese Ähnlichkeit nicht. Die Hülle braucht eine Ordnung.\n\n**Das siehst du:** die Ringe um den Kern. Sie heißen K, L, M und N, von innen nach außen. Im Kern steht, wie viele Protonen es sind.\n\n**Das bedienst du:** Wähle nacheinander Lithium, Natrium und Kalium. Zähle die Elektronen auf dem äußersten Ring.",
+                  "en": "**Level: particle.**\n\nThe model with nucleus and electron cloud does not explain this likeness. The electron cloud needs some order.\n\n**What you see:** the rings around the nucleus. They are called K, L, M and N, from the inside out. The nucleus shows how many protons there are.\n\n**What you can do:** choose lithium, sodium and potassium one after another. Count the electrons on the outermost ring.",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "AtomLupe",
+              "props":
+                {
+                  "elemente": { "data": "atome" },
+                  "stufen": ["schalen"],
+                  "auswahl": "Na",
+                  "texte":
+                    {
+                      "ebene": { "de": "Teilchen", "en": "Particle" },
+                      "ansicht": { "de": "Ansicht", "en": "View" },
+                      "element": { "de": "Atom", "en": "Atom" },
+                      "kern": { "de": "Kern und Hülle", "en": "Nucleus and electron cloud" },
+                      "schalen": { "de": "Schalen", "en": "Shells" },
+                      "energie": { "de": "Energiestufen", "en": "Energy levels" },
+                      "achse": { "de": "Energie", "en": "Energy" },
+                      "protonEins": { "de": "Proton", "en": "proton" },
+                      "protonViele": { "de": "Protonen", "en": "protons" },
+                      "neutronEins": { "de": "Neutron", "en": "neutron" },
+                      "neutronViele": { "de": "Neutronen", "en": "neutrons" },
+                      "elektronEins": { "de": "Elektron", "en": "electron" },
+                      "elektronViele": { "de": "Elektronen", "en": "electrons" },
+                      "schaleEins": { "de": "Schale", "en": "shell" },
+                      "schaleViele": { "de": "Schalen", "en": "shells" },
+                      "stufeEins": { "de": "Energiestufe", "en": "energy level" },
+                      "stufeViele": { "de": "Energiestufen", "en": "energy levels" },
+                      "satzKern":
+                        {
+                          "de": "{name}: {protonen}, {neutronen}, {elektronen}. Massenzahl {massenzahl}.",
+                          "en": "{name}: {protonen}, {neutronen}, {elektronen}. Mass number {massenzahl}.",
+                        },
+                      "satzSchalen":
+                        {
+                          "de": "{name}: {elektronen} auf {schalen} ({verteilung}). Außen: {aussen}.",
+                          "en": "{name}: {elektronen} on {schalen} ({verteilung}). Outside: {aussen}.",
+                        },
+                      "satzEnergie":
+                        {
+                          "de": "{name}: {elektronen} auf {stufen} ({verteilung}). Am höchsten liegt n = {hoechste}.",
+                          "en": "{name}: {elektronen} on {stufen} ({verteilung}). The highest one is n = {hoechste}.",
+                        },
+                    },
+                },
+              "nojs":
+                {
+                  "de": "Lithium: 2 und 1 Elektronen auf den Schalen K und L. Natrium: 2, 8 und 1. Kalium: 2, 8, 8 und 1. Alle drei haben außen ein Elektron.",
+                  "en": "Lithium: 2 and 1 electrons on the shells K and L. Sodium: 2, 8 and 1. Potassium: 2, 8, 8 and 1. All three have one electron outside.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "regel",
+        "title": { "de": "Regel", "en": "Rule" },
+        "blocks":
+          [
+            {
+              "type": "definition",
+              "term": { "de": "Schale", "en": "Shell" },
+              "explanation":
+                {
+                  "de": "Eine Schale ist ein Bereich um den Atomkern, in dem sich Elektronen aufhalten. Die Schalen heißen von innen nach außen K, L, M und N.",
+                  "en": "A shell is a region around the nucleus where electrons stay. From the inside out the shells are called K, L, M and N.",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "Außenelektron", "en": "Outer electron" },
+              "explanation":
+                {
+                  "de": "Die Außenelektronen sind die Elektronen auf der äußersten besetzten Schale.",
+                  "en": "The outer electrons are the electrons on the outermost occupied shell.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Bei den Elementen 1 bis 20 füllen sich die Schalen der Reihe nach von innen. Erst wenn eine Schale so viele Elektronen hat wie in der Tabelle, beginnt die nächste.",
+                  "en": "For the elements 1 to 20 the shells fill one after another from the inside. Only when a shell has as many electrons as in the table does the next one start.",
+                },
+            },
+            {
+              "type": "table",
+              "caption":
+                {
+                  "de": "So viele Elektronen kommen auf eine Schale (Elemente 1 bis 20)",
+                  "en": "Electrons that go on a shell (elements 1 to 20)",
+                },
+              "header": [{ "de": "Schale", "en": "Shell" }, { "de": "höchstens", "en": "at most" }],
+              "rows":
+                [
+                  [{ "de": "K", "en": "K" }, { "de": "2", "en": "2" }],
+                  [{ "de": "L", "en": "L" }, { "de": "8", "en": "8" }],
+                  [{ "de": "M", "en": "M" }, { "de": "8", "en": "8" }],
+                  [{ "de": "N", "en": "N" }, { "de": "2", "en": "2" }],
+                ],
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Die M-Schale kann eigentlich 18 Elektronen aufnehmen. Ab Kalium kommen aber zuerst zwei Elektronen auf die N-Schale. Danach füllt sich M weiter (ab Element 21, das übst du hier nicht).",
+                  "en": "The M shell can actually hold 18 electrons. But from potassium on, two electrons go onto the N shell first. After that M continues to fill (from element 21, which you do not practise here).",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "beispiel",
+        "title": { "de": "Beispiel", "en": "Example" },
+        "blocks":
+          [
+            {
+              "type": "example",
+              "title": { "de": "Natrium und Kalium", "en": "Sodium and potassium" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "Natrium hat die Ordnungszahl 11, also 11 Elektronen. 2 kommen auf K, 8 auf L, 1 auf M. Außen ist **1** Elektron.\n\nKalium hat 19: 2, 8, 8 und 1. Außen ist wieder **1** Elektron. Darum verhalten sich die Metalle ähnlich.\n\nBeim Versuch mit Wasser entsteht eine alkalische Lösung. Man nennt sie auch Lauge. Natrium und Kalium reagieren heftig. Darum macht solche Versuche nur die Lehrkraft.",
+                        "en": "Sodium has the atomic number 11, so 11 electrons. 2 go on K, 8 on L, 1 on M. There is **1** electron outside.\n\nPotassium has 19: 2, 8, 8 and 1. Again there is **1** electron outside. That is why the metals behave alike.\n\nThe experiment with water forms an alkaline solution. It is also called a lye. Sodium and potassium react violently. So only the teacher does such experiments.",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung", "en": "Practice" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Baue die Hülle selbst. Die Ordnungszahl findest du auf der [Karte](/periodensystem/periodensystem-lesen/#entdecken).",
+                  "en": "Build the shells yourself. The atomic number is on the [map](/periodensystem/periodensystem-lesen/#entdecken).",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "SchalenBaukasten",
+              "id": "schalen-bauen",
+              "props":
+                {
+                  "language": { "de": "de", "en": "en" },
+                  "elemente": { "data": "schalen" },
+                  "labels":
+                    {
+                      "shell": { "de": "Schale", "en": "Shell" },
+                      "more": { "de": "eins mehr", "en": "one more" },
+                      "fewer": { "de": "eins weniger", "en": "one fewer" },
+                      "picture": { "de": "Schalenbild:", "en": "Shell picture:" },
+                    },
+                },
+              "examples":
+                {
+                  "accepted": [{ "seed": 1, "answer": [2, 6, 0, 0] }],
+                  "rejected": [{ "seed": 1, "answer": [3, 6, 0, 0] }, { "seed": 1, "answer": [8, 0, 0, 0] }],
+                },
+            },
+            {
+              "type": "generated",
+              "id": "aussenelektronen-zaehlen",
+              "steps":
+                [
+                  {
+                    "de": "Schalen von innen: {{e.k}}, {{e.l}}, {{e.m}}, {{e.n}} (0: leer).",
+                    "en": "Shells from the inside: {{e.k}}, {{e.l}}, {{e.m}}, {{e.n}} (0: empty).",
+                  },
+                  {
+                    "de": "Zahl der Elektronen auf der äußersten besetzten Schale: {{answer}}.",
+                    "en": "Number of electrons on the outermost filled shell: {{answer}}.",
+                  },
+                ],
+              "practice":
+                {
+                  "de": "Zähle die Außenelektronen, mit immer neuen Elementen:",
+                  "en": "Count the outer electrons, with new elements every time:",
+                },
+              "given": { "e": { "pick": 1, "from": { "data": "schalen" } } },
+              "where": ["e.ordnungszahl > 2", "e.schalen != e.aussen"],
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "Wie viele Außenelektronen hat ein Atom {{e.name}} ({{e.symbol}})?",
+                      "en": "How many outer electrons does an atom of the element {{e.name}} ({{e.symbol}}) have?",
+                    },
+                },
+              "answer": { "value": "e.aussen", "compare": "number" },
+              "mistakes":
+                [
+                  {
+                    "value": "e.weiter",
+                    "message":
+                      {
+                        "de": "Du hast die dritte Schale weiter gefüllt. Nach 8 Elektronen beginnt bei Kalium und Calcium schon die vierte.",
+                        "en": "You went on filling the third shell. After 8 electrons, potassium and calcium already start the fourth.",
+                      },
+                  },
+                  {
+                    "value": "e.ordnungszahl",
+                    "message":
+                      {
+                        "de": "Das sind alle Elektronen. Gefragt sind nur die auf der äußersten Schale.",
+                        "en": "Those are all the electrons. Only the ones on the outermost shell are asked for.",
+                      },
+                  },
+                  {
+                    "value": "e.schalen",
+                    "message":
+                      {
+                        "de": "Das ist die Zahl der Schalen. Gefragt sind die Elektronen auf der äußersten.",
+                        "en": "That is the number of shells. The electrons on the outermost one are asked for.",
+                      },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Verteile die Elektronen von innen auf die Schalen und lies die letzte ab.",
+                  "en": "Put the electrons on the shells from the inside and read off the last one.",
+                },
+            },
+            {
+              "type": "generated",
+              "id": "aussenelektronen-ordnen",
+              "steps":
+                [
+                  {
+                    "de": "Außenelektronen: {{a.name}} {{a.aussen}}, {{b.name}} {{b.aussen}}, {{c.name}} {{c.aussen}}.",
+                    "en": "Outer electrons: {{a.name}} {{a.aussen}}, {{b.name}} {{b.aussen}}, {{c.name}} {{c.aussen}}.",
+                  },
+                  {
+                    "de": "Ordne nach diesen Zahlen, die kleinste zuerst.",
+                    "en": "Order by these numbers, the smallest first.",
+                  },
+                ],
+              "practice":
+                {
+                  "de": "Ordne nach Außenelektronen, mit immer neuen Elementen:",
+                  "en": "Order by outer electrons, with new elements every time:",
+                },
+              "given":
+                {
+                  "a": { "pick": 1, "from": { "data": "schalen" } },
+                  "b": { "pick": 1, "from": { "data": "schalen" } },
+                  "c": { "pick": 1, "from": { "data": "schalen" } },
+                },
+              "where":
+                [
+                  "a.aussen != b.aussen",
+                  "a.aussen != c.aussen",
+                  "b.aussen != c.aussen",
+                  "(a.ordnungszahl - b.ordnungszahl) * (a.aussen - b.aussen) < 0 or (a.ordnungszahl - c.ordnungszahl) * (a.aussen - c.aussen) < 0 or (b.ordnungszahl - c.ordnungszahl) * (b.aussen - c.aussen) < 0",
+                ],
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "Ordne nach der Zahl der Außenelektronen, die wenigsten zuerst: {{a.name}}, {{b.name}} und {{c.name}}.",
+                      "en": "Order by the number of outer electrons, the fewest first: {{a.name}}, {{b.name}} and {{c.name}}.",
+                    },
+                },
+              "answer": { "value": "map(sortBy([a, b, c], aussen), name)", "compare": "order" },
+              "mistakes":
+                [
+                  {
+                    "value": "map(sortBy([a, b, c], ordnungszahl), name)",
+                    "message":
+                      {
+                        "de": "Du hast nach der Ordnungszahl geordnet. Sie zählt alle Elektronen, nicht nur die äußeren.",
+                        "en": "You ordered by atomic number. That counts all electrons, not only the outer ones.",
+                      },
+                  },
+                  {
+                    "value": "map(reverse(sortBy([a, b, c], aussen)), name)",
+                    "message":
+                      {
+                        "de": "Du hast von vielen zu wenigen geordnet. Die wenigsten kommen zuerst.",
+                        "en": "You ordered from many to few. The fewest come first.",
+                      },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Verteile bei jedem Element die Elektronen auf die Schalen und vergleiche nur die äußerste.",
+                  "en": "For each element put the electrons on the shells and compare only the outermost one.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "gleiche-aussenschale",
+              "text":
+                {
+                  "de": "Magnesium und Calcium reagieren ähnlich. Was haben ihre Atome gemeinsam?",
+                  "en": "Magnesium and calcium react in similar ways. What do their atoms have in common?",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "Gleich viele Schalen", "en": "The same number of shells" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Magnesium hat drei besetzte Schalen, Calcium vier.",
+                        "en": "Magnesium has three occupied shells, calcium four.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Gleich viele Außenelektronen", "en": "The same number of outer electrons" },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Beide haben zwei Elektronen auf der äußersten Schale.",
+                        "en": "Both have two electrons on the outermost shell.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Gleich viele Protonen", "en": "The same number of protons" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Dann wären es Atome desselben Elements.",
+                        "en": "Then they would be atoms of the same element.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Gleich viele Elektronen auf der L-Schale, sonst nichts",
+                        "en": "The same number of electrons on the L shell and nothing else",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Die L-Schale ist bei beiden voll, das ist bei vielen Elementen so. Schau auf die äußerste Schale.",
+                        "en": "The L shell is full in both, as in many elements. Look at the outermost shell.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Bei den Elementen 1 bis 20 bestimmen vor allem die Außenelektronen, wie ein Element reagiert.",
+                  "en": "For the elements 1 to 20 mainly the outer electrons decide how an element reacts.",
+                },
+              "links":
+                [
+                  {
+                    "title": { "de": "Elektronenkonfiguration (Wikipedia)", "en": "Electron shell (Wikipedia)" },
+                    "url":
+                      {
+                        "de": "https://de.wikipedia.org/wiki/Elektronenkonfiguration",
+                        "en": "https://en.wikipedia.org/wiki/Electron_shell",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+    ],
+}

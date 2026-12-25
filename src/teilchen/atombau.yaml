@@ -3,123 +3,319 @@ title:
   de: Atombau
   en: Atomic structure
 description:
-  de: Atome bestehen aus Protonen, Neutronen und Elektronen. So baust du ein Atom.
-  en: Atoms consist of protons, neutrons and electrons. This is how you build an atom.
-competencies: [atombau-bausteine, ordnungszahl-und-massenzahl]
+  de: Leitet Salzwasser Strom? Um das zu erklären, schaust du in ein Atom hinein, auf Protonen, Neutronen und Elektronen.
+  en: Does salt water conduct electricity? To explain that, you look inside an atom, at protons, neutrons and electrons.
+competencies: [atombau-bausteine]
 blocks:
   - type: section
     id: warum
-    title:
-      de: Warum
-      en: Why
+    title: { de: Warum, en: Why }
     blocks:
       - type: text
         text:
           de: |
-            Alle Stoffe bestehen aus Atomen. Wer weiß, wie ein Atom gebaut ist, kann erklären, warum sich Elemente unterscheiden und wie das Periodensystem geordnet ist.
+            Eine Lampe und zwei Stäbe liegen auf dem Labortisch. Damit prüfst du, durch welche Stoffe Strom fließt, zum Beispiel durch Salzwasser.
+
+            Alle Stoffe bestehen aus **Atomen**. Das sind sehr kleine Teilchen. John Dalton stellte sie sich um 1800 als volle Kugeln vor. Kann man mit solchen Kugeln erklären, wann Strom fließt?
           en: |
-            All substances consist of atoms. If you know how an atom is built, you can explain why elements differ and how the periodic table is ordered.
+            A lamp and two rods lie on the laboratory bench. With them you test which substances let electricity flow, for example salt water.
+
+            All substances consist of **atoms**. These are very small particles. Around 1800 John Dalton imagined them as solid balls. Can such balls explain when electricity flows?
+  - type: section
+    id: entdecken
+    title: { de: Versuch und Blick ins Atom, en: Experiment and a look into the atom }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Ebene: Stoff.** Zwei Stäbe an einer Stromquelle prüfen, ob etwas den Strom leitet: Dann leuchtet die Lampe.
+
+            **Das siehst du:** ein Becherglas, die beiden Stäbe und die Lampe. **Das bedienst du:** Mit „Nächster Schritt“ gehst du durch den Versuch. Merke dir, wann die Lampe leuchtet.
+          en: |
+            **Level: substance.** Two rods connected to a power source test whether something conducts electricity: then the lamp lights up.
+
+            **What you see:** a beaker, the two rods and the lamp. **What you can do:** “Next step” takes you through the experiment. Note when the lamp lights up.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [leitfaehigkeit]
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              {
+                de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                en: "Set-up of the experiment. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+            lampeAn: { de: Lampe an, en: Lamp on }
+            lampeAus: { de: Lampe aus, en: Lamp off }
+          schritte:
+            - satz:
+                {
+                  de: "Beide Stäbe stecken in trockenem Kochsalz (Natriumchlorid). Die Lampe bleibt aus.",
+                  en: "Both rods are in dry table salt (sodium chloride). The lamp stays off.",
+                }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false }
+            - satz:
+                {
+                  de: "Beide Stäbe stecken in reinem Wasser. Die Lampe bleibt aus.",
+                  en: "Both rods are in pure water. The lamp stays off.",
+                }
+              inhalt: { fluessig: 0.8, farbe: wasser }
+              stand: { lampe: false }
+            - satz:
+                {
+                  de: "Das Kochsalz ist im Wasser gelöst und nicht mehr zu sehen. Die Lampe leuchtet.",
+                  en: "The salt is dissolved in the water and can no longer be seen. The lamp lights up.",
+                }
+              inhalt: { fluessig: 0.82, farbe: wasser }
+              stand: { lampe: true }
+            - satz:
+                {
+                  de: "So erklärst du es: Strom fließt durch eine Flüssigkeit, wenn sich darin geladene Teilchen bewegen. Geladen heißt: Das Teilchen trägt elektrische Ladung. Daltons Kugeln hatten keine. Eine volle Kugel ohne Ladung kann das nicht erklären. Also muss im Atom etwas Geladenes stecken. Das Modell wächst: Ein Atom hat einen Kern und eine Hülle.",
+                  en: "How to explain it: current flows through a liquid when charged particles move in it. Charged means: the particle carries electric charge. Dalton's balls had none. A solid ball without charge cannot explain that. So something charged must be inside the atom. The model grows: an atom has a nucleus and an electron cloud around it.",
+                }
+              inhalt: { fluessig: 0.82, farbe: wasser }
+              stand: { lampe: true }
+        nojs:
+          {
+            de: "Bild: Zwei Stäbe mit einer Lampe stecken in einem Becherglas. In trockenem Kochsalz bleibt die Lampe aus, in reinem Wasser auch. In Salzwasser leuchtet sie. So erklärst du es: Strom fließt durch eine Flüssigkeit, wenn sich darin geladene Teilchen bewegen. Geladen heißt: Das Teilchen trägt elektrische Ladung. Daltons Kugeln hatten keine. Eine volle Kugel ohne Ladung kann das nicht erklären. Also muss im Atom etwas Geladenes stecken. Das Modell wächst: Ein Atom hat einen Kern und eine Hülle.",
+            en: "Picture: two rods with a lamp are in a beaker. In dry table salt the lamp stays off, in pure water too. In salt water it lights up. How to explain it: current flows through a liquid when charged particles move in it. Charged means: the particle carries electric charge. Dalton's balls had none. A solid ball without charge cannot explain that. So something charged must be inside the atom. The model grows: an atom has a nucleus and an electron cloud around it.",
+          }
+      - type: text
+        text:
+          de: |
+            **Ebene: Teilchen.** **Das siehst du:** ein Atom mit seinem Kern in der Mitte.
+
+            **Das bedienst du:** Wähle ein Element. Vergleiche die Zahlen im Satz darunter. Die Größen stimmen nicht: In Wirklichkeit ist der Kern winzig gegen die Hülle.
+          en: |
+            **Level: particles.** **What you see:** an atom with its nucleus in the middle.
+
+            **What you can do:** choose an element. Compare the numbers in the sentence below. The sizes are not right: in reality the nucleus is tiny compared with the cloud.
+      - type: vue-component
+        component: AtomLupe
+        props:
+          elemente: { data: atome }
+          stufen: [kern]
+          auswahl: Li
+          texte:
+            ebene: { de: Teilchen, en: Particles }
+            ansicht: { de: Ansicht, en: View }
+            element: { de: Element, en: Element }
+            kern: { de: Kern und Hülle, en: Nucleus and cloud }
+            protonEins: { de: Proton, en: proton }
+            protonViele: { de: Protonen, en: protons }
+            neutronEins: { de: Neutron, en: neutron }
+            neutronViele: { de: Neutronen, en: neutrons }
+            elektronEins: { de: Elektron, en: electron }
+            elektronViele: { de: Elektronen, en: electrons }
+            satzKern:
+              {
+                de: "{name} ({symbol}): Im Kern sind {protonen} und {neutronen}. In der Hülle: {elektronen}.",
+                en: "{name} ({symbol}): the nucleus holds {protonen} and {neutronen}. In the cloud: {elektronen}.",
+              }
+        nojs:
+          de: "Bild eines Lithium-Atoms: in der Mitte der Kern aus 3 Protonen und 4 Neutronen, außen herum die Hülle mit 3 Elektronen."
+          en: "Picture of a lithium atom: in the middle the nucleus of 3 protons and 4 neutrons, around it the cloud with 3 electrons."
   - type: section
     id: regel
-    title:
-      de: Regel
-      en: Rule
+    title: { de: Regel, en: Rule }
     blocks:
       - type: definition
-        term:
-          de: Atomkern
-          en: Nucleus
+        term: { de: Atomkern, en: Nucleus }
         explanation:
           de: Der Atomkern liegt in der Mitte des Atoms. Er besteht aus Protonen und Neutronen.
           en: The nucleus is in the centre of the atom. It consists of protons and neutrons.
       - type: definition
-        term:
-          de: Proton
-          en: Proton
+        term: { de: Atomhülle, en: Electron cloud }
+        explanation:
+          de: Die Atomhülle ist der Raum um den Atomkern, in dem sich die Elektronen bewegen.
+          en: The electron cloud is the space around the nucleus in which the electrons move.
+      - type: definition
+        term: { de: Proton, en: Proton }
         explanation:
           de: Ein Proton ist ein Teilchen im Atomkern mit einer positiven Ladung.
           en: A proton is a particle in the nucleus with a positive charge.
       - type: definition
-        term:
-          de: Neutron
-          en: Neutron
+        term: { de: Neutron, en: Neutron }
         explanation:
           de: Ein Neutron ist ein Teilchen im Atomkern ohne Ladung.
           en: A neutron is a particle in the nucleus with no charge.
       - type: definition
-        term:
-          de: Elektron
-          en: Electron
+        term: { de: Elektron, en: Electron }
         explanation:
           de: Ein Elektron ist ein Teilchen in der Atomhülle mit einer negativen Ladung.
-          en: An electron is a particle in the electron shell with a negative charge.
+          en: An electron is a particle in the electron cloud with a negative charge.
+      - type: table
+        caption: { de: Die drei Bausteine des Atoms, en: The three building blocks of the atom }
+        header:
+          - { de: Baustein, en: Building block }
+          - { de: Wo, en: Where }
+          - { de: Ladung, en: Charge }
+        rowHeaders: true
+        rows:
+          - - { de: Proton, en: Proton }
+            - { de: Kern, en: nucleus }
+            - { de: positiv (+1), en: positive (+1) }
+          - - { de: Neutron, en: Neutron }
+            - { de: Kern, en: nucleus }
+            - { de: keine, en: none }
+          - - { de: Elektron, en: Electron }
+            - { de: Hülle, en: cloud }
+            - { de: negativ (−1), en: negative (−1) }
       - type: definition
-        term:
-          de: Ordnungszahl
-          en: Atomic number
+        term: { de: Ordnungszahl, en: Atomic number }
         explanation:
           de: Die Ordnungszahl sagt, wie viele Protonen ein Atom hat. Jedes Element hat seine eigene Ordnungszahl.
           en: The atomic number tells how many protons an atom has. Every element has its own atomic number.
       - type: definition
-        term:
-          de: Massenzahl
-          en: Mass number
+        term: { de: Massenzahl, en: Mass number }
         explanation:
           de: Die Massenzahl ist die Zahl der Protonen und Neutronen zusammen.
           en: The mass number is the number of protons and neutrons together.
       - type: text
         text:
           de: |
-            Ein Atom ist nach außen neutral: Es hat **gleich viele Protonen und Elektronen**. Die Elektronen bewegen sich auf Schalen um den Kern. Die erste Schale (K) nimmt höchstens 2 Elektronen auf, die zweite (L) und die dritte (M) bis zu 8.
+            Ein Atom ist nach außen neutral: Es hat **gleich viele Protonen und Elektronen**, die Ladungen heben sich auf. Für die Zahl der Neutronen ziehst du von der Massenzahl $A$ die Ordnungszahl $Z$ ab.
           en: |
-            An atom is neutral from the outside: it has **as many protons as electrons**. The electrons move on shells around the nucleus. The first shell (K) holds at most 2 electrons, the second (L) and the third (M) up to 8.
+            An atom is neutral from the outside: it has **as many protons as electrons**, the charges cancel out. For the number of neutrons you subtract the atomic number $Z$ from the mass number $A$.
       - type: formula
-        formula: A = Z + N
-      - type: text
-        text:
-          de: |
-            Dabei ist $A$ die Massenzahl, $Z$ die Ordnungszahl (Protonenzahl) und $N$ die Neutronenzahl.
-          en: |
-            Here $A$ is the mass number, $Z$ the atomic number (number of protons) and $N$ the number of neutrons.
+        formula: N = A - Z
   - type: section
     id: beispiel
-    title:
-      de: Beispiel
-      en: Example
+    title: { de: Beispiel, en: Example }
     blocks:
       - type: example
-        title:
-          de: Das Atom von Kohlenstoff
-          en: The carbon atom
+        title: { de: Das Atom von Kohlenstoff, en: The carbon atom }
         blocks:
           - type: table
             caption:
-              de: Bausteine eines Kohlenstoff-Atoms (C)
-              en: Building blocks of a carbon atom (C)
+              {
+                de: "Bausteine eines Kohlenstoff-Atoms (C) mit der Massenzahl 12",
+                en: "Building blocks of a carbon atom (C) with mass number 12",
+              }
             rowHeaders: true
             rows:
-              - - de: Protonen
-                  en: Protons
-                - de: 6 (die Ordnungszahl)
-                  en: 6 (the atomic number)
-              - - de: Neutronen
-                  en: Neutrons
-                - de: 6 (12 − 6)
-                  en: 6 (12 − 6)
-              - - de: Elektronen
-                  en: Electrons
-                - de: 6 (gleich viele wie Protonen)
-                  en: 6 (as many as protons)
-              - - de: Schalen
-                  en: Shells
-                - de: "K: 2, L: 4"
-                  en: "K: 2, L: 4"
+              - - { de: Protonen, en: Protons }
+                - { de: 6 (die Ordnungszahl), en: 6 (the atomic number) }
+              - - { de: Neutronen, en: Neutrons }
+                - { de: 6 (12 − 6), en: 6 (12 − 6) }
+              - - { de: Elektronen, en: Electrons }
+                - { de: 6 (gleich viele wie Protonen), en: 6 (as many as protons) }
   - type: section
     id: uebung
-    title:
-      de: Übung
-      en: Practice
+    title: { de: Übung, en: Practice }
     blocks:
+      - type: matching
+        id: baustein-zuordnen
+        text:
+          de: Aus einem Atom wird ein Teilchen entfernt. Welches war es?
+          en: One particle is removed from an atom. Which one was it?
+        hint:
+          de: Überlege bei jedem Baustein, wo er sitzt und welche Ladung er hat. Die Zahl der Protonen legt das Element fest.
+          en: For each building block think where it sits and which charge it has. The number of protons fixes the element.
+        pairs:
+          - left:
+              {
+                de: "Das Element bleibt, aber das Atom ist jetzt positiv geladen.",
+                en: "The element stays, but the atom is now positively charged.",
+              }
+            right: { de: ein Elektron aus der Hülle, en: an electron from the cloud }
+          - left:
+              {
+                de: "Das Element bleibt ungeladen, das Atom ist nur leichter.",
+                en: "The element stays uncharged, the atom is just lighter.",
+              }
+            right: { de: ein Neutron aus dem Kern, en: a neutron from the nucleus }
+          - left: { de: "Jetzt ist es ein anderes Element.", en: "Now it is a different element." }
+            right: { de: ein Proton aus dem Kern, en: a proton from the nucleus }
+        explanation:
+          de: Protonen (positiv) und Neutronen (ungeladen) sitzen im Kern, Elektronen (negativ) in der Hülle.
+          en: Protons (positive) and neutrons (uncharged) sit in the nucleus, electrons (negative) in the cloud.
+        links:
+          - title: { de: Atom (Wikipedia), en: Atom (Wikipedia) }
+            url: { de: "https://de.wikipedia.org/wiki/Atom", en: "https://en.wikipedia.org/wiki/Atom" }
+      - type: multiple-choice
+        id: leitfaehigkeit-beobachtung
+        text:
+          de: Was davon hast du im Versuch beobachtet, also gesehen und nicht erklärt?
+          en: Which of these did you observe in the experiment, that is, see and not explain?
+        options:
+          - text: { de: In trockenem Kochsalz bleibt die Lampe aus., en: In dry table salt the lamp stays off. }
+            correct: true
+            info:
+              de: Die Lampe kannst du sehen. Das ist eine Beobachtung.
+              en: You can see the lamp. That is an observation.
+          - text: { de: "In Salzwasser leuchtet die Lampe.", en: In salt water the lamp lights up. }
+            correct: true
+            info:
+              de: Die Lampe kannst du sehen. Das ist eine Beobachtung.
+              en: You can see the lamp. That is an observation.
+          - text: { de: Im Salzwasser bewegen sich geladene Teilchen., en: Charged particles move in salt water. }
+            correct: false
+            info:
+              de: Teilchen kannst du im Becherglas nicht sehen. Das ist schon die Erklärung.
+              en: You cannot see particles in the beaker. That is already the explanation.
+          - text: { de: Ein Atom hat einen Kern und eine Hülle., en: An atom has a nucleus and a cloud. }
+            correct: false
+            info:
+              de: Das ist ein Modell. Im Versuch siehst du kein Atom.
+              en: That is a model. You do not see an atom in the experiment.
+        explanation:
+          de: Zuerst beobachtest du, dann erklärst du mit einem Modell.
+          en: First you observe, then you explain with a model.
+        links:
+          - title: { de: Elektrolyt (Wikipedia), en: Electrolyte (Wikipedia) }
+            url: { de: "https://de.wikipedia.org/wiki/Elektrolyt", en: "https://en.wikipedia.org/wiki/Electrolyte" }
+      - type: generated
+        id: neutronen-berechnen
+        practice:
+          de: "Übe selbst, mit immer neuen Elementen:"
+          en: "Practise on your own, with new elements every time:"
+        given:
+          e:
+            pick: 1
+            from:
+              data: atome
+        where: ["e.neutronen != e.ordnungszahl"]
+        task:
+          text:
+            de: Wie viele Neutronen hat ein Atom {{e.name}} mit der Massenzahl {{e.massenzahl}} und der Ordnungszahl {{e.ordnungszahl}}?
+            en: How many neutrons does an atom of the element {{e.name}} have with mass number {{e.massenzahl}} and atomic number {{e.ordnungszahl}}?
+        answer:
+          value: e.massenzahl - e.ordnungszahl
+          compare: number
+        mistakes:
+          - value: e.massenzahl
+            message:
+              de: Das ist die Massenzahl. Sie zählt Protonen und Neutronen zusammen. Ziehe die Protonen ab.
+              en: That is the mass number. It counts protons and neutrons together. Subtract the protons.
+          - value: e.ordnungszahl
+            message:
+              de: Das ist die Zahl der Protonen. Die Neutronen sind der Rest der Massenzahl.
+              en: That is the number of protons. The neutrons are the rest of the mass number.
+          - value: e.massenzahl + e.ordnungszahl
+            message:
+              de: "Du hast die Protonen dazugezählt. Du musst sie abziehen: Neutronen = Massenzahl − Ordnungszahl."
+              en: "You added the protons. You have to subtract them: neutrons = mass number − atomic number."
+        hint:
+          de: Neutronen = Massenzahl minus Ordnungszahl.
+          en: Neutrons = mass number minus atomic number.
+        steps:
+          - de: $N = A - Z$
+            en: $N = A - Z$
+          - de: $N = {{e.massenzahl}} - {{e.ordnungszahl}} = {{answer}}$
+            en: $N = {{e.massenzahl}} - {{e.ordnungszahl}} = {{answer}}$
+      - type: text
+        text:
+          de: "**Baue ein Atom.** Die Ordnungszahl liest du im [Periodensystem](/periodensystem/periodensystem-lesen/#entdecken) ab. Die Ringe im Bild ordnen die Elektronen nur; wie sie das tun, lernst du später bei den Schalen."
+          en: "**Build an atom.** Read the atomic number from the [periodic table](/periodensystem/periodensystem-lesen/#entdecken). The rings in the picture only sort the electrons; how they do that you learn later with the shells."
       - type: vue-component
         component: AtomBuilder
         id: atom-bauen
@@ -161,37 +357,3 @@ blocks:
                 protons: 6
                 neutrons: 12
                 electrons: 6
-      - type: generated
-        id: neutronen-berechnen
-        practice:
-          de: "Übe selbst, mit immer neuen Elementen:"
-          en: "Practise on your own, with new elements every time:"
-        given:
-          e:
-            pick: 1
-            from:
-              data: atome
-        task:
-          text:
-            de: Wie viele Neutronen hat ein Atom {{e.name}} mit der Massenzahl {{e.massenzahl}} und der Ordnungszahl {{e.ordnungszahl}}?
-            en: How many neutrons does an atom of {{e.name}} have with mass number {{e.massenzahl}} and atomic number {{e.ordnungszahl}}?
-        answer:
-          value: e.massenzahl - e.ordnungszahl
-          compare: number
-        mistakes:
-          - value: e.massenzahl
-            message:
-              de: Das ist die Massenzahl. Sie zählt Protonen und Neutronen zusammen. Ziehe die Protonen ab.
-              en: That is the mass number. It counts protons and neutrons together. Subtract the protons.
-          - value: e.massenzahl + e.ordnungszahl
-            message:
-              de: "Du hast die Protonen dazugezählt. Du musst sie abziehen: Neutronen = Massenzahl − Ordnungszahl."
-              en: "You added the protons. You have to subtract them: neutrons = mass number − atomic number."
-        hint:
-          de: Neutronen = Massenzahl minus Ordnungszahl.
-          en: Neutrons = mass number minus atomic number.
-        steps:
-          - de: $N = A - Z$
-            en: $N = A - Z$
-          - de: $N = {{e.massenzahl}} - {{e.ordnungszahl}} = {{answer}}$
-            en: $N = {{e.massenzahl}} - {{e.ordnungszahl}} = {{answer}}$

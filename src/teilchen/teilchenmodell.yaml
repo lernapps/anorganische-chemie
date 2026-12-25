@@ -16,9 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            Warum fließt Wasser, aber ein Stein nicht? Warum füllt Luft einen ganzen Raum? Wir können die kleinsten Teile der Stoffe nicht sehen. Mit einem Modell stellen wir sie uns vor und erklären damit, was wir beobachten.
+            Wasser fließt aus dem Hahn, aber ein Stein bleibt liegen.
+
+            Luft füllt sogar das ganze Zimmer. Alle drei bestehen aus winzigen Teilchen. Du kannst sie nicht sehen. Darum machst du dir ein Bild von ihnen: ein Modell. Wie erklärt es diese Unterschiede?
           en: |
-            Why does water flow, but a stone does not? Why does air fill a whole room? We cannot see the smallest parts of substances. With a model we imagine them and use it to explain what we observe.
+            Water flows from the tap, but a stone stays where it is.
+
+            Air even fills the whole room. All three consist of tiny particles. You cannot see them. So you make yourself a picture of them: a model. How does it explain these differences?
   - type: section
     id: regel
     title:
@@ -124,31 +128,31 @@ blocks:
     blocks:
       - type: matching
         id: zustand-beschreibung
+        hint:
+          de: Überlege bei jeder Beobachtung zuerst den Zustand. Dann denke an Abstand und Bewegung der Teilchen.
+          en: For each observation think of the state first. Then think of the distance and motion of the particles.
         text:
-          de: Ordne jedem Zustand die passende Beschreibung im Teilchenmodell zu.
-          en: Match each state with the fitting description in the particle model.
+          de: Welche Erklärung mit Teilchen passt zu welcher Beobachtung?
+          en: Which explanation with particles fits which observation?
         pairs:
+          - left: { de: "Ein Eiswürfel behält seine Form.", en: "An ice cube keeps its shape." }
+            right: { de: Jedes Teilchen zittert an einem festen Platz., en: Every particle trembles at a fixed place. }
           - left:
-              de: fest
-              en: solid
+              { de: "Ein Tropfen Tinte verteilt sich in ruhigem Wasser.", en: "A drop of ink spreads in still water." }
             right:
-              de: Teilchen dicht an dicht, schwingen an ihrem Platz
-              en: particles close together, vibrate in place
-          - left:
-              de: flüssig
-              en: liquid
+              {
+                de: "Die Teilchen berühren sich und tauschen ständig die Plätze.",
+                en: "The particles touch and keep changing places.",
+              }
+          - left: { de: "Luft in einer Spritze lässt sich zusammendrücken.", en: "Air in a syringe can be compressed." }
             right:
-              de: Teilchen dicht beieinander, wechseln ihre Plätze
-              en: particles close together, change places
-          - left:
-              de: gasförmig
-              en: gaseous
-            right:
-              de: Teilchen weit auseinander, frei beweglich
-              en: particles far apart, free to move
+              {
+                de: Zwischen den Teilchen ist viel leerer Raum.,
+                en: There is a lot of empty space between the particles.,
+              }
         explanation:
-          de: Je höher die Temperatur, desto beweglicher die Teilchen. Im festen Zustand haben sie feste Plätze, im flüssigen wechseln sie die Plätze, im gasförmigen fliegen sie frei.
-          en: The higher the temperature, the more mobile the particles. In the solid state they have fixed places, in the liquid state they change places, in the gaseous state they fly freely.
+          de: Abstand und Bewegung der Teilchen erklären, was du am Stoff beobachtest.
+          en: The distance and motion of the particles explain what you observe about the substance.
         links: &a1
           - title:
               de: Aggregatzustand (Wikipedia)
@@ -168,15 +172,15 @@ blocks:
               de: In einer Flüssigkeit berühren sich die Teilchen, können aber aneinander vorbeigleiten. Darum fließt sie.
               en: In a liquid the particles touch but can slide past each other. That is why it flows.
           - text:
-              de: Die Teilchen sitzen fest an einem Platz.
-              en: The particles sit fixed in one place.
+              de: "Die Teilchen sitzen dicht und bleiben an ihren Plätzen."
+              en: "The particles are close together and keep their places."
             correct: false
             info:
               de: Feste Plätze haben die Teilchen in einem festen Stoff, zum Beispiel in Eis. Darum behält Eis seine Form.
               en: Particles have fixed places in a solid, for example in ice. That is why ice keeps its shape.
           - text:
-              de: Die Teilchen sind weit auseinander.
-              en: The particles are far apart.
+              de: "Die Teilchen sind weit auseinander und fliegen durcheinander."
+              en: "The particles are far apart and fly around freely."
             correct: false
             info:
               de: Weit auseinander sind die Teilchen in einem Gas, zum Beispiel in Wasserdampf.
@@ -187,6 +191,11 @@ blocks:
         links: *a1
       - type: true-false
         id: teilchen-groesser
+        hint:
+          {
+            de: "Überlege, was sich beim Erwärmen ändert: die Teilchen selbst oder ihre Bewegung?",
+            en: "Think about what changes on heating: the particles themselves or their motion?",
+          }
         text:
           de: Wenn ein Stoff erhitzt wird, werden seine Teilchen größer.
           en: When a substance is heated, its particles get bigger.
