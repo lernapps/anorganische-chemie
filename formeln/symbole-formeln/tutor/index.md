@@ -1,6 +1,6 @@
 # Symbole und Formeln – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Anorganische Chemie – Einstieg“ von lernapps.net, gerade auf der Seite „Symbole und Formeln“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Atome und Periodensystem“ von lernapps.net, gerade auf der Seite „Symbole und Formeln“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -43,17 +43,35 @@ Jedes Element hat ein Symbol, jede Verbindung eine Formel. So liest und schreibs
 
 ### Warum
 
-Chemiker schreiben nicht „Wasser besteht aus Wasserstoff und Sauerstoff“, sondern H₂O. Symbole und Formeln sind eine Kurzschrift, die überall auf der Welt gleich gelesen wird.
+Auf einer Gasflasche liest du **CO**. Auf einem Werkzeug steht **Co**.
+
+CO ist ein giftiges Gas, Co ein Metall. Beides ist eine Kurzschrift der Chemie. Wie liest man sie?
+
+### Die Zeichen
+
+**Ebene: Formel**, also Zeichen. Die Kurzschrift besteht aus **Symbolen** und **Formeln**. Man liest sie überall auf der Welt gleich. **Das siehst du:** Die Karte aller Hauptgruppen-Elemente. Jedes Feld trägt ein Symbol. Die Farbe zeigt Metall, Nichtmetall oder Grenzfall (Halbmetall), mehr dazu auf Metalle und Nichtmetalle. „Nicht erforscht“ heißt: Von diesem Element wurden erst wenige Atome hergestellt. **Das bedienst du:** Tippe auf ein Feld, dann nennt ein Satz den Namen. Mehr zur Karte: Periodensystem lesen.
+
+Interaktiv: Die Karte der Hauptgruppen-Elemente mit ihren Symbolen, zum Beispiel H Wasserstoff, C Kohlenstoff, N Stickstoff, O Sauerstoff, Na Natrium, Cl Chlor.
 
 ### Regel
 
+Ein Elementsymbol hat einen oder zwei Buchstaben. Der erste ist groß, der zweite klein: **Co** ist Cobalt, **CO** dagegen sind zwei Symbole, C und O. Viele Symbole kommen aus alten, meist lateinischen Namen, deshalb passt der Anfangsbuchstabe nicht immer zum deutschen Namen.
+
+Symbole aus alten Namen:
+- Symbol | Element | Alter Name
+- Na | Natrium | natrium
+- Fe | Eisen | ferrum
+- Cu | Kupfer | cuprum
+- Ag | Silber | argentum
+- Pb | Blei | plumbum
+
 - **Verbindung**: Eine Verbindung besteht aus Atomen verschiedener Elemente, die in einem festen Verhältnis verbunden sind, zum Beispiel Wasser oder Kohlenstoffdioxid.
 
-- **Molekül**: Ein Molekül ist ein kleines Teilchen aus mehreren verbundenen Atomen, zum Beispiel ein Wassermolekül.
+- **Molekül**: Ein Molekül ist ein kleines Teilchen aus mehreren verbundenen Atomen, zum Beispiel ein Wasser-Molekül.
 
 - **Formel**: Eine Formel zeigt mit den Elementsymbolen, aus welchen Atomen ein Stoff besteht. Eine kleine tiefgestellte Zahl, der Index, sagt, wie viele Atome es sind.
 
-Die Formel von Wasser ist $\ce{H2O}$: ein Molekül hat 2 Wasserstoffatome (H) und 1 Sauerstoffatom (O). Steht kein Index, ist es 1 Atom.
+Die Formel von Wasser ist $\ce{H2O}$: ein Molekül hat 2 Wasserstoff-Atome (H) und 1 Sauerstoff-Atom (O). Steht kein Index, ist es 1 Atom.
 
 Einige Formeln und ihre Atome:
 - Stoff | Formel | Atome in einem Teilchen
@@ -63,11 +81,13 @@ Einige Formeln und ihre Atome:
 - Ammoniak | $\ce{NH3}$ | 1 N, 3 H
 - Sauerstoff | $\ce{O2}$ | 2 O
 
+Mit Symbolen schreibst du auch Formeln für Teilchen. Wie du Formeln selbst baust, übst du auf Formeln von Verbindungen.
+
 ### Beispiel
 
 **Beispiel: Die Formel von Methan lesen**
 
-Methan hat die Formel $\ce{CH4}$. C steht für Kohlenstoff, H für Wasserstoff. Die 4 sagt: Auf 1 Kohlenstoffatom kommen 4 Wasserstoffatome. Ein Methanmolekül hat zusammen 5 Atome.
+Methan hat die Formel $\ce{CH4}$. C steht für Kohlenstoff, H für Wasserstoff. Die 4 sagt: Auf 1 Kohlenstoff-Atom kommen 4 Wasserstoff-Atome. Ein Methan-Molekül hat zusammen 5 Atome.
 
 ### Übung
 
@@ -77,11 +97,15 @@ Methan hat die Formel $\ce{CH4}$. C steht für Kohlenstoff, H für Wasserstoff. 
 
 - Aufgabe `atome-methan` (unten)
 
+- Aufgabe `co-oder-co` (unten)
+
+- Aufgabe `elemente-zaehlen` (unten)
+
 ### Aufgabe symbol-zuordnen
 
 - Aufgabe: „Ordne jedem Element sein Symbol zu.“
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Tipp der App: „Das Symbol besteht aus ein oder zwei Buchstaben und steht in der Tabelle des Periodensystems.“
+- Tipp der App: „Tippe oben unter „Die Zeichen“ auf die Felder der Karte. Der Satz darunter nennt den Namen.“
 - Lösungsweg:
   - Jedes Element hat genau ein Symbol.
 - Link zu Nummer n: `../?symbol-zuordnen=n&via=tutor#symbol-zuordnen`
@@ -160,21 +184,47 @@ Nr. | Lösung
 
 ### Aufgabe atome-ammoniak
 
-- Aufgabe: Wie viele Wasserstoffatome hat ein Teilchen Ammoniak mit der Formel NH₃?
+- Aufgabe: Wie viele Wasserstoff-Atome hat ein Teilchen Ethanol mit der Formel C₂H₆O?
 - Antwortformat: eine Zahl eintippen
-- Lösung: 3
-- Erklärung: Der Index 3 steht hinter dem H. Er gilt nur für das H, also sind es 3 Wasserstoffatome und 1 Stickstoffatom.
+- Lösung: 6
+- Erklärung: Der Index 6 steht hinter dem H. Er gilt nur für das H, also sind es 6 Wasserstoff-Atome.
+- Tipp der App: Ein Index gilt nur für das Symbol direkt davor.
 - Typische Fehler und was die App sagt:
-  - 1: Das N steht für Stickstoff. Der Index 3 hinter dem H sagt, dass es 3 Wasserstoffatome sind.
-  - 4: Du hast alle Atome gezählt. Gefragt sind nur die Wasserstoffatome.
+  - 1: Das ist die Zahl der O-Atome. Gefragt ist der Index hinter dem H.
+  - 9: Du hast alle Atome gezählt. Gefragt sind nur die Wasserstoff-Atome.
 - Link: [../?via=tutor#atome-ammoniak](../?via=tutor#atome-ammoniak)
 
 ### Aufgabe atome-methan
 
-- Aufgabe: Wie viele Atome hat ein Methanmolekül CH₄ insgesamt?
+- Aufgabe: Wie viele Atome hat ein Molekül Schwefelsäure H₂SO₄ insgesamt?
 - Antwortformat: eine Zahl eintippen
-- Lösung: 5
-- Erklärung: 1 Kohlenstoffatom und 4 Wasserstoffatome sind zusammen 5 Atome.
+- Lösung: 7
+- Erklärung: 2 H-Atome, 1 S-Atom und 4 O-Atome sind zusammen 7 Atome.
+- Tipp der App: Zähle jedes Symbol so oft, wie sein Index sagt. Ohne Index zählt es einmal.
 - Typische Fehler und was die App sagt:
-  - 4: Du hast das Kohlenstoffatom vergessen. Das C ohne Index zählt als 1 Atom.
+  - 6: Du hast das S vergessen. Ein Symbol ohne Index zählt als 1 Atom.
 - Link: [../?via=tutor#atome-methan](../?via=tutor#atome-methan)
+
+### Aufgabe co-oder-co
+
+- Aufgabe: Was bedeutet die Schreibweise Cs?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ein Atom des Elements Caesium. – Ein großer und ein kleiner Buchstabe bilden ein einziges Symbol.
+  - ✗ Ein Teilchen aus einem Kohlenstoff- und einem Sauerstoff-Atom. – Dafür müssten beide Buchstaben groß sein. Jedes Symbol beginnt mit einem Großbuchstaben.
+  - ✗ Zwei Atome Kohlenstoff. – Eine Zahl für die Anzahl steht als kleine Zahl hinter dem Symbol, nicht als Buchstabe.
+- Lösung: Ein Atom des Elements Caesium.
+- Erklärung: Cs ist ein Symbol, CS wären zwei.
+- Link: [../?via=tutor#co-oder-co](../?via=tutor#co-oder-co)
+
+### Aufgabe elemente-zaehlen
+
+- Aufgabe: Natron hat die Formel NaHCO₃. Wie viele verschiedene Elemente stecken darin?
+- Antwortformat: eine Zahl eintippen
+- Lösung: 4
+- Erklärung: Na, H, C und O: Jeder Großbuchstabe beginnt ein neues Symbol.
+- Tipp der App: Jeder Großbuchstabe beginnt ein neues Symbol. Zähle die Sorten, nicht die Atome.
+- Typische Fehler und was die App sagt:
+  - 5: Du hast die Buchstaben gezählt. Ein kleiner Buchstabe gehört zum großen davor.
+  - 6: Du hast die Atome gezählt. Gefragt ist, wie viele Sorten es sind.
+- Link: [../?via=tutor#elemente-zaehlen](../?via=tutor#elemente-zaehlen)

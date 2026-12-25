@@ -1,6 +1,6 @@
 # Metals and non-metals – for your AI tutor
 
-You help a child learn. They work with the learning app “Inorganic chemistry – first steps” of lernapps.net, right now on the page “Metals and non-metals”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.
+You help a child learn. They work with the learning app “Atoms and the periodic table” of lernapps.net, right now on the page “Metals and non-metals”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
@@ -43,23 +43,50 @@ Metals, non-metals and borderline cases on the map: this is how you recognise th
 
 ### Why
 
-A metal spoon, a plastic bag, a piece of sulfur: substances behave very differently. A lot of it depends on whether an element is a metal.
+You are looking for material for a new cable. You can choose copper, iron or yellow sulfur.
+
+All three are basic substances. They are also called **elements**. But through which of them does electricity flow? Watch the experiment. Guess before each step: will the lamp light up?
+
+### Experiment
+
+**Level: substance**, that is, what you can see and touch.
+
+**What you see:** a beaker, two rods and a lamp. At the bottom of the beaker the rods touch a substance. The lamp only lights up if current flows through the substance. We then say: the substance **conducts** electricity.
+
+**What you can do:** tap “Next step”.
+
+Interactive: Experiment: two rods connected to a lamp touch three substances in a beaker, one after the other. With copper and with iron the lamp lights up, with sulfur it stays off. How to explain it: copper and iron conduct electricity. That is typical of metals. Sulfur does not conduct. It is a non-metal. The property belongs to the substance: a single atom, a tiny particle of the element, does not conduct current and does not shine.
+
+- Exercise `versuch-beobachtung` (below)
 
 ### Explore the elements
 
-Every colour is a kind of element. Switch the view and tap an element to see what is inside it.
+**Level: formula**, that is, signs: the map shows signs for elements, not the substances themselves.
 
-Interactive: **Metals:** Metals conduct electricity and heat well, can be formed and have a lustre. - **Lithium (Li)**, Atomic number 3, Main group I, Period 2. Common compounds: Li₂CO₃ (Lithium carbonate: the most important lithium compound, also used in making glass); LiCl (Lithium chloride: absorbs moisture and is used to dry gases); LiOH (Lithium hydroxide: used for greases and to clean the air in submarines). Uses: Rechargeable batteries in phones, laptops and electric cars; Non-rechargeable lithium batteries; Lightweight alloys for aircraft and spacecraft. Did you know? Lithium is the lightest solid element at room temperature. - **Beryllium (Be)**, Atomic number 4, Main group II, Period 2. Common compounds: BeO (Beryllium oxide: a ceramic that conducts heat well but insulates electricity); Be(OH)₂ (Beryllium hydroxide: the main beryllium compound, a step toward making the metal). Uses: Added to copper to make hard, springy beryllium copper; Mirrors for space telescopes, because it is so light; Windows in X-ray tubes, since X-rays pass through it. Did you know? Of all elements lighter than iron, beryllium is the rarest. - **Sodium (Na)**, Atomic number 11, Main group I, Period 3. Common compounds: NaCl (Table salt: seasons food and preserves it); NaOH (Sodium hydroxide: its solution, caustic soda, is used for soap and dyes); NaHCO₃ (Baking soda: used as baking powder). Uses: Cooling the valves of combustion engines; Sodium vapour lamps gave yellow light for streets; Coolant in fast breeder nuclear reactors. Did you know? Buna, the first artificial rubber, was named after butadiene and sodium. - **Magnesium (Mg)**, Atomic number 12, Main group II, Period 3. Common compounds: MgO (Magnesium oxide: withstands great heat, so it is used for ceramics in labs and industry); MgCO₃ (Magnesium carbonate: the gym chalk that keeps gymnasts' hands dry); MgSO₄ (Magnesium sulfate: known as Epsom salt, occurs as the mineral epsomite). Uses: Light alloys for cars and aircraft; Protects other metals from corrosion by corroding in their place; Fire starter: magnesium shavings ignite easily. Did you know? Magnesium can burn even underwater: there are torches that work there. - **Aluminium (Al)**, Atomic number 13, Main group III, Period 3. Common compounds: Al₂O₃ (Aluminium oxide: found as corundum, ruby and sapphire; used as an abrasive); Al(OH)₃ (Aluminium hydroxide: makes plastics and coatings more fire resistant); KAl(SO₄)₂ (Alum: used in styptic pencils for small shaving cuts). Uses: Lightweight construction in aircraft, cars and trains; Boats and ships: aluminium withstands salt water well; Light electric cables, such as overhead lines and aircraft wiring. Did you know? Aluminium used to cost more than gold. Better production methods made it cheap. - **Potassium (K)**, Atomic number 19, Main group I, Period 4. Common compounds: KCl (Potassium chloride: potash fertiliser and a source of many other potassium compounds); KNO₃ (Potassium nitrate: the main ingredient of black powder); K₂SO₄ (Potassium sulfate: mainly used as a fertiliser). Uses: Coolant in some nuclear reactors (mixed with sodium); Added to tungsten wire for light-bulb filaments. Did you know? Potassium has even been detected in the atmospheres of distant planets. - **Calcium (Ca)**, Atomic number 20, Main group II, Period 4. Common compounds: CaCO₃ (Calcium carbonate: the main substance of limestone, chalk and marble); CaSO₄ (Calcium sulfate: occurs as gypsum and is used as a building material); CaO (Calcium oxide: quicklime, used to make mortar and plaster). Uses: Used in metallurgy to produce other metals such as vanadium and zirconium; Added to alloys, for example with aluminium or copper. Did you know? Calcium is not only in bones: it also helps nerves and muscles pass on signals. - **Gallium (Ga)**, Atomic number 31, Main group III, Period 4. Common compounds: GaAs (Gallium arsenide: a semiconductor for solar cells and LEDs); GaN (Gallium nitride: a semiconductor used to make LEDs). Uses: Liquid part of thermometers (in the alloy galinstan); Coating for mirrors; Added to silicon in electronics (doping). Did you know? Gallium melts at only about 30 °C but does not boil until 2400 °C. - **Rubidium (Rb)**, Atomic number 37, Main group I, Period 5. Common compounds: RbCl (Rubidium chloride: a salt from which the metal can be made); RbOH (Rubidium hydroxide: formed when rubidium reacts violently with water); RbAlSi₃O₈ (Rubicline: a very rare mineral, found on the island of Elba in 1998). Uses: Rubidium clocks: atomic clocks in navigation satellites such as GPS; In research, for cooling atoms with laser light. Did you know? The name means “deep red”, after two dark red lines in the light the element gives off. - **Strontium (Sr)**, Atomic number 38, Main group II, Period 5. Common compounds: SrCO₃ (Strontium carbonate: the most important commercial form, used for magnets among other things); Sr(NO₃)₂ (Strontium nitrate: gives fireworks their red colour); SrSO₄ (Celestine (strontium sulfate): an important ore, also used in drilling fluids). Uses: Red colour in fireworks and flares; For ceramic ferrite magnets; Added to aluminium-silicon alloys to improve their mechanical properties. Did you know? Strontium is named after the village of Strontian in Scotland. - **Indium (In)**, Atomic number 49, Main group III, Period 5. Common compounds: InAs (Indium arsenide: a semiconductor for LEDs, photodiodes and lasers); CuInSe₂ (Copper indium diselenide: the light-absorbing layer in thin-film solar cells); In₂S₃ (Indium(III) sulfide: replaces cadmium sulfide in solar cells). Uses: Most of it goes into displays, as indium tin oxide; Low-melting alloys for sprinklers and fuses; Seals in cryogenic equipment, because it stays easy to shape even when very cold. Did you know? Galinstan, an alloy containing indium, is liquid at room temperature and can replace mercury. - **Tin (Sn)**, Atomic number 50, Main group IV, Period 5. Common compounds: SnO₂ (Tin dioxide (cassiterite): the main tin ore, also a mild polishing agent); Cu₂FeSnS₄ (Stannite: a rare tin ore made of copper, iron, tin and sulfur). Uses: Alloyed with copper it makes bronze; Solder: joins electronic parts on circuit boards; Tinplate: tin-coated iron sheet used for food cans. Did you know? If you bend pure tin it creaks audibly, a sound called “tin cry”. - **Caesium (Cs)**, Atomic number 55, Main group I, Period 6. Common compounds: CsCl (Caesium chloride: used to separate and purify DNA in an ultracentrifuge); CsI (Caesium iodide: a transparent material in scintillation counters); CsNO₃ (Caesium nitrate: used in military flares and smoke screens). Uses: Timekeeper in atomic clocks that set world time; Propellant in ion thrusters for spaceflight; Binds leftover gases in vacuum tubes and so improves the vacuum. Did you know? Since 1967, the second has been defined using caesium atoms. - **Barium (Ba)**, Atomic number 56, Main group II, Period 6. Common compounds: BaSO₄ (Barium sulfate: barely soluble and non-toxic, used as an X-ray contrast agent and in paint); BaCl₂ (Barium chloride: a starting material for other barium compounds, detects sulfate); Ba(NO₃)₂ (Barium nitrate: gives fireworks a green colour). Uses: Binds leftover gases in vacuum tubes, for example in old TV sets; Alloyed with nickel in spark plugs; Makes lead alloys for bearings harder. Did you know? In 1602, stones in Italy that glowed in the dark after heating caught attention. They contained barium. - **Thallium (Tl)**, Atomic number 81, Main group III, Period 6. Common compounds: Tl₂SO₄ (Thallium sulfate: once sold as rat poison, very toxic); TlNO₃ (Thallium nitrate: gave green light in distress flares, but toxic); Tl₂S (Thallium sulfide: a material for photocells). Uses: Alloyed with lead: rollers for galvanising steel sheet; Mixed with mercury: thermometers for very low temperatures; Additive in lead tellurides for thermoelectric materials. Did you know? Thallium was spotted in 1861 by a bright green line in its light, and named after a green twig. - **Lead (Pb)**, Atomic number 82, Main group IV, Period 6. Common compounds: PbS (Lead sulfide (galena): the most important lead ore); Pb₃O₄ (Red lead: a red powder, once used as rust-proof paint and in lead crystal); PbO₂ (Lead(IV) oxide: an electrode in car batteries). Uses: Main material of car batteries: about 60% of lead goes there; Shielding against X-rays, for example in lead aprons; Heavy weights for scuba diving. Did you know? About seven tonnes of lead went into building the Roman gate Porta Nigra. - **Francium (Fr)**, Atomic number 87, Main group I, Period 7. Uses: Used in basic research to study the structure of atoms. Did you know? The whole Earth's crust contains only about 28 grams of francium. - **Radium (Ra)**, Atomic number 88, Main group II, Period 7. Common compounds: RaCl₂ (Radium chloride: the basis of a drug for bone metastases); RaSO₄ (Radium sulfate: a barely soluble salt, like barium sulfate). Uses: Once used in capsules for cancer treatment from inside (brachytherapy); In physics classes, samples show alpha radiation in cloud chambers; Mixed with beryllium, a source of neutrons. Did you know? Until 1931, radium water called Radithor was sold as a drink. **Non-metals:** Non-metals do not have these properties. - **Hydrogen (H)**, Atomic number 1, Main group I, Period 1. Common compounds: H₂O (Water: covers most of our planet's surface); CH₄ (Methane: an important part of natural gas); NH₃ (Ammonia: made from hydrogen and nitrogen, a starting material for fertiliser). Uses: Rocket fuel, and used in welding; Hardens plant oil, which is how margarine is made; Lifting gas for weather balloons because it is so light. Did you know? Hydrogen is the most common element in the whole universe. - **Helium (He)**, Atomic number 2, Main group VIII, Period 1. Uses: Fills balloons and airships, and it does not burn; Coolant for the magnets in MRI scanners; Part of breathing gas mixtures for professional diving. Did you know? Helium was first spotted on the Sun, hence its name (Greek helios = sun). - **Carbon (C)**, Atomic number 6, Main group IV, Period 2. Common compounds: CO₂ (Carbon dioxide: a greenhouse gas that plants need for photosynthesis); CaCO₃ (Calcium carbonate: limestone, chalk, marble and seashells); Na₂CO₃ (Soda (sodium carbonate): an important raw material for glass). Uses: Graphite is the material in pencil leads; Diamond is used as an abrasive because it is so hard; Activated carbon filters dissolved substances out of liquids. Did you know? Diamond and graphite are made of the same thing: pure carbon. - **Nitrogen (N)**, Atomic number 7, Main group V, Period 2. Common compounds: NH₃ (Ammonia: a sharp-smelling gas used to make fertiliser); HNO₃ (Nitric acid: used to make fertilisers and dyes); N₂O (Laughing gas: used as an anaesthetic). Uses: Liquid nitrogen is used for very strong cooling, e.g. of samples; Shielding gas for welding; Fills aircraft tyres so they cannot catch fire. Did you know? Nitrogen makes up 78 % of air, yet you cannot live on pure nitrogen. - **Oxygen (O)**, Atomic number 8, Main group VI, Period 2. Common compounds: H₂O (Water: without it there would be no life on Earth); H₂O₂ (Hydrogen peroxide: works as a bleach); SiO₂ (Silicon dioxide: found in rocks as quartz). Uses: In steelmaking, oxygen removes unwanted impurities; Liquid oxygen lets rocket fuel burn; Extra oxygen for patients in emergency medicine. Did you know? Oxygen is the most abundant element on Earth, not only in air but also in rocks. - **Fluorine (F)**, Atomic number 9, Main group VII, Period 2. Common compounds: CaF₂ (Calcium fluoride: occurs in nature as the mineral fluorite); HF (Hydrogen fluoride: its solution, hydrofluoric acid, etches glass); (C₂F₄)n (PTFE (Teflon): the coating of frying pans). Uses: Used to make uranium hexafluoride for nuclear fuel; Used to make sulfur hexafluoride, an insulating gas; Treating plastic surfaces, for example car fuel tanks. Did you know? Fluorine is so reactive that it almost never occurs as a pure element in nature. - **Neon (Ne)**, Atomic number 10, Main group VIII, Period 2. Uses: Fills glowing tubes, which shine orange-red; Mixed with helium in helium-neon lasers; Liquid neon can serve as a coolant. Did you know? Calculations show neon is the element least willing to react. - **Phosphorus (P)**, Atomic number 15, Main group V, Period 3. Common compounds: Ca₅(PO₄)₃OH (Hydroxyapatite: a phosphate that builds bones and teeth); P₄O₁₀ (Phosphorus pentoxide: a powerful drying agent and the start for phosphoric acid); P₄S₃ (Tetraphosphorus trisulfide: still used in some matchstick heads). Uses: Fertilisers: phosphates are the plant food made from phosphorus raw material; Red phosphorus is used in making matches; Red phosphorus makes some plastics harder to set on fire. Did you know? Phosphorus was first made in 1669 from boiled-down urine, and it glowed in the dark. - **Sulfur (S)**, Atomic number 16, Main group VI, Period 3. Common compounds: H₂SO₄ (Sulfuric acid: a key industrial acid, mostly used to make fertiliser); H₂S (Hydrogen sulfide: a poisonous gas that smells of rotten eggs); SO₂ (Sulfur dioxide: preserves wine and dried fruit). Uses: Raw material for sulfuric acid (about 90 % of all sulfur); Makes rubber tougher (vulcanisation of rubber); An ingredient of black powder and fireworks. Did you know? As early as about 5000 BC, people in China and Egypt bleached cloth with sulfur. - **Chlorine (Cl)**, Atomic number 17, Main group VII, Period 3. Common compounds: NaCl (Sodium chloride: our table salt, also found underground as rock salt); HCl (Hydrogen chloride: dissolves in water to form hydrochloric acid); KCl (Potassium chloride: mainly used as a fertiliser). Uses: Starting material for the plastic PVC (via vinyl chloride); Disinfects swimming-pool and drinking water; Bleaches paper white. Did you know? Chlorine was used in making 85 % of all medicines (as of 1995). - **Argon (Ar)**, Atomic number 18, Main group VIII, Period 3. Common compounds: HArF (Argon fluorohydride: a compound made only in the lab at extremely low temperatures). Uses: Shielding gas for welding, so the metal does not react; Filling gas in light bulbs and double-glazed windows; Fire-extinguishing gas for server rooms: it pushes out oxygen. Did you know? After nitrogen and oxygen, argon is the third most common gas in the air. - **Bromine (Br)**, Atomic number 35, Main group VII, Period 4. Common compounds: AgBr (Silver bromide: the light-sensitive substance used in photographic film); CH₃Br (Methyl bromide: a gas once used to fumigate containers against pests). Uses: Flame retardants in plastics and circuit boards; A disinfectant that is milder than chlorine; Bromine-containing rubber for airtight tyres. Did you know? Bromine and mercury are the only elements that are liquid under standard conditions. - **Krypton (Kr)**, Atomic number 36, Main group VIII, Period 4. Common compounds: KrF₂ (Krypton difluoride: one of the strongest known oxidising agents). Uses: Filling gas in light bulbs, so the filament can run hotter and shine brighter; Filling gas for very well insulating double-glazed windows; Used with fluorine in a UV laser (excimer laser). Did you know? From 1960 until 1983 the metre was defined using light from a krypton atom. - **Iodine (I)**, Atomic number 53, Main group VII, Period 5. Common compounds: KI (Potassium iodide: a well-known iodide in which iodine dissolves well); CaI₂ (Calcium iodide: added to foods as a source of iodine); AgI (Silver iodide: a silver salt that darkens in light). Uses: Iodised salt: table salt with added iodine, because the body needs iodine; Tincture of iodine works as an antiseptic for wounds; Sometimes used to disinfect swimming pool water. Did you know? Iodine was found by accident: cleaning pots released a violet cloud. - **Xenon (Xe)**, Atomic number 54, Main group VIII, Period 5. Common compounds: XeF₂ (Xenon difluoride: the most stable xenon compound, used in labs to add fluorine); XeF₄ (Xenon tetrafluoride: one of three known compounds of xenon and fluorine). Uses: Fill gas in discharge lamps, including car headlights (xenon lights); Propellant in ion thrusters of satellites and space probes; Fill gas in highly insulating multi-pane windows. Did you know? Xenon is the rarest stable element on Earth. - **Radon (Rn)**, Atomic number 86, Main group VIII, Period 6. Common compounds: RnF₂ (Radon difluoride: forms when radon reacts with fluorine). Uses: Radon measurements show whether groundwater flows into a body of water; Radon measurements help in the search for uranium ore; In some countries, earthquake forecasting also relies on radon measurements. Did you know? Radon is by far the densest elemental gas, apart from astatine and hot iodine vapour. **Borderline cases (metalloids):** They stand between metals and non-metals. The sources classify them differently. - **Boron (B)**, Atomic number 5, Main group III, Period 2. Common compounds: Na₂B₄O₇ (Borax: the most important boron compound, used for insulation and bleaches); H₃BO₃ (Boric acid: used as a flux for soldering); B₄C (Boron carbide: a very hard abrasive for working steel). Uses: Fibres for tennis rackets, fishing rods and helicopter rotors, being strong and stiff; Fireworks, since it burns with an intense green flame; Igniters for airbags, as a boron-nitrate mixture. Did you know? Boron compounds were already used to make glass in ancient Rome. - **Silicon (Si)**, Atomic number 14, Main group IV, Period 3. Common compounds: SiO₂ (Silicon dioxide: the main part of sand; quartz is pure SiO2); SiO (Silicon monoxide: used to coat and improve optical lenses). Uses: Computer chips and sensors are built from silicon; An important part of most solar cells; Added to steel and cast alloys. Did you know? Horsetail and bamboo store silicon dioxide, which makes them sturdier. - **Germanium (Ge)**, Atomic number 32, Main group IV, Period 4. Common compounds: GeO₂ (Germanium dioxide: a catalyst for the polyester in PET bottles); GeCl₄ (Germanium tetrachloride: helps in making optical-fibre cables); GeH₄ (Germane: a gas used in the semiconductor industry). Uses: The first diodes and transistors, until silicon replaced it; Lenses for night-vision devices and thermal cameras; Radiation detector made of a very pure crystal. Did you know? Mendeleev predicted this element in 1871, years before its discovery, and called it eka-silicon. - **Arsenic (As)**, Atomic number 33, Main group V, Period 4. Common compounds: GaAs (Gallium arsenide: a semiconductor used in chips, LEDs and laser diodes); As₂O₃ (Arsenic trioxide: very poisonous, used as a pest killer in some countries); As₂S₃ (Orpiment: a yellow mineral that was once used as a paint pigment). Uses: Added to lead to make it stronger and easier to cast, for example in battery plates; Once an important ingredient of copper alloys that made them easier to work; Very pure arsenic is needed for semiconductors in electronics. Did you know? Large amounts of arsenic were found in the hair of Ötzi the Iceman, probably because he worked with copper. - **Selenium (Se)**, Atomic number 34, Main group VI, Period 4. Common compounds: SeS₂ (Selenium disulfide: an ingredient in anti-dandruff shampoos); CdSe (Cadmium selenide: gives paints and pigments a strong red colour); SeO₂ (Selenium dioxide: saves energy when manganese is produced). Uses: In glassmaking: removes the green tint from glass or colours glass red; Light-sensitive drums in photocopiers and laser printers; Added to steel and copper alloys so they are easier to machine. Did you know? Selenium is named after Selene, the Greek goddess of the moon. - **Antimony (Sb)**, Atomic number 51, Main group V, Period 5. Common compounds: Sb₂S₃ (Antimony trisulfide (stibnite): the main ore, once also used as black eye makeup); Sb₂O₃ (Antimony trioxide: used as a flame retardant and in making PET plastic). Uses: Hardens lead and tin in alloys; An ingredient of the lead used in batteries; Used to dope semiconductors such as silicon. Did you know? Antimony expands as it cools, so cast alloys with it fill even the finest corners. - **Tellurium (Te)**, Atomic number 52, Main group VI, Period 5. Common compounds: CdTe (Cadmium telluride: a material for thin-film solar cells); TeO₂ (Tellurium dioxide: glass for optical fibres); Sb₂Te₃ (Antimony telluride: the storage layer in rewritable CDs). Uses: An additive in the metal industry; Small amounts are used for rubber, detonators and coloured glass and ceramics; Tellurium salts give fireworks a grass-green colour. Did you know? Tellurium is about as rare as gold, but much cheaper. - **Bismuth (Bi)**, Atomic number 83, Main group V, Period 6. Common compounds: Bi₂O₃ (Bismuth oxide: an additive for optical glass and technical ceramics); BiOCl (Bismuth oxychloride: a silvery pearlescent pigment in cosmetics); BiVO₄ (Bismuth vanadate: a weatherproof yellow pigment for paints and facade colours). Uses: Ingredient in alloys that melt at low temperatures; Bismuth-tin solder replaces lead solder in electronics; A less toxic replacement for lead in shotgun pellets. Did you know? In the 16th century, wooden boxes were decorated with shiny bismuth as a backdrop for colourful designs. - **Polonium (Po)**, Atomic number 84, Main group VI, Period 6. Common compounds: PoO₂ (Polonium dioxide: a yellow or red compound of polonium and oxygen); PoS (Polonium monosulfide: a black solid that precipitates from a polonium solution); H₂Po (Hydrogen polonide: a liquid at room temperature). Uses: Removes static charge in factories, for example when rolling paper; Heat source in batteries of the Soviet Lunokhod moon rovers; Together with beryllium as a portable neutron source. Did you know? Marie and Pierre Curie found polonium in 1898 and named it after Poland, Marie's homeland. - **Astatine (At)**, Atomic number 85, Main group VII, Period 6. Common compounds: HAt (Hydrogen astatide: a compound of astatine and hydrogen, detected only in traces). Uses: Organic astatine compounds are used in nuclear medicine to irradiate tumours; Astatine isotopes can label the thyroid gland for examinations. Did you know? There are only about 100 to 130 milligrams of astatine on all of Earth.
+**What you see:** the colour and border of a box show the kind: metal, non-metal or borderline case (metalloid). “Not studied” means: only a few atoms of this element have ever been made. The **main groups** are the columns with roman numerals, the **transition groups** the columns in between.
+
+**What you can do:** tap a box. Then switch on “with transition groups”: which kind is the most common there?
+
+Interactive: The periodic table as a map: rows are periods, columns are groups. Metals are on the left and in the middle, non-metals at the top right, plus hydrogen at the top left. Borderline cases (metalloids) such as boron, silicon and arsenic form a slanting staircase in between. All elements of the transition groups are metals or not yet studied.
 
 ### Rule
 
 - **Metal**: Metals conduct electricity and heat well, can be formed into sheets and wires and have a metallic lustre.
 
-- **Non-metal**: Non-metals do not have these metal properties. Examples are hydrogen, carbon, nitrogen, oxygen and sulfur.
+- **Non-metal**: Non-metals lack these properties, that is, good conductivity, lustre and good formability. Examples are hydrogen, oxygen and sulfur.
 
-- **Metalloid**: Metalloids stand in the periodic table between metals and non-metals and cannot clearly be put into either group. Examples are boron and silicon.
+- **Metalloid**: Metalloids stand in the periodic table between metals and non-metals. By conductivity and appearance they do not fully fit either kind. Examples are boron and silicon.
 
-The metals are on the left and below a line from boron to astatine, the non-metals on the right above it.
+Fact files (level: substance):
+- Substance | Properties
+- Copper (metal) | red-brown, shiny. Conducts, easy to shape.
+- Iron (metal) | silvery grey, shiny. Conducts, ductile if pure.
+- Aluminium (metal) | silver-white, shiny. Conducts, made into foil.
+- Sulfur (non-metal) | yellow, no metallic lustre. Does not conduct, hard to shape.
+
+A slanting staircase runs across the map from boron to astatine: the metalloids. Below and to the left are the metals, above and to the right the non-metals. One exception is hydrogen: it is at the top left and is a non-metal.
+
+You should know two cases: **mercury** is a metal but liquid at room temperature (it melts at about −39 °C). **Graphite**, a form of the non-metal carbon, conducts electricity. So one property is not enough: check several.
 
 ### Example
 
@@ -69,6 +96,8 @@ Group 13, period 3: left of and below the line from boron to astatine. Aluminium
 
 ### Practice
 
+**By kind:** find a fitting element. The big map shows you the kinds.
+
 - Exercise `art-finden` (below)
 
 - Exercise `metalle-fest` (below)
@@ -77,9 +106,26 @@ Group 13, period 3: left of and below the line from boron to astatine. Aluminium
 
 - Exercise `bor-halbmetall` (below)
 
+- Exercise `metall-ordnungszahl` (below)
+
+- Exercise `unbekanntes-metall` (below)
+
+### Exercise versuch-beobachtung
+
+- Task: Which sentences only say what you see in the experiment?
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ With iron the lamp lights up. – You can see the light.
+  - ✓ The yellow substance does not make the lamp light up. – You can see the colour and the dark lamp.
+  - ✗ Copper is a metal. – That is an interpretation. You conclude it from what you see and what you know.
+  - ✗ One atom of sulfur does not conduct current. – You cannot see a single atom in the experiment. You only see the substance.
+- Solution: With iron the lamp lights up.; The yellow substance does not make the lamp light up.
+- Explanation: An observation says what you see or hear. An interpretation says what it means.
+- Link: [../?via=tutor#versuch-beobachtung](../?via=tutor#versuch-beobachtung)
+
 ### Exercise art-finden
 
-- What to do: Learners see a map of the elements of the eight main groups and tap the element or elements that fit the task: by name, atomic number, period and main group, all elements of one main group, outer electrons, or kind (metal, non-metal) in one period. Each exercise asks for one of these kinds of task.
+- What to do: Learners see a map of the elements of the eight main groups and tap the element or elements that fit the task: by name, atomic number, period and main group, all elements of one family named by its name, outer electrons, or kind (metal, non-metal) in one period. Each exercise asks for one of these kinds of task.
 - Task: „Tap a {kind} in period {period}.“
 - Answer format: Learners tap one element on the map, or all elements of the group when the task asks for a main group (tapping again removes the mark), and then press “Check” below the map.
 - What counts as right: The tapped element fits the property of the task (for outer electrons or kind any fitting element is enough). For a main group exactly all of its elements must be marked.
@@ -109,28 +155,125 @@ No. | kind | period | Solution
 
 ### Exercise metalle-fest
 
-- Task: All metals are solid at room temperature.
+- Task: A substance that is liquid at room temperature cannot be a metal.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: Mercury is a metal and liquid at room temperature. It melts at about −39 °C.
+- Explanation: Mercury is a metal and liquid at room temperature.
+- The app's hint: Is there a metal with an unusual state? Check the rules.
 - Link: [../?via=tutor#metalle-fest](../?via=tutor#metalle-fest)
 
 ### Exercise metall-eigenschaft
 
-- Task: Which property do metals have?
+- Task: You find an unknown piece of substance. What speaks most for it being a metal?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They conduct electric current well. – A high electrical conductivity is one of the typical properties of metals.
-  - ✗ They do not conduct electric current. – That applies more to non-metals. Metals conduct current well.
-  - ✗ They are always gaseous at room temperature. – Metals are solid at room temperature; only mercury is liquid. No metal is gaseous.
-- Solution: They conduct electric current well.
-- Explanation: Metals conduct electricity and heat well, can be formed and have a lustre.
+  - ✓ It conducts electricity, has a metallic lustre and can be hammered flat. – Several properties of metals fit together.
+  - ✗ It conducts electricity but is dull and black-grey like a pencil lead. – One property is not enough. Graphite conducts too and is not a metal.
+  - ✗ It is solid at room temperature. – Many non-metals are solid too, sulfur for example.
+- Solution: It conducts electricity, has a metallic lustre and can be hammered flat.
+- Explanation: You recognise metals by several properties together.
 - Link: [../?via=tutor#metall-eigenschaft](../?via=tutor#metall-eigenschaft)
 
 ### Exercise bor-halbmetall
 
-- Task: Boron and silicon are metalloids.
+- Task: Silicon shines like a metal. That is why the map colours it as a metal.
 - Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: Boron and silicon stand at the border between metals and non-metals and count as metalloids.
+- Solution: The statement is false.
+- Explanation: Silicon does have a metallic lustre, but it also has properties of non-metals. It is a metalloid.
+- The app's hint: Find silicon on the map and read its kind in the sentence below.
 - Link: [../?via=tutor#bor-halbmetall](../?via=tutor#bor-halbmetall)
+
+### Exercise metall-ordnungszahl
+
+- Task: „Exactly one of these elements is a non-metal: {a.name}, {b.name}, {c.name}, {d.name}. What is its atomic number?“
+- Answer format: type a number
+- The app's hint: „Look up the four elements on the big map under “Explore the elements”, with transition groups. Only one has the colour of the non-metals. The sentence below the map names the atomic number.“
+- Steps of the solution:
+  - Find the four elements on the map. Only one has the colour of the non-metals.
+  - Tap it: the sentence below the map names the atomic number {answer}.
+- Link to number n: `../?metall-ordnungszahl=n&via=tutor#metall-ordnungszahl`
+- Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there. `{answer}` is the solution.
+
+```
+No. | a.name | b.name | c.name | d.name | Solution
+1 | Indium | Barium | Nitrogen | Silver | 7
+2 | Chlorine | Zinc | Cadmium | Zirconium | 17
+3 | Nitrogen | Tungsten | Dubnium | Beryllium | 7
+4 | Ruthenium | Lead | Argon | Vanadium | 18
+5 | Vanadium | Helium | Strontium | Lutetium | 2
+6 | Copper | Rhodium | Francium | Carbon | 6
+7 | Palladium | Bromine | Scandium | Strontium | 35
+8 | Carbon | Silver | Osmium | Beryllium | 6
+9 | Osmium | Dubnium | Carbon | Ruthenium | 6
+10 | Lead | Nitrogen | Rubidium | Hafnium | 7
+11 | Chromium | Rutherfordium | Titanium | Helium | 2
+12 | Iron | Calcium | Krypton | Titanium | 36
+13 | Thallium | Cadmium | Fluorine | Zirconium | 9
+14 | Molybdenum | Neon | Rubidium | Niobium | 10
+15 | Dubnium | Calcium | Lithium | Neon | 10
+16 | Technetium | Rhenium | Chlorine | Lawrencium | 17
+17 | Hafnium | Tungsten | Oxygen | Molybdenum | 8
+18 | Nickel | Copper | Thallium | Nitrogen | 7
+19 | Bohrium | Barium | Sodium | Hydrogen | 1
+20 | Oxygen | Tantalum | Lawrencium | Lead | 8
+21 | Zinc | Helium | Bohrium | Rutherfordium | 2
+22 | Lutetium | Titanium | Manganese | Carbon | 6
+23 | Yttrium | Iodine | Cobalt | Sodium | 53
+24 | Zinc | Seaborgium | Phosphorus | Barium | 15
+25 | Copper | Francium | Tungsten | Neon | 10
+26 | Rhenium | Tungsten | Radium | Argon | 18
+27 | Niobium | Indium | Carbon | Radium | 6
+28 | Rhodium | Zinc | Hassium | Nitrogen | 7
+29 | Krypton | Radium | Titanium | Lutetium | 36
+30 | Rhodium | Niobium | Radon | Yttrium | 86
+31 | Hydrogen | Seaborgium | Lithium | Titanium | 1
+32 | Krypton | Thallium | Zirconium | Francium | 36
+33 | Silver | Radium | Nitrogen | Hafnium | 7
+34 | Lutetium | Lithium | Ruthenium | Radon | 86
+35 | Osmium | Manganese | Tungsten | Hydrogen | 1
+36 | Zinc | Gallium | Phosphorus | Manganese | 15
+37 | Indium | Sulfur | Potassium | Mercury | 16
+38 | Niobium | Chromium | Magnesium | Argon | 18
+39 | Platinum | Oxygen | Magnesium | Molybdenum | 8
+40 | Aluminium | Indium | Krypton | Thallium | 36
+41 | Chromium | Calcium | Iron | Bromine | 35
+42 | Cadmium | Iodine | Silver | Scandium | 53
+43 | Rubidium | Phosphorus | Chromium | Vanadium | 15
+44 | Dubnium | Vanadium | Rutherfordium | Oxygen | 8
+45 | Neon | Rubidium | Tantalum | Zinc | 10
+46 | Bromine | Cadmium | Rubidium | Dubnium | 35
+47 | Nickel | Titanium | Niobium | Phosphorus | 15
+48 | Krypton | Magnesium | Scandium | Calcium | 36
+49 | Xenon | Platinum | Rhenium | Bohrium | 54
+50 | Krypton | Tin | Niobium | Hassium | 36
+51 | Fluorine | Scandium | Technetium | Hassium | 9
+52 | Bohrium | Bromine | Scandium | Cobalt | 35
+53 | Lawrencium | Aluminium | Scandium | Argon | 18
+54 | Palladium | Titanium | Hydrogen | Tin | 1
+55 | Seaborgium | Silver | Sodium | Bromine | 35
+56 | Xenon | Barium | Dubnium | Zirconium | 54
+57 | Ruthenium | Cobalt | Niobium | Sulfur | 16
+58 | Copper | Carbon | Hafnium | Manganese | 6
+59 | Platinum | Helium | Radium | Lithium | 2
+60 | Technetium | Rubidium | Radium | Hydrogen | 1
+61 | Palladium | Tungsten | Iodine | Scandium | 53
+62 | Cadmium | Vanadium | Zirconium | Neon | 10
+63 | Niobium | Mercury | Carbon | Rutherfordium | 6
+64 | Zinc | Carbon | Niobium | Copper | 6
+65 | Tungsten | Argon | Niobium | Rhodium | 18
+66 | Iridium | Phosphorus | Bohrium | Niobium | 15
+67 | Titanium | Carbon | Rhodium | Zinc | 6
+```
+
+### Exercise unbekanntes-metall
+
+- Task: You find an element in period 4 and main group 2. What do you expect of the substance?
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ It conducts electric current. – A metal stands at this place, and metals conduct.
+  - ✓ It has a metallic shine and can be shaped. – These are typical properties of metals.
+  - ✗ It is a gas at 20 °C. – Find the place on the map and check which kind stands there.
+  - ✗ It does not conduct, because it is a non-metal. – The non-metals are at the top right. Where is main group II?
+- Solution: It conducts electric current.; It has a metallic shine and can be shaped.
+- Explanation: First find the place on the map, then read the kind, then infer the properties.
+- Link: [../?via=tutor#unbekanntes-metall](../?via=tutor#unbekanntes-metall)

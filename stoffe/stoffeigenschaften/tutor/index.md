@@ -1,6 +1,6 @@
 # Stoffeigenschaften – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Anorganische Chemie – Einstieg“ von lernapps.net, gerade auf der Seite „Stoffeigenschaften“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Atome und Periodensystem“ von lernapps.net, gerade auf der Seite „Stoffeigenschaften“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -43,18 +43,32 @@ Aggregatzustand, Schmelz- und Siedetemperatur: Daran erkennst du Stoffe und schl
 
 ### Warum
 
-Warum sind Stromkabel aus Kupfer und Töpfe aus Metall, aber Getränke aus Flüssigkeiten? Jeder Stoff hat Eigenschaften, an denen man ihn erkennt und die zeigen, wofür er sich eignet.
+Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest dort. Auf dem Tisch liegen Kupfer und Eisen. Solche Materialien nennt man Stoffe. Woran erkennst du diese Stoffe? Wofür taugen sie?
 
 ### Regel
 
 Drei Eigenschaften helfen beim Ordnen:
 - Der **Aggregatzustand** bei Zimmertemperatur (20 °C): fest, flüssig oder gasförmig.
 - Die **Schmelztemperatur**: Ab dieser Temperatur wird ein fester Stoff flüssig.
-- Die **Siedetemperatur**: Ab dieser Temperatur wird ein flüssiger Stoff gasförmig.
+- Die **Siedetemperatur**: Bei dieser Temperatur siedet ein flüssiger Stoff: Auch in seinem Inneren entsteht Gas (bei normalem Luftdruck).
+
+Beim Untersuchen gelten die Regeln zur [Sicherheit beim Experimentieren](https://lernapps.net/apps/map/chemie/c/sicherheit-beim-experimentieren/).
 
 - **Schmelztemperatur**: Die Temperatur, bei der ein fester Stoff flüssig wird. Für einen Reinstoff ist sie immer gleich.
 
 - **Siedetemperatur**: Die Temperatur, bei der ein flüssiger Stoff gasförmig wird. Für einen Reinstoff ist sie immer gleich.
+
+Schmelz- und Siedetemperatur einiger Stoffe:
+- Stoff | Schmelztemperatur | Siedetemperatur
+- Wasser | 0 °C | 100 °C
+- Eisen | 1539 °C | 2861 °C
+- Kupfer | 1085 °C | 2595 °C
+- Aluminium | 660 °C | 2470 °C
+- Kochsalz (Natriumchlorid) | 801 °C | 1461 °C
+- Ethanol | −115 °C | 78 °C
+- Sauerstoff | −218 °C | −183 °C
+- Quecksilber | −39 °C | 357 °C
+- Stickstoff | −210 °C | −196 °C
 
 **Merke: Merkhilfe**
 
@@ -74,6 +88,10 @@ Wasser schmilzt bei 0 °C und siedet bei 100 °C. Zimmertemperatur (20 °C) lieg
 
 - Aufgabe `kupfer-kabel` (unten)
 
+- Aufgabe `stoff-erkennen` (unten)
+
+- Aufgabe `thermometer-fluessigkeit` (unten)
+
 ### Aufgabe zustand-bestimmen
 
 - Aufgabe: „Ist {e.name} bei Zimmertemperatur (20 °C) fest, flüssig oder gasförmig?“
@@ -87,7 +105,7 @@ Wasser schmilzt bei 0 °C und siedet bei 100 °C. Zimmertemperatur (20 °C) lieg
 
 ```
 Nr. | e.name | e.schmelz | e.siede | Zur Wahl | Lösung
-1 | Eisen | 1539 | 3070 | fest; flüssig; gasförmig | fest
+1 | Eisen | 1539 | 2861 | fest; flüssig; gasförmig | fest
 2 | Aluminium | 660 | 2470 | fest; flüssig; gasförmig | fest
 3 | Kupfer | 1085 | 2595 | fest; flüssig; gasförmig | fest
 4 | Quecksilber | −39 | 357 | fest; flüssig; gasförmig | flüssig
@@ -183,12 +201,48 @@ Nr. | a.name | b.name | c.name | Lösung | F1
 
 ### Aufgabe kupfer-kabel
 
-- Aufgabe: Warum werden Stromkabel aus Kupfer gemacht?
+- Aufgabe: In einem Ofen sind es 900 °C. Ein Draht darin soll fest bleiben. Was passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kupfer leitet den elektrischen Strom gut. – Kupfer ist ein Metall, das den Strom sehr gut leitet. Deshalb steckt es in Leitungen und Kabeln.
-  - ✗ Kupfer ist bei Zimmertemperatur flüssig. – Kupfer ist bei 20 °C fest. Es schmilzt erst bei etwa 1085 °C.
-  - ✗ Kupfer hat eine sehr niedrige Siedetemperatur. – Kupfer siedet erst bei etwa 2595 °C. Eine niedrige Siedetemperatur wäre für ein Kabel auch kein Vorteil.
-- Lösung: Kupfer leitet den elektrischen Strom gut.
-- Erklärung: Man wählt einen Stoff nach der Eigenschaft, die man braucht. Ein Kabel muss den Strom gut leiten, und das kann Kupfer.
+  - ✗ Aluminium, weil es bei 20 °C fest ist. – Bei 20 °C fest reicht nicht. Entscheidend ist der Zustand bei 900 °C.
+  - ✓ Kupfer, weil seine Schmelztemperatur über 900 °C liegt. – Ein Stoff bleibt fest, solange es kälter ist als seine Schmelztemperatur.
+  - ✗ Aluminium, weil seine Siedetemperatur über 900 °C liegt. – Unter der Siedetemperatur kann ein Stoff schon flüssig sein. Vergleiche die Schmelztemperatur.
+- Lösung: Kupfer, weil seine Schmelztemperatur über 900 °C liegt.
+- Erklärung: Man wählt einen Stoff nach der Eigenschaft, die man braucht. Fest bleibt er unterhalb seiner Schmelztemperatur.
+- Tipp der App: Suche in der Tabelle die Schmelztemperaturen von Kupfer und Aluminium und vergleiche sie mit 900 °C.
 - Link: [../?via=tutor#kupfer-kabel](../?via=tutor#kupfer-kabel)
+
+### Aufgabe stoff-erkennen
+
+- Aufgabe: „Ein Reinstoff schmilzt bei {e.schmelz} °C und siedet bei {e.siede} °C. Welcher Stoff ist es?“
+- Antwortformat: eine Antwort wählen
+- Tipp der App: „Suche in der Tabelle den Stoff, bei dem beide Werte passen.“
+- Lösungsweg:
+  - Beide Werte zusammen passen nur zu einem Stoff: {answer}.
+- Link zu Nummer n: `../?stoff-erkennen=n&via=tutor#stoff-erkennen`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
+
+```
+Nr. | e.schmelz | e.siede | Zur Wahl | Lösung
+1 | −218 | −183 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Sauerstoff
+2 | 801 | 1461 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Kochsalz (Natriumchlorid)
+3 | −39 | 357 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Quecksilber
+4 | −115 | 78 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Ethanol
+5 | 0 | 100 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Wasser
+6 | 1085 | 2595 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Kupfer
+7 | 1539 | 2861 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Eisen
+8 | −210 | −196 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Stickstoff
+9 | 660 | 2470 | Wasser; Eisen; Kupfer; Aluminium; Kochsalz (Natriumchlorid); Ethanol; Sauerstoff; Quecksilber; Stickstoff | Aluminium
+```
+
+### Aufgabe thermometer-fluessigkeit
+
+- Aufgabe: In einer Gefriertruhe sind es −80 °C. Welche Flüssigkeit darf in einem Thermometer stecken, das dort messen soll?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ethanol, weil es dort noch flüssig ist. – Die Flüssigkeit darf nicht erstarren. Die Schmelztemperatur muss also unter −80 °C liegen.
+  - ✗ Quecksilber, weil es bei 20 °C flüssig ist. – Bei 20 °C flüssig reicht nicht. Vergleiche die Schmelztemperatur mit −80 °C.
+  - ✗ Wasser, weil es erst bei 100 °C siedet. – Die Siedetemperatur hilft in der Kälte nicht. Vergleiche die Schmelztemperatur mit −80 °C.
+- Lösung: Ethanol, weil es dort noch flüssig ist.
+- Erklärung: Eine Thermometerflüssigkeit muss im ganzen Messbereich flüssig sein.
+- Link: [../?via=tutor#thermometer-fluessigkeit](../?via=tutor#thermometer-fluessigkeit)

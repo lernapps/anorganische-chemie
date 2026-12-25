@@ -1,6 +1,6 @@
 # Teilchenmodell – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Anorganische Chemie – Einstieg“ von lernapps.net, gerade auf der Seite „Teilchenmodell“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Atome und Periodensystem“ von lernapps.net, gerade auf der Seite „Teilchenmodell“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -43,7 +43,9 @@ Stoffe bestehen aus winzigen Teilchen. So erklärst du fest, flüssig und gasfö
 
 ### Warum
 
-Warum fließt Wasser, aber ein Stein nicht? Warum füllt Luft einen ganzen Raum? Wir können die kleinsten Teile der Stoffe nicht sehen. Mit einem Modell stellen wir sie uns vor und erklären damit, was wir beobachten.
+Wasser fließt aus dem Hahn, aber ein Stein bleibt liegen.
+
+Luft füllt sogar das ganze Zimmer. Alle drei bestehen aus winzigen Teilchen. Du kannst sie nicht sehen. Darum machst du dir ein Bild von ihnen: ein Modell. Wie erklärt es diese Unterschiede?
 
 ### Regel
 
@@ -75,10 +77,11 @@ Interaktiv: Ein Kasten mit 30 Teilchen und ein Regler für die Temperatur. Bei n
 
 ### Aufgabe zustand-beschreibung
 
-- Aufgabe: Ordne jedem Zustand die passende Beschreibung im Teilchenmodell zu.
+- Aufgabe: Welche Erklärung mit Teilchen passt zu welcher Beobachtung?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: fest – Teilchen dicht an dicht, schwingen an ihrem Platz; flüssig – Teilchen dicht beieinander, wechseln ihre Plätze; gasförmig – Teilchen weit auseinander, frei beweglich
-- Erklärung: Je höher die Temperatur, desto beweglicher die Teilchen. Im festen Zustand haben sie feste Plätze, im flüssigen wechseln sie die Plätze, im gasförmigen fliegen sie frei.
+- Lösung: Ein Eiswürfel behält seine Form. – Jedes Teilchen zittert an einem festen Platz.; Ein Tropfen Tinte verteilt sich in ruhigem Wasser. – Die Teilchen berühren sich und tauschen ständig die Plätze.; Luft in einer Spritze lässt sich zusammendrücken. – Zwischen den Teilchen ist viel leerer Raum.
+- Erklärung: Abstand und Bewegung der Teilchen erklären, was du am Stoff beobachtest.
+- Tipp der App: Überlege bei jeder Beobachtung zuerst den Zustand. Dann denke an Abstand und Bewegung der Teilchen.
 - Link: [../?via=tutor#zustand-beschreibung](../?via=tutor#zustand-beschreibung)
 
 ### Aufgabe wasser-fliesst
@@ -87,8 +90,8 @@ Interaktiv: Ein Kasten mit 30 Teilchen und ein Regler für die Temperatur. Bei n
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Teilchen sind dicht beieinander, wechseln aber ihre Plätze. – In einer Flüssigkeit berühren sich die Teilchen, können aber aneinander vorbeigleiten. Darum fließt sie.
-  - ✗ Die Teilchen sitzen fest an einem Platz. – Feste Plätze haben die Teilchen in einem festen Stoff, zum Beispiel in Eis. Darum behält Eis seine Form.
-  - ✗ Die Teilchen sind weit auseinander. – Weit auseinander sind die Teilchen in einem Gas, zum Beispiel in Wasserdampf.
+  - ✗ Die Teilchen sitzen dicht und bleiben an ihren Plätzen. – Feste Plätze haben die Teilchen in einem festen Stoff, zum Beispiel in Eis. Darum behält Eis seine Form.
+  - ✗ Die Teilchen sind weit auseinander und fliegen durcheinander. – Weit auseinander sind die Teilchen in einem Gas, zum Beispiel in Wasserdampf.
 - Lösung: Die Teilchen sind dicht beieinander, wechseln aber ihre Plätze.
 - Erklärung: In einer Flüssigkeit wechseln die Teilchen ihre Plätze. Deshalb nimmt sie die Form ihres Gefäßes an und fließt.
 - Link: [../?via=tutor#wasser-fliesst](../?via=tutor#wasser-fliesst)
@@ -99,4 +102,5 @@ Interaktiv: Ein Kasten mit 30 Teilchen und ein Regler für die Temperatur. Bei n
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: Die Teilchen bleiben gleich groß. Sie bewegen sich nur schneller und brauchen deshalb oft mehr Platz.
+- Tipp der App: Überlege, was sich beim Erwärmen ändert: die Teilchen selbst oder ihre Bewegung?
 - Link: [../?via=tutor#teilchen-groesser](../?via=tutor#teilchen-groesser)
