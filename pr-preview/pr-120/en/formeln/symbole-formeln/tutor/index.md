@@ -1,6 +1,6 @@
 # Symbols and formulas – for your AI tutor
 
-You help a child learn. They work with the learning app “Inorganic chemistry – first steps” of lernapps.net, right now on the page “Symbols and formulas”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.
+You help a child learn. They work with the learning app “Atoms and the periodic table” of lernapps.net, right now on the page “Symbols and formulas”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
@@ -43,9 +43,27 @@ Every element has a symbol, every compound a formula. This is how you read and w
 
 ### Why
 
-Chemists do not write “water consists of hydrogen and oxygen”, they write H₂O. Symbols and formulas are a shorthand that is read the same way all over the world.
+On a gas cylinder you read **CO**. A tool says **Co**.
+
+CO is a poisonous gas, Co a metal. Both are a shorthand used in chemistry. How do you read it?
+
+### The symbols
+
+**Level: formula**, that is, signs. The shorthand consists of **symbols** and **formulas**. It is read the same way all over the world. **What you see:** the map of all main group elements. Every box carries a symbol. The colour shows metal, non-metal or borderline case (metalloid), more on Metals and non-metals. “Not studied” means: only a few atoms of this element have ever been made. **What you can do:** tap a box and a sentence names the element. More about the map: Reading the periodic table.
+
+Interactive: The map of the main group elements with their symbols, for example H hydrogen, C carbon, N nitrogen, O oxygen, Na sodium, Cl chlorine.
 
 ### Rule
+
+An element symbol has one or two letters. The first is a capital, the second small: **Co** is cobalt, **CO** is two symbols, C and O. Many symbols come from old, mostly Latin names, so the first letter does not always match the English name.
+
+Symbols from old names:
+- Symbol | Element | Old name
+- Na | sodium | natrium
+- Fe | iron | ferrum
+- Cu | copper | cuprum
+- Ag | silver | argentum
+- Pb | lead | plumbum
 
 - **Compound**: A compound consists of atoms of different elements joined in a fixed ratio, for example water or carbon dioxide.
 
@@ -63,6 +81,8 @@ Some formulas and their atoms:
 - ammonia | $\ce{NH3}$ | 1 N, 3 H
 - oxygen | $\ce{O2}$ | 2 O
 
+You also use symbols to write formulas for particles. You practise building formulas yourself on Formulas of compounds.
+
 ### Example
 
 **Example: Reading the formula of methane**
@@ -77,11 +97,15 @@ Methane has the formula $\ce{CH4}$. C stands for carbon, H for hydrogen. The 4 s
 
 - Exercise `atome-methan` (below)
 
+- Exercise `co-oder-co` (below)
+
+- Exercise `elemente-zaehlen` (below)
+
 ### Exercise symbol-zuordnen
 
 - Task: „Match each element with its symbol.“
 - Answer format: match each item on the left with one on the right
-- The app's hint: „The symbol has one or two letters and is in the table of the periodic table.“
+- The app's hint: „Tap the boxes of the map under “The symbols”. The sentence below names the element.“
 - Steps of the solution:
   - Every element has exactly one symbol.
 - Link to number n: `../?symbol-zuordnen=n&via=tutor#symbol-zuordnen`
@@ -160,21 +184,47 @@ No. | Solution
 
 ### Exercise atome-ammoniak
 
-- Task: How many hydrogen atoms does one particle of ammonia with the formula NH₃ have?
+- Task: How many hydrogen atoms does one particle of ethanol with the formula C₂H₆O have?
 - Answer format: type a number
-- Solution: 3
-- Explanation: The index 3 is after the H. It applies only to the H, so there are 3 hydrogen atoms and 1 nitrogen atom.
+- Solution: 6
+- Explanation: The index 6 is after the H. It applies only to the H, so there are 6 hydrogen atoms.
+- The app's hint: An index applies only to the symbol right before it.
 - Typical mistakes and what the app says:
-  - 1: The N stands for nitrogen. The index 3 after the H says there are 3 hydrogen atoms.
-  - 4: You counted all atoms. The question asks only for the hydrogen atoms.
+  - 1: That is the number of O atoms. The question asks for the index after the H.
+  - 9: You counted all atoms. The question asks only for the hydrogen atoms.
 - Link: [../?via=tutor#atome-ammoniak](../?via=tutor#atome-ammoniak)
 
 ### Exercise atome-methan
 
-- Task: How many atoms does a methane molecule CH₄ have in total?
+- Task: How many atoms does one molecule of sulfuric acid H₂SO₄ have in total?
 - Answer format: type a number
-- Solution: 5
-- Explanation: 1 carbon atom and 4 hydrogen atoms make 5 atoms together.
+- Solution: 7
+- Explanation: 2 H atoms, 1 S atom and 4 O atoms make 7 atoms together.
+- The app's hint: Count each symbol as often as its index says. Without an index it counts once.
 - Typical mistakes and what the app says:
-  - 4: You forgot the carbon atom. The C without an index counts as 1 atom.
+  - 6: You forgot the S. A symbol without an index counts as 1 atom.
 - Link: [../?via=tutor#atome-methan](../?via=tutor#atome-methan)
+
+### Exercise co-oder-co
+
+- Task: What does the notation Cs mean?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ An atom of the element caesium. – A capital and a small letter form one single symbol.
+  - ✗ A particle of one carbon and one oxygen atom. – Both letters would have to be capitals for that. Every symbol starts with a capital letter.
+  - ✗ Two atoms of carbon. – A number for the count is written as a small number after the symbol, not as a letter.
+- Solution: An atom of the element caesium.
+- Explanation: Cs is one symbol, CS would be two.
+- Link: [../?via=tutor#co-oder-co](../?via=tutor#co-oder-co)
+
+### Exercise elemente-zaehlen
+
+- Task: Baking soda has the formula NaHCO₃. How many different elements are in it?
+- Answer format: type a number
+- Solution: 4
+- Explanation: Na, H, C and O: every capital letter starts a new symbol.
+- The app's hint: Every capital letter starts a new symbol. Count the kinds, not the atoms.
+- Typical mistakes and what the app says:
+  - 5: You have counted the letters. A small letter belongs to the capital before it.
+  - 6: You have counted the atoms. The question asks how many kinds there are.
+- Link: [../?via=tutor#elemente-zaehlen](../?via=tutor#elemente-zaehlen)

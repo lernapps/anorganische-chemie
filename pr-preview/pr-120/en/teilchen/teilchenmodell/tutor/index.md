@@ -1,6 +1,6 @@
 # Particle model – for your AI tutor
 
-You help a child learn. They work with the learning app “Inorganic chemistry – first steps” of lernapps.net, right now on the page “Particle model”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.
+You help a child learn. They work with the learning app “Atoms and the periodic table” of lernapps.net, right now on the page “Particle model”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
@@ -43,7 +43,9 @@ Substances consist of tiny particles. This is how you explain solid, liquid and 
 
 ### Why
 
-Why does water flow, but a stone does not? Why does air fill a whole room? We cannot see the smallest parts of substances. With a model we imagine them and use it to explain what we observe.
+Water flows from the tap, but a stone stays where it is.
+
+Air even fills the whole room. All three consist of tiny particles. You cannot see them. So you make yourself a picture of them: a model. How does it explain these differences?
 
 ### Rule
 
@@ -75,10 +77,11 @@ Interactive: A box with 30 particles and a slider for the temperature. At a low 
 
 ### Exercise zustand-beschreibung
 
-- Task: Match each state with the fitting description in the particle model.
+- Task: Which explanation with particles fits which observation?
 - Answer format: match each item on the left with one on the right
-- Solution: solid – particles close together, vibrate in place; liquid – particles close together, change places; gaseous – particles far apart, free to move
-- Explanation: The higher the temperature, the more mobile the particles. In the solid state they have fixed places, in the liquid state they change places, in the gaseous state they fly freely.
+- Solution: An ice cube keeps its shape. – Every particle trembles at a fixed place.; A drop of ink spreads in still water. – The particles touch and keep changing places.; Air in a syringe can be compressed. – There is a lot of empty space between the particles.
+- Explanation: The distance and motion of the particles explain what you observe about the substance.
+- The app's hint: For each observation think of the state first. Then think of the distance and motion of the particles.
 - Link: [../?via=tutor#zustand-beschreibung](../?via=tutor#zustand-beschreibung)
 
 ### Exercise wasser-fliesst
@@ -87,8 +90,8 @@ Interactive: A box with 30 particles and a slider for the temperature. At a low 
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The particles are close together but change places. – In a liquid the particles touch but can slide past each other. That is why it flows.
-  - ✗ The particles sit fixed in one place. – Particles have fixed places in a solid, for example in ice. That is why ice keeps its shape.
-  - ✗ The particles are far apart. – Particles are far apart in a gas, for example in water vapour.
+  - ✗ The particles are close together and keep their places. – Particles have fixed places in a solid, for example in ice. That is why ice keeps its shape.
+  - ✗ The particles are far apart and fly around freely. – Particles are far apart in a gas, for example in water vapour.
 - Solution: The particles are close together but change places.
 - Explanation: In a liquid the particles change places. That is why it takes the shape of its container and flows.
 - Link: [../?via=tutor#wasser-fliesst](../?via=tutor#wasser-fliesst)
@@ -99,4 +102,5 @@ Interactive: A box with 30 particles and a slider for the temperature. At a low 
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
 - Explanation: The particles stay the same size. They only move faster and therefore often need more room.
+- The app's hint: Think about what changes on heating: the particles themselves or their motion?
 - Link: [../?via=tutor#teilchen-groesser](../?via=tutor#teilchen-groesser)

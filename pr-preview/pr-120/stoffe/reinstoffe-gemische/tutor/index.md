@@ -1,6 +1,6 @@
 # Reinstoffe und Gemische – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Anorganische Chemie – Einstieg“ von lernapps.net, gerade auf der Seite „Reinstoffe und Gemische“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Atome und Periodensystem“ von lernapps.net, gerade auf der Seite „Reinstoffe und Gemische“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -43,7 +43,9 @@ Reinstoffe bestehen aus einer einzigen Stoffart, Gemische aus mehreren. So erken
 
 ### Warum
 
-Fast alles um dich herum ist ein Stoff: Wasser, Luft, Metall, Milch. Wer Stoffe ordnen will, fragt zuerst: Ist das eine einzige Stoffart oder sind mehrere gemischt?
+Wasser, Luft, Eisen und Milch kennst du aus dem Alltag. Alle vier sind Stoffe. Du willst sie ordnen.
+
+Bei jedem fragst du: Ist das nur ein Stoff? Oder sind mehrere gemischt?
 
 ### Regel
 
@@ -51,7 +53,7 @@ Fast alles um dich herum ist ein Stoff: Wasser, Luft, Metall, Milch. Wer Stoffe 
 
 - **Gemisch**: Ein Gemisch besteht aus mehreren Stoffen, zum Beispiel Luft, Milch oder Granit.
 
-Ein Reinstoff hat immer dieselben Eigenschaften, zum Beispiel einen festen Siedepunkt. Die Stoffe eines Gemischs lassen sich oft ohne chemische Reaktion wieder trennen, etwa durch Filtern oder Verdampfen.
+Ein Reinstoff hat immer dieselben Eigenschaften, zum Beispiel eine feste Siedetemperatur. Die Stoffe eines Gemischs lassen sich oft ohne chemische Reaktion wieder trennen, etwa durch Filtern oder Verdampfen.
 
 Reinstoffe und Gemische im Vergleich:
 - Merkmal | Reinstoff | Gemisch
@@ -70,17 +72,19 @@ Luft besteht vor allem aus Stickstoff und Sauerstoff, dazu kommen weitere Gase. 
 
 - Aufgabe `salzwasser-reinstoff` (unten)
 
+- Aufgabe `sand-salz-trennen` (unten)
+
 ### Aufgabe gemische-finden
 
 - Aufgabe: Welche dieser Stoffe sind Gemische?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Luft – Luft besteht aus Stickstoff, Sauerstoff und weiteren Gasen. Es sind mehrere Stoffe gemischt.
-  - ✓ Milch – Milch enthält unter anderem Wasser, Fette und Eiweiße. Sie ist ein Gemisch.
-  - ✗ reines Wasser – Reines (destilliertes) Wasser besteht nur aus Wasser. Es ist ein Reinstoff.
-  - ✗ reiner Sauerstoff – Reiner Sauerstoff besteht nur aus einer Stoffart. Er ist ein Reinstoff.
-- Lösung: Luft; Milch
-- Erklärung: Gemische bestehen aus mehreren Stoffen. Luft und Milch sind Gemische, reines Wasser und reiner Sauerstoff sind Reinstoffe.
+  - ✓ Mineralwasser – Darin sind außer Wasser noch gelöste Salze und oft Kohlenstoffdioxid.
+  - ✓ Messing – Messing besteht aus Kupfer und Zink, auch wenn man die beiden nicht sieht.
+  - ✗ reines Aluminium – Hier ist nur eine Stoffart: Aluminium.
+  - ✗ reines Ethanol – Hier ist nur eine Stoffart: Ethanol. Dass es flüssig ist, ändert daran nichts.
+- Lösung: Mineralwasser; Messing
+- Erklärung: Gemische bestehen aus mehreren Stoffen, auch wenn sie einheitlich aussehen.
 - Link: [../?via=tutor#gemische-finden](../?via=tutor#gemische-finden)
 
 ### Aufgabe salzwasser-reinstoff
@@ -89,4 +93,14 @@ Luft besteht vor allem aus Stickstoff und Sauerstoff, dazu kommen weitere Gase. 
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: Salzwasser besteht aus Wasser und Salz. Es sind zwei Stoffe gemischt, also ein Gemisch. Durch Verdampfen des Wassers bleibt das Salz zurück.
+- Tipp der App: Wie viele Stoffe musst du zusammenbringen, um Salzwasser zu bekommen?
 - Link: [../?via=tutor#salzwasser-reinstoff](../?via=tutor#salzwasser-reinstoff)
+
+### Aufgabe sand-salz-trennen
+
+- Aufgabe: In Sand ist Kochsalz gemischt. Du willst beides einzeln zurückhaben. Bringe die Schritte in die richtige Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Wasser zugeben und umrühren, 2. Durch Filterpapier gießen, 3. Die durchgelaufene Flüssigkeit erhitzen, 4. Den weißen Rückstand einsammeln
+- Erklärung: Das Salz löst sich, der Sand nicht. Beim Filtern bleibt der Sand zurück, beim Verdampfen des Wassers das Salz.
+- Tipp der App: Nur einer der beiden Stoffe löst sich in Wasser. Überlege, was das Filter zurückhält.
+- Link: [../?via=tutor#sand-salz-trennen](../?via=tutor#sand-salz-trennen)

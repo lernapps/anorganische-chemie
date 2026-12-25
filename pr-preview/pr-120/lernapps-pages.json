@@ -4,16 +4,6 @@
   "recapSkip": true,
   "pages": [
     {
-      "path": "stoffe/reinstoffe-gemische/",
-      "title": {
-        "de": "Reinstoffe und Gemische",
-        "en": "Pure substances and mixtures"
-      },
-      "competencies": [
-        "reinstoffe-und-gemische"
-      ]
-    },
-    {
       "path": "stoffe/stoffeigenschaften/",
       "title": {
         "de": "Stoffeigenschaften",
@@ -24,6 +14,91 @@
         "aggregatzustaende-beschreiben",
         "schmelz-und-siedetemperatur",
         "stoffe-erkennen-und-verwenden"
+      ]
+    },
+    {
+      "path": "stoffe/reinstoffe-gemische/",
+      "title": {
+        "de": "Reinstoffe und Gemische",
+        "en": "Pure substances and mixtures"
+      },
+      "competencies": [
+        "reinstoffe-und-gemische"
+      ]
+    },
+    {
+      "path": "formeln/wiederholung/",
+      "title": {
+        "de": "Das brauchst du hier",
+        "en": "What you need here"
+      },
+      "recap": [
+        "chemie/elemente-und-verbindungen",
+        "chemie/massenerhaltung"
+      ]
+    },
+    {
+      "path": "formeln/daltons-atommodell/",
+      "title": {
+        "de": "Daltons Atome",
+        "en": "Dalton's atoms"
+      },
+      "competencies": [
+        "daltonsches-atommodell"
+      ]
+    },
+    {
+      "path": "formeln/symbole-formeln/",
+      "title": {
+        "de": "Symbole und Formeln",
+        "en": "Symbols and formulas"
+      },
+      "competencies": [
+        "symbole-der-elemente",
+        "formeln-von-verbindungen"
+      ]
+    },
+    {
+      "path": "formeln/formeln-von-verbindungen/",
+      "title": {
+        "de": "Formeln von Verbindungen",
+        "en": "Formulas of compounds"
+      },
+      "competencies": [
+        "formeln-von-verbindungen"
+      ]
+    },
+    {
+      "path": "periodensystem/periodensystem-lesen/",
+      "title": {
+        "de": "Periodensystem lesen",
+        "en": "Reading the periodic table"
+      },
+      "competencies": [
+        "periodensystem-lesen"
+      ]
+    },
+    {
+      "path": "periodensystem/hauptgruppen/",
+      "title": {
+        "de": "Die acht Hauptgruppen",
+        "en": "The eight main groups"
+      },
+      "competencies": [
+        "hauptgruppen"
+      ],
+      "ahead": [
+        "schalenmodell"
+      ]
+    },
+    {
+      "path": "periodensystem/metalle-nichtmetalle/",
+      "title": {
+        "de": "Metalle und Nichtmetalle",
+        "en": "Metals and non-metals"
+      },
+      "competencies": [
+        "metalle-und-nichtmetalle"
       ]
     },
     {
@@ -44,50 +119,77 @@
         "en": "Atomic structure"
       },
       "competencies": [
-        "atombau-bausteine",
+        "atombau-bausteine"
+      ]
+    },
+    {
+      "path": "teilchen/atome-ionen-molekuele/",
+      "title": {
+        "de": "Atome, Ionen und Moleküle",
+        "en": "Atoms, ions and molecules"
+      },
+      "competencies": [
+        "atome-ionen-und-molekuele-unterscheiden"
+      ]
+    },
+    {
+      "path": "schalen/ordnungszahl-massenzahl/",
+      "title": {
+        "de": "Ordnungszahl und Massenzahl",
+        "en": "Atomic number and mass number"
+      },
+      "competencies": [
         "ordnungszahl-und-massenzahl"
       ]
     },
     {
-      "path": "periodensystem/periodensystem-lesen/",
+      "path": "schalen/schalenmodell/",
       "title": {
-        "de": "Periodensystem lesen",
-        "en": "Reading the periodic table"
+        "de": "Schalenmodell",
+        "en": "Shell model"
       },
       "competencies": [
-        "periodensystem-lesen"
-      ]
-    },
-    {
-      "path": "periodensystem/hauptgruppen/",
-      "title": {
-        "de": "Die acht Hauptgruppen",
-        "en": "The eight main groups"
-      },
-      "competencies": [
-        "hauptgruppen",
         "schalenmodell"
       ]
     },
     {
-      "path": "periodensystem/metalle-nichtmetalle/",
+      "path": "schalen/energiestufen/",
       "title": {
-        "de": "Metalle und Nichtmetalle",
-        "en": "Metals and non-metals"
+        "de": "Energiestufen",
+        "en": "Energy levels"
       },
       "competencies": [
-        "metalle-und-nichtmetalle"
+        "atommodell-mit-energiestufen"
       ]
     },
     {
-      "path": "formeln/symbole-formeln/",
+      "path": "erklaert/periodensystem-und-atombau/",
       "title": {
-        "de": "Symbole und Formeln",
-        "en": "Symbols and formulas"
+        "de": "Warum die Elemente so stehen",
+        "en": "Why the elements stand where they do"
       },
       "competencies": [
-        "symbole-der-elemente",
-        "formeln-von-verbindungen"
+        "periodensystem-und-atombau"
+      ]
+    },
+    {
+      "path": "erklaert/trends/",
+      "title": {
+        "de": "Trends im Periodensystem",
+        "en": "Trends in the periodic table"
+      },
+      "competencies": [
+        "eigenschaften-im-periodensystem"
+      ]
+    },
+    {
+      "path": "erklaert/reaktionen/",
+      "title": {
+        "de": "Reaktionen vorhersagen",
+        "en": "Predicting reactions"
+      },
+      "competencies": [
+        "reaktionen-mit-atommodell-vorhersagen"
       ]
     }
   ]

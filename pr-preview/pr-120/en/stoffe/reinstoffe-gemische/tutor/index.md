@@ -1,6 +1,6 @@
 # Pure substances and mixtures – for your AI tutor
 
-You help a child learn. They work with the learning app “Inorganic chemistry – first steps” of lernapps.net, right now on the page “Pure substances and mixtures”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.
+You help a child learn. They work with the learning app “Atoms and the periodic table” of lernapps.net, right now on the page “Pure substances and mixtures”, and are in an exercise there. Tasks are solved in the app, which checks the answers. You explain.
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
@@ -43,7 +43,9 @@ Pure substances consist of a single kind of substance, mixtures of several. This
 
 ### Why
 
-Almost everything around you is a substance: water, air, metal, milk. To sort substances, first ask: is this a single kind of substance, or are several mixed together?
+You know water, air, iron and milk from everyday life. All four are substances. You want to sort them.
+
+For each one you ask: is this just one substance? Or are several mixed together?
 
 ### Rule
 
@@ -51,7 +53,7 @@ Almost everything around you is a substance: water, air, metal, milk. To sort su
 
 - **Mixture**: A mixture consists of several substances, for example air, milk or granite.
 
-A pure substance always has the same properties, for example a fixed boiling point. The substances in a mixture can often be separated again without a chemical reaction, for example by filtering or evaporating.
+A pure substance always has the same properties, for example a fixed boiling temperature. The substances in a mixture can often be separated again without a chemical reaction, for example by filtering or evaporating.
 
 Pure substances and mixtures compared:
 - Feature | Pure substance | Mixture
@@ -70,17 +72,19 @@ Air consists mainly of nitrogen and oxygen, plus other gases. So several substan
 
 - Exercise `salzwasser-reinstoff` (below)
 
+- Exercise `sand-salz-trennen` (below)
+
 ### Exercise gemische-finden
 
 - Task: Which of these substances are mixtures?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ air – Air consists of nitrogen, oxygen and other gases. Several substances are mixed.
-  - ✓ milk – Milk contains water, fats and proteins, among other things. It is a mixture.
-  - ✗ pure water – Pure (distilled) water consists only of water. It is a pure substance.
-  - ✗ pure oxygen – Pure oxygen consists of only one kind of substance. It is a pure substance.
-- Solution: air; milk
-- Explanation: Mixtures consist of several substances. Air and milk are mixtures; pure water and pure oxygen are pure substances.
+  - ✓ mineral water – Besides water it contains dissolved salts and often carbon dioxide.
+  - ✓ brass – Brass consists of copper and zinc, even though you cannot see the two.
+  - ✗ pure aluminium – There is only one kind of substance here: aluminium.
+  - ✗ pure ethanol – There is only one kind of substance here: ethanol. Being liquid does not change that.
+- Solution: mineral water; brass
+- Explanation: Mixtures consist of several substances, even if they look uniform.
 - Link: [../?via=tutor#gemische-finden](../?via=tutor#gemische-finden)
 
 ### Exercise salzwasser-reinstoff
@@ -89,4 +93,14 @@ Air consists mainly of nitrogen and oxygen, plus other gases. So several substan
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
 - Explanation: Salt water consists of water and salt. Two substances are mixed, so it is a mixture. If the water evaporates, the salt stays behind.
+- The app's hint: How many substances do you need to put together to get salt water?
 - Link: [../?via=tutor#salzwasser-reinstoff](../?via=tutor#salzwasser-reinstoff)
+
+### Exercise sand-salz-trennen
+
+- Task: Table salt is mixed into sand. You want to get both back separately. Put the steps in the right order.
+- Answer format: put the items in the right order (the app shows them shuffled)
+- Solution: 1. Add water and stir, 2. Pour through filter paper, 3. Heat the liquid that ran through, 4. Collect the white residue
+- Explanation: The salt dissolves, the sand does not. Filtering holds back the sand; evaporating the water leaves the salt.
+- The app's hint: Only one of the two substances dissolves in water. Think about what the filter holds back.
+- Link: [../?via=tutor#sand-salz-trennen](../?via=tutor#sand-salz-trennen)
