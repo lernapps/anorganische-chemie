@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="305" viewBox="0 0 360 305" font-family="sans-serif" font-size="15" text-anchor="middle">
+<rect width="360" height="305" fill="#ffffff"/>
+<path d="M36 230L356 230" stroke="#111111" stroke-width="1.5" fill="none"/>
+<path d="M36 230L36 20" stroke="#111111" stroke-width="1.5" fill="none"/>
+<text x="18" y="16" fill="#111111">eV</text>
+<path d="M31 230L36 230" stroke="#111111" stroke-width="1.5" fill="none"/>
+<text x="29" y="235" fill="#111111" text-anchor="end" font-size="13">0</text>
+<path d="M31 190L36 190" stroke="#111111" stroke-width="1.5" fill="none"/>
+<text x="29" y="195" fill="#111111" text-anchor="end" font-size="13">5</text>
+<path d="M31 150L36 150" stroke="#111111" stroke-width="1.5" fill="none"/>
+<text x="29" y="155" fill="#111111" text-anchor="end" font-size="13">10</text>
+<path d="M31 110L36 110" stroke="#111111" stroke-width="1.5" fill="none"/>
+<text x="29" y="115" fill="#111111" text-anchor="end" font-size="13">15</text>
+<path d="M31 70L36 70" stroke="#111111" stroke-width="1.5" fill="none"/>
+<text x="29" y="75" fill="#111111" text-anchor="end" font-size="13">20</text>
+<path d="M31 30L36 30" stroke="#111111" stroke-width="1.5" fill="none"/>
+<text x="29" y="35" fill="#111111" text-anchor="end" font-size="13">25</text>
+<rect x="39" y="121.213" width="12" height="108.787" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<text x="45" y="247" fill="#111111" font-size="12">1</text>
+<rect x="55" y="33.3009" width="12" height="196.699" fill="#15803d" stroke="#111111" stroke-width="1"/>
+<text x="61" y="27.3009" fill="#111111" font-size="12" font-weight="bold">He</text>
+<text x="61" y="247" fill="#111111" font-size="12">2</text>
+<rect x="71" y="186.866" width="12" height="43.1337" fill="#c2410c" stroke="#111111" stroke-width="1"/>
+<text x="77" y="180.866" fill="#111111" font-size="12" font-weight="bold">Li</text>
+<text x="77" y="247" fill="#111111" font-size="12">3</text>
+<rect x="87" y="155.418" width="12" height="74.5816" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="103" y="163.616" width="12" height="66.3842" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="119" y="139.918" width="12" height="90.0823" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="135" y="113.727" width="12" height="116.273" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="151" y="121.056" width="12" height="108.944" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="167" y="90.6174" width="12" height="139.383" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="183" y="57.4837" width="12" height="172.516" fill="#15803d" stroke="#111111" stroke-width="1"/>
+<text x="189" y="51.4837" fill="#111111" font-size="12" font-weight="bold">Ne</text>
+<text x="189" y="247" fill="#111111" font-size="12">10</text>
+<rect x="199" y="188.887" width="12" height="41.1126" fill="#c2410c" stroke="#111111" stroke-width="1"/>
+<text x="205" y="182.887" fill="#111111" font-size="12" font-weight="bold">Na</text>
+<text x="205" y="247" fill="#111111" font-size="12">11</text>
+<rect x="215" y="168.83" width="12" height="61.1699" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="231" y="182.114" width="12" height="47.8862" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="247" y="164.787" width="12" height="65.2134" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="263" y="146.107" width="12" height="83.8935" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="279" y="147.12" width="12" height="82.8801" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="295" y="126.259" width="12" height="103.741" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<rect x="311" y="103.923" width="12" height="126.077" fill="#15803d" stroke="#111111" stroke-width="1"/>
+<text x="317" y="97.9231" fill="#111111" font-size="12" font-weight="bold">Ar</text>
+<text x="317" y="247" fill="#111111" font-size="12">18</text>
+<rect x="327" y="195.275" width="12" height="34.7253" fill="#c2410c" stroke="#111111" stroke-width="1"/>
+<text x="333" y="189.275" fill="#111111" font-size="12" font-weight="bold">K</text>
+<text x="333" y="247" fill="#111111" font-size="12">19</text>
+<rect x="343" y="181.095" width="12" height="48.9052" fill="#6b7280" stroke="#111111" stroke-width="1"/>
+<text x="196" y="268" fill="#111111">Z</text>
+</svg>
